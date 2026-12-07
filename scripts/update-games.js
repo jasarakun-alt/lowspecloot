@@ -137,7 +137,11 @@ async function wikiRevisions(api, titles) {
         }
         gs.wikiChanges = changedPages.length; if (changedPages.length) anyChange = true;
         for (const gd of myGuides) for (const t of gd.sources) if (changedPages.includes(t)) flag(gd, `wiki stran „${t}" spremenjena`);
-      } catch (e) { gs.errors.push(`wiki: ${e.message}`); sec.push(`- ⚠️ Wiki nadzor: ${e.message}`); }
+      } catch (e) {
+        gs.errors.push(`wiki: ${e.message}`);
+        const blocked = /HTTP 403/.test(e.message) && process.env.GITHUB_ACTIONS;
+        sec.push(blocked ? `- ⚠️ Wiki za ${g.name} ne dovoli dostopa z GitHubovih strežnikov. Spremembe wiki strani preveri na svojem računalniku: \`node scripts/update-games.js ${id}\` (Steam novice so preverjene).` : `- ⚠️ Wiki nadzor: ${e.message.slice(0, 160)}`);
+      }
     }
 
     if (review.size) {
