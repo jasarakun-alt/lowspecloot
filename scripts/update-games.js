@@ -119,7 +119,10 @@ async function wikiRevisions(api, titles) {
           for (const gd of myGuides) if (!gd.dataDeps.length || gd.dataDeps.includes(file)) flag(gd, `podatki ${file} so se spremenili`);
         }
         writeJSON(path.join(dataDir, 'source.json'), { ...res.source, revisions: res.revisions, fetched: new Date().toISOString() });
-      } catch (e) { gs.errors.push(`podatki: ${e.message}`); sec.push(`- ⚠️ Prenos podatkov ni uspel: ${e.message}`); }
+      } catch (e) {
+        gs.errors.push(`podatki: ${e.message}`);
+        sec.push(/HTTP 403/.test(e.message) && process.env.GITHUB_ACTIONS ? `- ⚠️ Wiki za ${g.name} ne dovoli dostopa z GitHubovih strežnikov – podatki ostanejo od zadnjega prenosa. Osveži jih na svojem računalniku: \`node scripts/update-games.js ${id}\`` : `- ⚠️ Prenos podatkov ni uspel: ${e.message.slice(0, 160)}`);
+      }
     }
 
     // 2) uradne novice (Steam)
