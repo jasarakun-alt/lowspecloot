@@ -4,7 +4,7 @@ description: Not all settings are equal. These are the ones that cost the most p
 date: 2026-12-05
 category: pc-performance
 tags: [fps, settings, low-end pc]
-game: FPS
+label: FPS
 ---
 Most people drop everything to Low when a game stutters – and end up with a game that looks terrible and still does not run well. A smarter approach: lower the few settings that really cost performance, and keep the cheap ones high.
 

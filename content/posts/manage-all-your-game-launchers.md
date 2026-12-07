@@ -4,7 +4,7 @@ description: Epic, Steam, GOG, Ubisoft, EA and Amazon libraries in one app. Comp
 date: 2026-12-01
 category: guides
 tags: [gog galaxy, playnite, game launchers]
-game: LIB
+label: LIB
 ---
 If you claim free games every week, your library is probably scattered across Epic, Steam, GOG, Ubisoft, EA and Amazon. Finding the one you want means opening five launchers. Two tools can bring everything into a single list: GOG Galaxy 2.0 and Playnite. Here is how they compare and how to keep a growing library under control.
 

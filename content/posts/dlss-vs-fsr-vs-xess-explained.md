@@ -4,7 +4,7 @@ description: What DLSS, FSR and XeSS do, which graphics cards support them, what
 date: 2026-11-25
 category: pc-performance
 tags: [dlss, fsr, xess, upscaling]
-game: UPSC
+label: UPSC
 ---
 Upscaling is the easiest way to get more frame rate out of a PC that is struggling, and most big games now offer at least one option. DLSS, FSR and XeSS all do the same basic job, but they differ in which hardware they support and how good they look. This guide explains each one in plain terms and tells you which to pick.
 

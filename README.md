@@ -2,7 +2,7 @@
 
 **Živa stran:** https://jasarakun-alt.github.io/lowspecloot/ (GitHub Pages, samodejno osveževanje vsake 3 ure)
 
-Angleška stran: sledilnik brezplačnih iger + PC orodja + vodiči. Ideja, raziskava in načrt: **docs/IDEJA-IN-NACRT.md**.
+Angleška stran z **vodiči za posamezne igre** (Palworld, Stardew Valley …). Za vsako igro je zbiralnik podatkov, ki **vsak teden** preveri spremembe in odpre seznam vodičev za posodobitev. Dodatno: sledilnik brezplačnih iger in PC nasveti. Ideja, raziskava in načrt: **docs/IDEJA-IN-NACRT.md**.
 
 ## Ogled na svojem računalniku
 
@@ -14,12 +14,42 @@ cd "/Volumes/NO NAME/Igricarski-blog" && node scripts/fetch-free-games.js && nod
 
 Nato odpri http://localhost:4321
 
+## Kako deluje tedenski nadzor
+
+Vsak ponedeljek ob 7.00 (po slovenskem času) GitHub sam zažene `scripts/update-games.js`, ki za vsako igro:
+
+1. **prenese podatke** (Palworld: vsi pali, rangi za križanje, posebne kombinacije) in jih primerja s prejšnjim tednom,
+2. preveri **uradne novice na Steamu** (popravki in posodobitve),
+3. preveri, ali so se spremenile **wiki strani**, na katere se opirajo naši vodiči (polje `sources:` v glavi vodiča).
+
+Če se kaj spremeni, na GitHubu dobiš **issue** (obvestilo na e-pošto) z naslovom »Tedenski pregled iger«, kjer je seznam vodičev, ki jih moraš pregledati, s povezavami do razlik. Podatkovne strani (npr. stran vsakega pala) se posodobijo **same**, besedila vodičev posodobiš ti.
+
+Ročni zagon: na GitHubu → Actions → *Weekly game check* → *Run workflow*. Lokalno:
+
+```bash
+cd "/Volumes/NO NAME/Igricarski-blog" && node scripts/update-games.js
+```
+
+Poročila so v mapi `reports/`.
+
+## Nova igra
+
+1. Ustvari `games/<ime-igre>/scrape.js` (glej `games/stardew-valley/scrape.js` za igro brez podatkov ali `games/palworld/scrape.js` za igro s podatki). Vpiši Steam ID igre in wiki API.
+2. Po želji `games/<ime-igre>/pages.js` – strani, ki se ustvarijo iz podatkov.
+3. V `site.json` pod `games` dodaj ime, barvo in opis.
+4. Vodiči za to igro dobijo v glavi `game: <ime-igre>` in `sources: [wiki strani]`.
+
+**Pozor glede licenc:** podatke smemo prenašati samo z virov, ki dovolijo komercialno rabo (npr. Palworld wiki: CC BY-SA). Stardew wiki je *nekomercialen*, zato ga le spremljamo, vodiče pa pišemo sami. Nikoli ne kopiraj besedil z IGN, Game8 ipd.
+
 ## Kaj je kje
 
 | Mapa / datoteka | Kaj |
 |---|---|
 | `site.json` | ime strani, meni, kategorije, **AdSense ID-ji** |
-| `content/posts/` | članki (Markdown). V članek napiši `{{ad}}` za oglas na tistem mestu |
+| `content/posts/` | vodiči in članki (Markdown). `game:` = igra, `sources:` = wiki strani za nadzor, `{{ad}}` = oglas |
+| `games/<igra>/` | zbiralnik podatkov (`scrape.js`) in generator strani (`pages.js`) za vsako igro |
+| `data/<igra>/` | preneseni podatki + stanje nadzora |
+| `reports/` | tedenska poročila o spremembah |
 | `content/pages/` | O nas, Kontakt, Zasebnost, 404 |
 | `src/tools/` | orodji: brezplačne igre, PC tier |
 | `src/templates.js` | videz HTML strani |

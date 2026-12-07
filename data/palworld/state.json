@@ -1,0 +1,90 @@
+{
+ "news": [
+  "1851095567575831",
+  "1850460852986596",
+  "1849827110442979",
+  "1847920302229254",
+  "1846651706695192"
+ ],
+ "revisions": {
+  "Breeding": {
+   "revid": 48139,
+   "timestamp": "2026-12-06T16:13:10Z",
+   "comment": "/* External Tools */ please put it at the bottom",
+   "user": "BURG.L"
+  },
+  "Passive Skills": {
+   "revid": 45137,
+   "timestamp": "2026-10-18T11:58:10Z",
+   "comment": "/* Acquisition */",
+   "user": "-xDzrq"
+  },
+  "Cakes": {
+   "revid": 44417,
+   "timestamp": "2026-08-31T08:32:08Z",
+   "comment": "",
+   "user": "LordApollyon"
+  },
+  "Pal Surgery Table": {
+   "revid": 39110,
+   "timestamp": "2026-07-30T22:37:48Z",
+   "comment": "Updating Structure Page, Updated Infobox,Updated Crafting Recipe",
+   "user": "Nikki Bot"
+  },
+  "Artisan": {
+   "revid": 45687,
+   "timestamp": "2026-10-24T11:43:55Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Serious": {
+   "revid": 45698,
+   "timestamp": "2026-10-24T11:48:13Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Legend": {
+   "revid": 45841,
+   "timestamp": "2026-10-25T17:17:13Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Musclehead": {
+   "revid": 45697,
+   "timestamp": "2026-10-24T11:47:52Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Remarkable Craftsmanship": {
+   "revid": 45734,
+   "timestamp": "2026-10-24T19:00:41Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Serenity": {
+   "revid": 45685,
+   "timestamp": "2026-10-24T11:42:57Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Philanthropist": {
+   "revid": 45849,
+   "timestamp": "2026-10-25T17:26:30Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Insomnia": {
+   "revid": 45703,
+   "timestamp": "2026-10-24T11:51:30Z",
+   "comment": "",
+   "user": "-xDzrq"
+  },
+  "Pal Eggs": {
+   "revid": 46975,
+   "timestamp": "2026-11-10T14:04:13Z",
+   "comment": "Stray line",
+   "user": "-xDzrq"
+  }
+ },
+ "lastRun": "2026-12-07T22:25:51.718Z"
+}

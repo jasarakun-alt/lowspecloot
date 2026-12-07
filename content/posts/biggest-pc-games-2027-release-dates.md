@@ -4,7 +4,7 @@ description: Every big 2027 game confirmed for PC with a verified release date o
 date: 2026-12-04
 category: news
 tags: [2027 games, release dates, pc games]
-game: 2027
+label: 2027
 ---
 *Last checked: 7 December 2026. Release dates often move.*
 

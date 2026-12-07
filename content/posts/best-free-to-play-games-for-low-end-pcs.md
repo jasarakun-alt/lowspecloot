@@ -4,7 +4,7 @@ description: Eleven well-known free-to-play PC games that run on modest hardware
 date: 2026-11-27
 category: guides
 tags: [free to play, low end pc, best games]
-game: F2P
+label: F2P
 ---
 You do not need a gaming rig to have a good time. Plenty of popular free-to-play games run on older laptops and budget desktops, and they cost nothing to try. Here are eleven well-known options, how demanding each one is, and settings that help on weak hardware.
 

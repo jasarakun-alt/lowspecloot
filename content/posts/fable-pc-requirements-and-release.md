@@ -4,7 +4,7 @@ description: Fable launches 23 February 2027 on PC, Xbox and PS5. Here are the S
 date: 2026-11-30
 category: news
 tags: [fable, system requirements, release date]
-game: FAB
+label: FAB
 ---
 *Last checked: 7 December 2026. Release dates often move.*
 

@@ -4,7 +4,7 @@ description: SSD vs HDD for gaming explained simply. Load times, open-world stut
 date: 2026-11-26
 category: pc-performance
 tags: [ssd, hdd, load times]
-game: SSD
+label: SSD
 ---
 If your games still live on a hard disk, an SSD is probably the single most noticeable upgrade you can make for the money. It will not raise your frame rate much, but it cuts load times, reduces stutter in big games and, increasingly, it is a requirement. Here is what changes, what does not, and how to move your games.
 

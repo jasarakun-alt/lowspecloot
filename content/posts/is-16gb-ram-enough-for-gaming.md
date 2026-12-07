@@ -4,7 +4,7 @@ description: Is 16GB of RAM enough for gaming in 2026? We compare 8, 16 and 32GB
 date: 2026-11-21
 category: pc-performance
 tags: [ram, 16gb, dual channel]
-game: RAM
+label: RAM
 ---
 For most people in 2026, 16 GB of RAM is enough for gaming, and it is the amount we would aim for on any new build or upgrade. 8 GB is now a real limit in many new games, and 32 GB helps only in specific cases. Below we explain why, plus how RAM speed and dual channel matter, and how to check what your own games actually use.
 

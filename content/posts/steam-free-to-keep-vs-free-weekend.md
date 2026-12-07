@@ -4,7 +4,7 @@ description: Free to keep, free weekend and free-to-play all say free on Steam, 
 date: 2026-11-24
 category: free-games
 tags: [steam, free to keep, free weekend]
-game: STM
+label: STM
 ---
 Steam uses the word "free" for several very different things, and mixing them up leads to disappointment: a game you thought you owned disappears after a weekend. This guide explains free to keep, free weekends and free-to-play, how to find each one, and how to stay away from fake "free Steam game" links.
 

@@ -100,8 +100,9 @@ function build() {
   const posts = fs.readdirSync(postsDir).filter(f => f.endsWith('.md') && !f.startsWith('.')).map(f => {
     const p = parseFile(path.join(postsDir, f));
     p.slug = p.slug || f.replace(/\.md$/, '');
-    p.url = `/${p.slug}/`;
+    p.url = p.game && site.games[p.game] ? `/${p.game}/${p.slug}/` : `/${p.slug}/`;
     p.tags = p.tags || [];
+    p.sources = p.sources || [];
     p.category = p.category || 'novice';
     return p;
   }).filter(p => p.draft !== 'true').sort((a, b) => (b.date || '').localeCompare(a.date || ''));
@@ -110,9 +111,23 @@ function build() {
   for (const p of posts) {
     const md = markdown(p.body);
     const related = posts.filter(o => o !== p && (o.category === p.category || o.tags.some(t => p.tags.includes(t)))).slice(0, 3);
-    write(`${p.slug}/index.html`, T.post(site, p, md, related));
+    write(`${p.url.slice(1)}index.html`, T.post(site, p, md, related));
   }
   write('index.html', T.home(site, posts));
+
+  // IGRE: središčna stran + strani, ki jih ustvari igra sama iz svojih podatkov (games/<id>/pages.js)
+  const gameUrls = [];
+  for (const [id, g] of Object.entries(site.games)) {
+    const gPosts = posts.filter(p => p.game === id);
+    const dataDir = path.join(ROOT, 'data', id);
+    const data = {};
+    if (fs.existsSync(dataDir)) for (const f of fs.readdirSync(dataDir).filter(f => f.endsWith('.json') && !f.startsWith('.'))) data[f.replace(/\.json$/, '')] = JSON.parse(fs.readFileSync(path.join(dataDir, f), 'utf8'));
+    let extra = { hubTools: [], hubHtml: '', urls: [] };
+    const pj = path.join(ROOT, 'games', id, 'pages.js');
+    if (fs.existsSync(pj)) extra = require(pj)({ site, game: { id, ...g }, posts: gPosts, data, T, markdown, write, esc, slugify, root: ROOT, out: OUT }) || extra;
+    write(`${id}/index.html`, T.gameHub(site, { id, ...g }, gPosts, data, extra));
+    gameUrls.push(`/${id}/`, ...(extra.urls || []));
+  }
   const cats = {};
   Object.keys(site.categories).forEach(c => cats[c] = []);
   posts.forEach(p => (cats[p.category] = cats[p.category] || []).push(p));
@@ -136,12 +151,12 @@ function build() {
   }
 
   // SEO datoteke
-  const urls = ['/', ...posts.map(p => p.url), ...Object.keys(cats).map(c => `/category/${c}/`), ...pages.filter(f => f !== '404.md').map(f => `/${f.replace(/\.md$/, '')}/`), ...tools.map(f => `/${f.replace(/\.html$/, '')}/`)];
+  const urls = ['/', ...gameUrls, ...posts.map(p => p.url), ...Object.keys(cats).map(c => `/category/${c}/`), ...pages.filter(f => f !== '404.md').map(f => `/${f.replace(/\.md$/, '')}/`), ...tools.map(f => `/${f.replace(/\.html$/, '')}/`)];
   write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${site.url}${u}</loc></url>`).join('\n')}\n</urlset>\n`);
   write('robots.txt', `User-agent: *\nAllow: /\nSitemap: ${site.url}/sitemap.xml\n`);
   write('rss.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${esc(site.name)}</title><link>${site.url}</link><description>${esc(site.description)}</description>\n${posts.slice(0, 20).map(p => `<item><title>${esc(p.title)}</title><link>${site.url}${p.url}</link><guid>${site.url}${p.url}</guid><pubDate>${new Date(p.date).toUTCString()}</pubDate><description>${esc(p.description || '')}</description></item>`).join('\n')}\n</channel></rss>\n`);
   if (site.ads.adsenseClient) write('ads.txt', `google.com, ${site.ads.adsenseClient.replace('ca-', '')}, DIRECT, f08c47fec0942fa0\n`);
-  console.log(`✔ Zgrajeno: ${posts.length} člankov, ${pages.length} strani, ${tools.length} orodij -> dist/`);
+  console.log(`✔ Zgrajeno: ${posts.length} člankov, ${gameUrls.length} strani iger, ${pages.length} strani, ${tools.length} orodij -> dist/`);
 }
 
 function serve() {

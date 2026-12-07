@@ -63,7 +63,7 @@ function foot(site) {
 }
 
 const card = p => `<article class="card">
-  <a href="${p.url}" class="card-img" style="--h:${p.hue || (p.slug.length * 37) % 360}">${p.image ? `<img src="${p.image}" alt="" loading="lazy">` : `<span>${esc((p.game || p.title).slice(0, 2).toUpperCase())}</span>`}</a>
+  <a href="${p.url}" class="card-img" style="--h:${p.hue || (p.slug.length * 37) % 360}">${p.image ? `<img src="${p.image}" alt="" loading="lazy">` : `<span>${esc((p.label || p.title).slice(0, 4).toUpperCase())}</span>`}</a>
   <div class="card-body">
     <span class="pill">${esc(p.categoryLabel || p.category)}</span>
     <h3><a href="${p.url}">${esc(p.title)}</a></h3>
@@ -72,19 +72,24 @@ const card = p => `<article class="card">
   </div>
 </article>`;
 
-function label(site, posts) { posts.forEach(p => p.categoryLabel = site.categories[p.category] || p.category); return posts; }
+function label(site, posts) { posts.forEach(p => p.categoryLabel = p.game && site.games[p.game] ? site.games[p.game].name : (site.categories[p.category] || p.category)); return posts; }
+
+const gameCard = (id, g, n) => `<a class="game-card" href="/${id}/" style="--gc:${g.color}"><span class="gc-ico">${esc(g.short)}</span><div><h3>${esc(g.name)}</h3><p>${esc(g.blurb)}</p><small>${n} guides & tools →</small></div></a>`;
 
 function home(site, posts) {
   label(site, posts);
-  const [hero, ...rest] = posts;
+  const hero = posts.find(p => p.game) || posts[0];
+  const rest = posts.filter(p => p !== hero);
   return head(site, { jsonld: { '@context': 'https://schema.org', '@type': 'WebSite', name: site.name, url: site.url } }) + `
 <section class="hero">
   <div><span class="kicker">${esc(site.tagline)}</span><h1>${esc(site.heroTitle)}</h1><p>${esc(site.heroText)}</p>
   <div class="hero-cta">${site.heroLinks.map((l, i) => `<a class="btn ${i ? 'ghost' : ''}" href="${l.url}">${esc(l.label)}</a>`).join('')}</div></div>
   ${hero ? `<a class="hero-post" href="${hero.url}"><span class="pill">Latest</span><h2>${esc(hero.title)}</h2><p>${esc(hero.description || '')}</p></a>` : ''}
 </section>
+<h2 class="sec">Pick your game</h2>
+<div class="games">${Object.entries(site.games).map(([id, g]) => gameCard(id, g, posts.filter(p => p.game === id).length + (g.toolCount || 0))).join('')}</div>
 <div class="layout"><div>
-<h2 class="sec">Latest articles</h2>
+<h2 class="sec">Latest guides</h2>
 <div class="grid">${rest.map(card).join('')}</div>
 </div>
 <aside class="side">${sidebar(site, posts)}</aside></div>` + foot(site);
@@ -92,7 +97,8 @@ function home(site, posts) {
 
 function sidebar(site) {
   const posts = site._posts || [];
-  return `<div class="box"><h4>Categories</h4>${Object.entries(site.categories).map(([k, v]) => `<a class="side-link" href="/category/${k}/">${esc(v)} <small>${posts.filter(p => p.category === k).length}</small></a>`).join('')}</div>
+  return `<div class="box"><h4>Games</h4>${Object.entries(site.games).map(([id, g]) => `<a class="side-link" href="/${id}/">${esc(g.name)} <small>›</small></a>`).join('')}</div>
+<div class="box"><h4>PC & free games</h4>${Object.entries(site.categories).map(([k, v]) => `<a class="side-link" href="/category/${k}/">${esc(v)} <small>${posts.filter(p => p.category === k).length}</small></a>`).join('')}</div>
 ${adSlot(site, 'sidebar')}
 <div class="box"><h4>Tools</h4>${site.tools.map(t => `<a class="side-link" href="${t.url}">${esc(t.label)}</a>`).join('')}</div>`;
 }
@@ -107,12 +113,13 @@ function post(site, p, md, related) {
   const jsonld = { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, datePublished: p.date, dateModified: p.updated || p.date, author: { '@type': 'Person', name: p.author || site.author }, publisher: { '@type': 'Organization', name: site.name } };
   return head(site, { title: p.title, description: p.description, url: p.url, image: p.image, type: 'article', jsonld }) + `
 <div class="layout"><article class="post">
-  <nav class="crumbs"><a href="/">Home</a> › <a href="/category/${p.category}/">${esc(p.categoryLabel)}</a></nav>
+  <nav class="crumbs"><a href="/">Home</a> › ${p.game && site.games[p.game] ? `<a href="/${p.game}/">${esc(site.games[p.game].name)}</a>` : `<a href="/category/${p.category}/">${esc(p.categoryLabel)}</a>`}</nav>
   <h1>${esc(p.title)}</h1>
   <div class="meta">${esc(p.author || site.author)} · <time datetime="${p.date}">${fmtDate(p.date)}</time>${p.updated ? ` · updated ${fmtDate(p.updated)}` : ''} · ${p.readMin} min read</div>
   ${p.description ? `<p class="lead">${esc(p.description)}</p>` : ''}
   ${md.toc.length > 2 ? `<details class="toc" open><summary>On this page</summary><ol>${md.toc.map(t => `<li><a href="#${t.id}">${esc(t.text)}</a></li>`).join('')}</ol></details>` : ''}
   <div class="prose">${md.html}</div>
+  ${p.game && site.games[p.game] ? `<p class="note">Game data on ${esc(site.games[p.game].name)} pages is checked weekly against official patch notes and community sources.${site.games[p.game].attribution ? ' ' + site.games[p.game].attribution : ''}</p>` : ''}
   ${adSlot(site, 'after-article')}
   ${p.tags.length ? `<div class="tags">${p.tags.map(t => `<span class="pill">#${esc(t)}</span>`).join('')}</div>` : ''}
   ${related.length ? `<h2 class="sec">Read next</h2><div class="grid g3">${related.map(card).join('')}</div>` : ''}
@@ -127,4 +134,25 @@ function tool(site, t, html) {
   return head(site, { title: t.title, description: t.description, url: t.url, lang: t.lang }) + `<div class="layout"><div class="post"><h1>${esc(t.title)}</h1><p class="lead">${esc(t.description)}</p>${html}${adSlot(site, 'after-article')}</div><aside class="side">${sidebar(site, [])}</aside></div>` + foot(site);
 }
 
-module.exports = { adSlot, home, post, page, listPage, tool };
+// Splošen ovoj za strani, ki jih ustvarijo igre (games/<id>/pages.js)
+function wrap(site, meta, html, { crumbs = [], side = true } = {}) {
+  return head(site, meta) + `<div class="${side ? 'layout' : ''}"><div class="post">${crumbs.length ? `<nav class="crumbs"><a href="/">Home</a>${crumbs.map(c => ` › <a href="${c.url}">${esc(c.label)}</a>`).join('')}</nav>` : ''}${html}${adSlot(site, 'after-article')}</div>${side ? `<aside class="side">${sidebar(site)}</aside>` : ''}</div>` + foot(site);
+}
+
+function gameHub(site, g, posts, data, extra) {
+  label(site, posts);
+  const news = data.news || [];
+  const jsonld = { '@context': 'https://schema.org', '@type': 'CollectionPage', name: `${g.name} guides`, url: `${site.url}/${g.id}/` };
+  return head(site, { title: `${g.name} guides, tools & updates`, description: g.description, url: `/${g.id}/`, jsonld }) + `
+<section class="game-hero" style="--gc:${g.color}"><span class="gc-ico big">${esc(g.short)}</span><div><span class="kicker">Game hub</span><h1>${esc(g.name)}</h1><p>${esc(g.description)}</p></div></section>
+<div class="layout"><div>
+${(extra.hubTools || []).length ? `<h2 class="sec">Tools & databases</h2><div class="tools">${extra.hubTools.map(t => `<a class="tool-card" href="${t.url}"><strong>${esc(t.label)}</strong><span>${esc(t.text)}</span></a>`).join('')}</div>` : ''}
+<h2 class="sec">${esc(g.name)} guides</h2>
+${posts.length ? `<div class="grid">${posts.map(card).join('')}</div>` : '<p>Guides coming soon.</p>'}
+${extra.hubHtml || ''}
+${news.length ? `<h2 class="sec">Latest official updates</h2><ul class="news">${news.slice(0, 5).map(n => `<li><a href="${esc(n.url)}" target="_blank" rel="noopener nofollow">${esc(n.title)}</a> <small>${fmtDate(n.date)}</small></li>`).join('')}</ul><p class="note">From the developer's official Steam announcements. We re-check our ${esc(g.name)} pages after every update.</p>` : ''}
+${g.attribution ? `<p class="note">${g.attribution}</p>` : ''}
+</div><aside class="side">${sidebar(site)}</aside></div>` + foot(site);
+}
+
+module.exports = { adSlot, home, post, page, listPage, tool, wrap, gameHub, esc, fmtDate };

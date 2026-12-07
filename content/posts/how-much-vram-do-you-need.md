@@ -4,7 +4,7 @@ description: A plain guide to VRAM for 1080p, 1440p and 4K gaming in 2026: what 
 date: 2026-11-22
 category: pc-performance
 tags: [vram, graphics card, texture settings]
-game: VRAM
+label: VRAM
 ---
 VRAM is the memory on your graphics card, and it is one of the most common reasons a PC that looks fast on paper suddenly stutters in a new game. The good news is that you can usually fix a VRAM problem with a couple of settings instead of a new card. Here is how much you realistically need and what to do when you are short.
 

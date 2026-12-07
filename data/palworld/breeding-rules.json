@@ -1,0 +1,607 @@
+{
+ "formula": "floor((rankA + rankB + 1) / 2), nearest eligible rank, ties -> lowest Paldeck index",
+ "sameSpecies": [
+  "Blazamut Ryu",
+  "Mimog",
+  "Xenovader",
+  "Xenogard",
+  "Grizzbolt",
+  "Lyleen",
+  "Orserk",
+  "Faleris",
+  "Shadowbeak",
+  "Selyne",
+  "Bastigor",
+  "Shaolong",
+  "Silvance",
+  "Dandilord",
+  "Bellanoir Libero",
+  "Xenolord",
+  "Hartalis",
+  "Paladius",
+  "Necromus",
+  "Frostallion",
+  "Neptilius",
+  "Jetragon"
+ ],
+ "special": [
+  {
+   "child": "Fuack Ignis",
+   "parents": [
+    "Fuack",
+    "Flambelle"
+   ]
+  },
+  {
+   "child": "Celaray Lux",
+   "parents": [
+    "Celaray",
+    "Univolt"
+   ]
+  },
+  {
+   "child": "Croajiro Noct",
+   "parents": [
+    "Croajiro",
+    "Bushi Noct"
+   ]
+  },
+  {
+   "child": "Jolthog Cryst",
+   "parents": [
+    "Jolthog",
+    "Pengullet"
+   ]
+  },
+  {
+   "child": "Pengullet Lux",
+   "parents": [
+    "Pengullet",
+    "Sparkit"
+   ]
+  },
+  {
+   "child": "Penking Lux",
+   "parents": [
+    "Penking",
+    "Rayhound"
+   ]
+  },
+  {
+   "child": "Kingpaca Cryst",
+   "parents": [
+    "Kingpaca",
+    "Reindrix"
+   ]
+  },
+  {
+   "child": "Tanzee Ignis",
+   "parents": [
+    "Tanzee",
+    "Flambelle"
+   ]
+  },
+  {
+   "child": "Mau Cryst",
+   "parents": [
+    "Mau",
+    "Pengullet"
+   ]
+  },
+  {
+   "child": "Foxparks Cryst",
+   "parents": [
+    "Foxparks",
+    "Foxcicle"
+   ]
+  },
+  {
+   "child": "Killamari Primo",
+   "parents": [
+    "Killamari",
+    "Ribbuny"
+   ]
+  },
+  {
+   "child": "Eikthyrdeer Terra",
+   "parents": [
+    "Eikthyrdeer",
+    "Hangyu"
+   ]
+  },
+  {
+   "child": "Caprity Noct",
+   "parents": [
+    "Caprity",
+    "Tarantriss"
+   ]
+  },
+  {
+   "child": "Turtacle Terra",
+   "parents": [
+    "Turtacle",
+    "Digtoise"
+   ]
+  },
+  {
+   "child": "Hangyu Cryst",
+   "parents": [
+    "Hangyu",
+    "Swee"
+   ]
+  },
+  {
+   "child": "Woolipop Terra",
+   "parents": [
+    "Woolipop",
+    "Kikit"
+   ]
+  },
+  {
+   "child": "Azurobe Cryst",
+   "parents": [
+    "Azurobe",
+    "Frostplume"
+   ]
+  },
+  {
+   "child": "Ribbuny Botan",
+   "parents": [
+    "Ribbuny",
+    "Bristla"
+   ]
+  },
+  {
+   "child": "Gloopie Primo",
+   "parents": [
+    "Gloopie",
+    "Valentail"
+   ]
+  },
+  {
+   "child": "Univolt Cryst",
+   "parents": [
+    "Univolt",
+    "Frostplume"
+   ]
+  },
+  {
+   "child": "Gobfin Ignis",
+   "parents": [
+    "Gobfin",
+    "Rooby"
+   ]
+  },
+  {
+   "child": "Loupmoon Cryst",
+   "parents": [
+    "Loupmoon",
+    "Sweepa"
+   ]
+  },
+  {
+   "child": "Elphidran Aqua",
+   "parents": [
+    "Elphidran",
+    "Surfent"
+   ]
+  },
+  {
+   "child": "Vanwyrm Cryst",
+   "parents": [
+    "Vanwyrm",
+    "Foxcicle"
+   ]
+  },
+  {
+   "child": "Polapup Terra",
+   "parents": [
+    "Polapup",
+    "Surfent Terra"
+   ]
+  },
+  {
+   "child": "Leezpunk Ignis",
+   "parents": [
+    "Leezpunk",
+    "Flambelle"
+   ]
+  },
+  {
+   "child": "Gorirat Terra",
+   "parents": [
+    "Gorirat",
+    "Kikit"
+   ]
+  },
+  {
+   "child": "Surfent Terra",
+   "parents": [
+    "Surfent",
+    "Dumud"
+   ]
+  },
+  {
+   "child": "Robinquill Terra",
+   "parents": [
+    "Robinquill",
+    "Fuddler"
+   ]
+  },
+  {
+   "child": "Wixen Noct",
+   "parents": [
+    "Wixen",
+    "Katress"
+   ]
+  },
+  {
+   "child": "Katress Ignis",
+   "parents": [
+    "Katress",
+    "Wixen"
+   ]
+  },
+  {
+   "child": "Helzephyr Lux",
+   "parents": [
+    "Helzephyr",
+    "Beakon"
+   ]
+  },
+  {
+   "child": "Elgrove Cryst",
+   "parents": [
+    "Elgrove",
+    "Pierdon Cryst"
+   ]
+  },
+  {
+   "child": "Fenglope Lux",
+   "parents": [
+    "Fenglope",
+    "Azurmane"
+   ]
+  },
+  {
+   "child": "Dinossom Lux",
+   "parents": [
+    "Dinossom",
+    "Rayhound"
+   ]
+  },
+  {
+   "child": "Bushi Noct",
+   "parents": [
+    "Bushi",
+    "Sootseer"
+   ]
+  },
+  {
+   "child": "Mammorest Cryst",
+   "parents": [
+    "Mammorest",
+    "Wumpo"
+   ]
+  },
+  {
+   "child": "Finsider Ignis",
+   "parents": [
+    "Finsider",
+    "Gobfin Ignis"
+   ]
+  },
+  {
+   "child": "Petallia Ignis",
+   "parents": [
+    "Petallia",
+    "Bushi"
+   ]
+  },
+  {
+   "child": "Incineram Noct",
+   "parents": [
+    "Incineram",
+    "Maraith"
+   ]
+  },
+  {
+   "child": "Dazzi Noct",
+   "parents": [
+    "Dazzi",
+    "Omascul"
+   ]
+  },
+  {
+   "child": "Pyrin Noct",
+   "parents": [
+    "Pyrin",
+    "Katress"
+   ]
+  },
+  {
+   "child": "Relaxaurus Lux",
+   "parents": [
+    "Relaxaurus",
+    "Sparkit"
+   ]
+  },
+  {
+   "child": "Beakon Cryst",
+   "parents": [
+    "Beakon",
+    "Frostplume"
+   ]
+  },
+  {
+   "child": "Ghangler Ignis",
+   "parents": [
+    "Ghangler",
+    "Sootseer"
+   ]
+  },
+  {
+   "child": "Rayhound Cryst",
+   "parents": [
+    "Rayhound",
+    "Foxcicle"
+   ]
+  },
+  {
+   "child": "Menasting Terra",
+   "parents": [
+    "Menasting",
+    "Knocklem"
+   ]
+  },
+  {
+   "child": "Needoll Noct",
+   "parents": [
+    "Needoll",
+    "Prunelia"
+   ]
+  },
+  {
+   "child": "Mossanda Lux",
+   "parents": [
+    "Mossanda",
+    "Grizzbolt"
+   ]
+  },
+  {
+   "child": "Chillet Ignis",
+   "parents": [
+    "Chillet",
+    "Arsox"
+   ]
+  },
+  {
+   "child": "Moldron Cryst",
+   "parents": [
+    "Moldron",
+    "Reptyro Cryst"
+   ]
+  },
+  {
+   "child": "Broncherry Aqua",
+   "parents": [
+    "Broncherry",
+    "Fuack"
+   ]
+  },
+  {
+   "child": "Dumud Gild",
+   "parents": [
+    "Dumud",
+    "Eikthyrdeer Terra"
+   ]
+  },
+  {
+   "child": "Kitsun Noct",
+   "parents": [
+    "Kitsun",
+    "Nyafia"
+   ]
+  },
+  {
+   "child": "Blazehowl Noct",
+   "parents": [
+    "Blazehowl",
+    "Felbat"
+   ]
+  },
+  {
+   "child": "Warsect Terra",
+   "parents": [
+    "Warsect",
+    "Digtoise"
+   ]
+  },
+  {
+   "child": "Sibelyx Primo",
+   "parents": [
+    "Sibelyx",
+    "Lapure"
+   ]
+  },
+  {
+   "child": "Jormuntide Ignis",
+   "parents": [
+    "Jormuntide",
+    "Blazehowl"
+   ]
+  },
+  {
+   "child": "Suzaku Aqua",
+   "parents": [
+    "Suzaku",
+    "Jormuntide"
+   ]
+  },
+  {
+   "child": "Quivern Botan",
+   "parents": [
+    "Quivern",
+    "Lullu"
+   ]
+  },
+  {
+   "child": "Skutlass Ignis",
+   "parents": [
+    "Skutlass",
+    "Gobfin Ignis"
+   ]
+  },
+  {
+   "child": "Reptyro Cryst",
+   "parents": [
+    "Reptyro",
+    "Foxcicle"
+   ]
+  },
+  {
+   "child": "Starryon Primo",
+   "parents": [
+    "Starryon",
+    "Celesdir"
+   ]
+  },
+  {
+   "child": "Pierdon Cryst",
+   "parents": [
+    "Pierdon",
+    "Wumpo"
+   ]
+  },
+  {
+   "child": "Cryolinx Terra",
+   "parents": [
+    "Cryolinx",
+    "Dazemu"
+   ]
+  },
+  {
+   "child": "Dualith Noct",
+   "parents": [
+    "Dualith",
+    "Sootseer"
+   ]
+  },
+  {
+   "child": "Prixter Lux",
+   "parents": [
+    "Prixter",
+    "Helzephyr Lux"
+   ]
+  },
+  {
+   "child": "Tetroise Primo",
+   "parents": [
+    "Tetroise",
+    "Celesdir"
+   ]
+  },
+  {
+   "child": "Nitemary Botan",
+   "parents": [
+    "Nitemary",
+    "Petallia"
+   ]
+  },
+  {
+   "child": "Smokie Cryst",
+   "parents": [
+    "Smokie",
+    "Munchill"
+   ]
+  },
+  {
+   "child": "Whalaska Ignis",
+   "parents": [
+    "Whalaska",
+    "Chillet Ignis"
+   ]
+  },
+  {
+   "child": "Celesdir Noct",
+   "parents": [
+    "Celesdir",
+    "Kitsun Noct"
+   ]
+  },
+  {
+   "child": "Knocklem Ignis",
+   "parents": [
+    "Knocklem",
+    "Ragnahawk"
+   ]
+  },
+  {
+   "child": "Snock Terra",
+   "parents": [
+    "Snock",
+    "Turtacle Terra"
+   ]
+  },
+  {
+   "child": "Solmora Lux",
+   "parents": [
+    "Solmora",
+    "Slowatt"
+   ]
+  },
+  {
+   "child": "Eidrolon Ignis",
+   "parents": [
+    "Eidrolon",
+    "Suzaku"
+   ]
+  },
+  {
+   "child": "Lyleen Noct",
+   "parents": [
+    "Lyleen",
+    "Menasting"
+   ]
+  },
+  {
+   "child": "Faleris Aqua",
+   "parents": [
+    "Faleris",
+    "Jormuntide"
+   ]
+  },
+  {
+   "child": "Frostallion Noct",
+   "parents": [
+    "Frostallion",
+    "Helzephyr"
+   ]
+  },
+  {
+   "child": "Celesdir",
+   "parents": [
+    "Gildane",
+    "Eikthyrdeer Terra"
+   ]
+  }
+ ],
+ "genderDependent": [
+  {
+   "parents": [
+    "Katress",
+    "Wixen"
+   ],
+   "results": [
+    {
+     "child": "Wixen Noct",
+     "when": "female Wixen"
+    },
+    {
+     "child": "Katress Ignis",
+     "when": "female Katress"
+    }
+   ]
+  }
+ ]
+}

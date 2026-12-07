@@ -1,17 +1,17 @@
 {
   "name": "LowSpecLoot",
-  "tagline": "Free games and honest PC tips for normal PCs",
-  "description": "LowSpecLoot tracks every free game on Epic, Steam, GOG and more, and tells you how to run new releases on the PC you actually have.",
-  "heroTitle": "Never miss a free game again.",
-  "heroText": "A live tracker for this week's free games, honest low-spec PC tips and straight answers about the big releases — GTA VI, Fable, Metro 2039 and more.",
+  "tagline": "Game guides, tools and data – checked every week",
+  "description": "Clear, up-to-date game guides and tools: Palworld breeding calculator and Pal database, Stardew Valley guides, and honest PC tips. Checked weekly against game updates.",
+  "heroTitle": "Game guides that stay up to date.",
+  "heroText": "Breeding combos, Pal stats, farming plans and more – built from game data and re-checked every week after patches.",
   "heroLinks": [
     {
-      "label": "Free games this week",
-      "url": "/free-games/"
+      "label": "Palworld breeding calculator",
+      "url": "/palworld/breeding-calculator/"
     },
     {
-      "label": "Check your PC tier",
-      "url": "/pc-tier/"
+      "label": "Stardew Valley guides",
+      "url": "/stardew-valley/"
     }
   ],
   "url": "https://jasarakun-alt.github.io/lowspecloot",
@@ -20,24 +20,24 @@
   "logoSvg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\"4\" y=\"12\" width=\"24\" height=\"15\" rx=\"3\" fill=\"#1d2450\" stroke=\"#7cf29a\" stroke-width=\"2.2\"/><path d=\"M4 15c0-5 5-9 12-9s12 4 12 9\" fill=\"none\" stroke=\"#7cf29a\" stroke-width=\"2.2\"/><rect x=\"13\" y=\"14\" width=\"6\" height=\"7\" rx=\"1.5\" fill=\"#ffd166\"/><path d=\"M8 24h4M20 24h4\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".7\"/></svg>",
   "nav": [
     {
-      "label": "Free games",
-      "url": "/free-games/"
+      "label": "Palworld",
+      "url": "/palworld/"
     },
     {
-      "label": "PC tier",
-      "url": "/pc-tier/"
+      "label": "Breeding calculator",
+      "url": "/palworld/breeding-calculator/"
     },
     {
-      "label": "Guides",
-      "url": "/category/guides/"
+      "label": "Stardew Valley",
+      "url": "/stardew-valley/"
     },
     {
-      "label": "PC performance",
+      "label": "PC tips",
       "url": "/category/pc-performance/"
     },
     {
-      "label": "News",
-      "url": "/category/news/"
+      "label": "Free games",
+      "url": "/free-games/"
     }
   ],
   "footer": [
@@ -85,5 +85,25 @@
     }
   },
   "analytics": "",
-  "base": "/lowspecloot"
+  "base": "/lowspecloot",
+  "games": {
+    "palworld": {
+      "name": "Palworld",
+      "short": "PAL",
+      "color": "#4fc3f7",
+      "blurb": "Breeding calculator, every Pal's combos, stats and work suitability.",
+      "description": "Palworld breeding calculator, a full Pal database with breeding combos for every Pal, best Pals for each base job, and guides. Data re-checked weekly.",
+      "attribution": "Pal data adapted from the <a href=\"https://palworld.wiki.gg\" target=\"_blank\" rel=\"noopener\">Palworld Wiki</a> (wiki.gg), licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>. Our Palworld data pages are shared under the same license. Palworld is a trademark of Pocketpair, Inc.",
+      "toolCount": 3
+    },
+    "stardew-valley": {
+      "name": "Stardew Valley",
+      "short": "SDV",
+      "color": "#8bc34a",
+      "blurb": "Farming, money-making and friendship guides, written plainly.",
+      "description": "Stardew Valley guides: best crops for every season, how to make money fast, and practical tips for new farmers. Re-checked after every game update.",
+      "attribution": "Stardew Valley is a trademark of ConcernedApe LLC. Our guides are written independently.",
+      "toolCount": 0
+    }
+  }
 }

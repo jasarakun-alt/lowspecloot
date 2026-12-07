@@ -1,0 +1,19 @@
+{
+ "date": "2026-12-07",
+ "games": {
+  "palworld": {
+   "dataChanges": 0,
+   "news": 0,
+   "wikiChanges": 0,
+   "errors": []
+  },
+  "stardew-valley": {
+   "dataChanges": 0,
+   "news": 0,
+   "wikiChanges": 0,
+   "errors": []
+  }
+ },
+ "guidesToReview": [],
+ "changed": false
+}

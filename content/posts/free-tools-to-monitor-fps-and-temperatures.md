@@ -4,7 +4,7 @@ description: The best free tools for watching fps, GPU and CPU usage and tempera
 date: 2026-11-28
 category: pc-performance
 tags: [monitoring, fps counter, temperatures]
-game: FPS
+label: FPS
 ---
 You cannot fix a slow game if you do not know what is slow. A few free tools will show your frame rate, GPU and CPU usage and temperatures right on screen, and the numbers usually point straight at the cause. Here are the tools worth installing and how to read what they tell you.
 

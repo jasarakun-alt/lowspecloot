@@ -1,0 +1,7987 @@
+[
+ {
+  "name": "Lamball",
+  "no": "001",
+  "breedingRank": 3050,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 1,
+   "Handiwork": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fluffy Shield",
+  "nocturnal": false,
+  "sellPrice": 100,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Cattiva",
+  "no": "002",
+  "breedingRank": 2760,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Mining": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Cat Helper",
+  "nocturnal": false,
+  "sellPrice": 100,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Chikipi",
+  "no": "003",
+  "breedingRank": 3080,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 1,
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Egg Layer",
+  "nocturnal": false,
+  "sellPrice": 100,
+  "hunger": 1,
+  "stats": {
+   "hp": 60,
+   "attack": 60,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 375,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Lifmunk",
+  "no": "004",
+  "breedingRank": 3020,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Lumbering": 1,
+   "Medicine Production": 1,
+   "Planting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Lifmunk Recoil",
+  "nocturnal": false,
+  "sellPrice": 101,
+  "hunger": 1,
+  "stats": {
+   "hp": 75,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Fuack",
+  "no": "005",
+  "breedingRank": 2980,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Surfing Slam",
+  "nocturnal": false,
+  "sellPrice": 112,
+  "hunger": 1,
+  "stats": {
+   "hp": 60,
+   "attack": 80,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Fuack Ignis",
+  "no": "005B",
+  "breedingRank": 2300,
+  "eligibleChild": false,
+  "elements": [
+   "Fire",
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Kindling": 2,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fire Tackle",
+  "nocturnal": false,
+  "sellPrice": 134,
+  "hunger": 1,
+  "stats": {
+   "hp": 60,
+   "attack": 85,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Vixy",
+  "no": "006",
+  "breedingRank": 3060,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 1,
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Dig Here!",
+  "nocturnal": false,
+  "sellPrice": 100,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 350,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Celaray",
+  "no": "007",
+  "breedingRank": 2740,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Medium",
+  "partnerSkill": "Zephyr Glider",
+  "nocturnal": false,
+  "sellPrice": 286,
+  "hunger": 2,
+  "stats": {
+   "hp": 80,
+   "attack": 70,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Celaray Lux",
+  "no": "007B",
+  "breedingRank": 2380,
+  "eligibleChild": false,
+  "elements": [
+   "Electric",
+   "Water"
+  ],
+  "work": {
+   "Generating Electricity": 2,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Medium",
+  "partnerSkill": "Jolt Glider",
+  "nocturnal": false,
+  "sellPrice": 343,
+  "hunger": 2,
+  "stats": {
+   "hp": 80,
+   "attack": 75,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Cremis",
+  "no": "008",
+  "breedingRank": 2890,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 2,
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fluffy Wool",
+  "nocturnal": false,
+  "sellPrice": 142,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Croajiro",
+  "no": "009",
+  "breedingRank": 2600,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Leap Stance",
+  "nocturnal": false,
+  "sellPrice": 207,
+  "hunger": 2,
+  "stats": {
+   "hp": 80,
+   "attack": 100,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Croajiro Noct",
+  "no": "009B",
+  "breedingRank": 1860,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 2,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Shadow Stance",
+  "nocturnal": true,
+  "sellPrice": 213,
+  "hunger": 2,
+  "stats": {
+   "hp": 85,
+   "attack": 110,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Herbil",
+  "no": "010",
+  "breedingRank": 2630,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Planting": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Herbil Pulse",
+  "nocturnal": false,
+  "sellPrice": 111,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 75,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 350,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Teafant",
+  "no": "011",
+  "breedingRank": 3070,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Watering": 1
+  },
+  "size": "Medium",
+  "partnerSkill": "Soothing Shower",
+  "nocturnal": false,
+  "sellPrice": 100,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 60,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Gumoss",
+  "no": "012",
+  "breedingRank": 2950,
+  "eligibleChild": false,
+  "elements": [
+   "Grass",
+   "Ground"
+  ],
+  "work": {
+   "Planting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Logging Assistance",
+  "nocturnal": false,
+  "sellPrice": 131,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Pupperai",
+  "no": "013",
+  "breedingRank": 2930,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Lumbering": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Best Boy",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Clovee",
+  "no": "014",
+  "breedingRank": 2970,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Planting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Happy Clover",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 65,
+   "defense": 65,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Jolthog",
+  "no": "015",
+  "breedingRank": 3030,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Jolt Bomb",
+  "nocturnal": false,
+  "sellPrice": 106,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Jolthog Cryst",
+  "no": "015B",
+  "breedingRank": 2850,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Cold Bomb",
+  "nocturnal": false,
+  "sellPrice": 107,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 75,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Depresso",
+  "no": "016",
+  "breedingRank": 3000,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Farming": 1,
+   "Handiwork": 1,
+   "Mining": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Caffeine Inoculation",
+  "nocturnal": true,
+  "sellPrice": 105,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Pengullet",
+  "no": "017",
+  "breedingRank": 2960,
+  "eligibleChild": true,
+  "elements": [
+   "Ice",
+   "Water"
+  ],
+  "work": {
+   "Cooling": 1,
+   "Handiwork": 1,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Pengullet Launcher",
+  "nocturnal": false,
+  "sellPrice": 108,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 650
+  }
+ },
+ {
+  "name": "Pengullet Lux",
+  "no": "017B",
+  "breedingRank": 2490,
+  "eligibleChild": false,
+  "elements": [
+   "Electric",
+   "Water"
+  ],
+  "work": {
+   "Generating Electricity": 2,
+   "Handiwork": 1,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Pengullet Lux Launcher",
+  "nocturnal": false,
+  "sellPrice": 129,
+  "hunger": 2,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 650
+  }
+ },
+ {
+  "name": "Penking",
+  "no": "018",
+  "breedingRank": 2070,
+  "eligibleChild": true,
+  "elements": [
+   "Ice",
+   "Water"
+  ],
+  "work": {
+   "Cooling": 2,
+   "Handiwork": 2,
+   "Mining": 3,
+   "Transporting": 3,
+   "Watering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Brave Sailor",
+  "nocturnal": false,
+  "sellPrice": 541,
+  "hunger": 4,
+  "stats": {
+   "hp": 95,
+   "attack": 95,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Penking Lux",
+  "no": "018B",
+  "breedingRank": 1850,
+  "eligibleChild": false,
+  "elements": [
+   "Electric",
+   "Water"
+  ],
+  "work": {
+   "Generating Electricity": 3,
+   "Handiwork": 2,
+   "Mining": 3,
+   "Transporting": 3,
+   "Watering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Unyielding Storm Commander",
+  "nocturnal": false,
+  "sellPrice": 649,
+  "hunger": 4,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Hoocrates",
+  "no": "019",
+  "breedingRank": 2940,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Dark Knowledge",
+  "nocturnal": true,
+  "sellPrice": 105,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 380,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Melpaca",
+  "no": "020",
+  "breedingRank": 2720,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Pacapaca Wool",
+  "nocturnal": false,
+  "sellPrice": 274,
+  "hunger": 2,
+  "stats": {
+   "hp": 90,
+   "attack": 75,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Kingpaca",
+  "no": "021",
+  "breedingRank": 2220,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Extra Large",
+  "partnerSkill": "King of Muscles",
+  "nocturnal": false,
+  "sellPrice": 580,
+  "hunger": 4,
+  "stats": {
+   "hp": 120,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 170,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1040
+  }
+ },
+ {
+  "name": "Kingpaca Cryst",
+  "no": "021B",
+  "breedingRank": 1530,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Gathering": 2
+  },
+  "size": "Extra Large",
+  "partnerSkill": "King of Muscles",
+  "nocturnal": false,
+  "sellPrice": 610,
+  "hunger": 4,
+  "stats": {
+   "hp": 120,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 170,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1040
+  }
+ },
+ {
+  "name": "Daedream",
+  "no": "022",
+  "breedingRank": 2910,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Dream Chaser",
+  "nocturnal": true,
+  "sellPrice": 133,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 75,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Tanzee",
+  "no": "023",
+  "breedingRank": 2900,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Lumbering": 1,
+   "Planting": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Cheery Rifle",
+  "nocturnal": false,
+  "sellPrice": 128,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Tanzee Ignis",
+  "no": "023B",
+  "breedingRank": 2830,
+  "eligibleChild": false,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Kindling": 1,
+   "Lumbering": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Chipper Chimp Gunfire",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Nox",
+  "no": "024",
+  "breedingRank": 2920,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Kuudere",
+  "nocturnal": true,
+  "sellPrice": 148,
+  "hunger": 1,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Flambelle",
+  "no": "025",
+  "breedingRank": 2700,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Farming": 1,
+   "Handiwork": 1,
+   "Kindling": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Magma Tears",
+  "nocturnal": false,
+  "sellPrice": 250,
+  "hunger": 2,
+  "stats": {
+   "hp": 60,
+   "attack": 70,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 250,
+   "rideSprintSpeed": 375
+  }
+ },
+ {
+  "name": "Rooby",
+  "no": "026",
+  "breedingRank": 2870,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Farming": 1,
+   "Kindling": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Tiny Spark",
+  "nocturnal": false,
+  "sellPrice": 295,
+  "hunger": 1,
+  "stats": {
+   "hp": 75,
+   "attack": 70,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Mau",
+  "no": "027",
+  "breedingRank": 3040,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Farming": 1,
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Gold Digger",
+  "nocturnal": true,
+  "sellPrice": 100,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 60,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 475,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Mau Cryst",
+  "no": "027B",
+  "breedingRank": 2750,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 1,
+   "Farming": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Icy Whispers",
+  "nocturnal": false,
+  "sellPrice": 101,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 65,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 475,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Rushoar",
+  "no": "028",
+  "breedingRank": 2880,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Mining": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Hard Head",
+  "nocturnal": false,
+  "sellPrice": 168,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Foxparks",
+  "no": "029",
+  "breedingRank": 2990,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Huggy Fire",
+  "nocturnal": false,
+  "sellPrice": 104,
+  "hunger": 1,
+  "stats": {
+   "hp": 65,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Foxparks Cryst",
+  "no": "029B",
+  "breedingRank": 2500,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Huggy Frost",
+  "nocturnal": false,
+  "sellPrice": 141,
+  "hunger": 1,
+  "stats": {
+   "hp": 65,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Killamari",
+  "no": "030",
+  "breedingRank": 2770,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Transporting": 2,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fried Squid",
+  "nocturnal": true,
+  "sellPrice": 120,
+  "hunger": 2,
+  "stats": {
+   "hp": 60,
+   "attack": 60,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Killamari Primo",
+  "no": "030B",
+  "breedingRank": 2540,
+  "eligibleChild": false,
+  "elements": [
+   "Neutral",
+   "Water"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Transporting": 2,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fried Killamari",
+  "nocturnal": false,
+  "sellPrice": 144,
+  "hunger": 2,
+  "stats": {
+   "hp": 70,
+   "attack": 60,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Fuddler",
+  "no": "031",
+  "breedingRank": 2790,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Mining": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Mining Assistance",
+  "nocturnal": false,
+  "sellPrice": 136,
+  "hunger": 2,
+  "stats": {
+   "hp": 65,
+   "attack": 80,
+   "defense": 50,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Eikthyrdeer",
+  "no": "032",
+  "breedingRank": 2710,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Lumbering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Guardian of the Forest",
+  "nocturnal": false,
+  "sellPrice": 262,
+  "hunger": 2,
+  "stats": {
+   "hp": 95,
+   "attack": 80,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Eikthyrdeer Terra",
+  "no": "032B",
+  "breedingRank": 2580,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Lumbering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Guardian of the Golden Forest",
+  "nocturnal": false,
+  "sellPrice": 268,
+  "hunger": 2,
+  "stats": {
+   "hp": 95,
+   "attack": 80,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Direhowl",
+  "no": "033",
+  "breedingRank": 2680,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Direhowl Rider",
+  "nocturnal": false,
+  "sellPrice": 192,
+  "hunger": 2,
+  "stats": {
+   "hp": 80,
+   "attack": 90,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 70,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Caprity",
+  "no": "034",
+  "breedingRank": 2610,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Farming": 1,
+   "Planting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Berry Picker",
+  "nocturnal": false,
+  "sellPrice": 251,
+  "hunger": 2,
+  "stats": {
+   "hp": 100,
+   "attack": 70,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Caprity Noct",
+  "no": "034B",
+  "breedingRank": 1940,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Farming": 1,
+   "Planting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Venom Picker",
+  "nocturnal": true,
+  "sellPrice": 308,
+  "hunger": 2,
+  "stats": {
+   "hp": 100,
+   "attack": 75,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Swee",
+  "no": "035",
+  "breedingRank": 2840,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 1,
+   "Gathering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fluffy",
+  "nocturnal": false,
+  "sellPrice": 118,
+  "hunger": 1,
+  "stats": {
+   "hp": 60,
+   "attack": 60,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 250,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Sweepa",
+  "no": "036",
+  "breedingRank": 2150,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 3,
+   "Gathering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "King of Fluff",
+  "nocturnal": false,
+  "sellPrice": 640,
+  "hunger": 4,
+  "stats": {
+   "hp": 100,
+   "attack": 90,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 120,
+   "runSpeed": 650,
+   "rideSprintSpeed": 1020
+  }
+ },
+ {
+  "name": "Turtacle",
+  "no": "037",
+  "breedingRank": 2410,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Mining": 1,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Spikey Carrier",
+  "nocturnal": false,
+  "sellPrice": 132,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 75,
+   "defense": 115,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 320,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Turtacle Terra",
+  "no": "037B",
+  "breedingRank": 1330,
+  "eligibleChild": false,
+  "elements": [
+   "Ground",
+   "Water"
+  ],
+  "work": {
+   "Mining": 3,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Shiny Hauler",
+  "nocturnal": false,
+  "sellPrice": 1955,
+  "hunger": 3,
+  "stats": {
+   "hp": 85,
+   "attack": 85,
+   "defense": 125,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 320,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Hangyu",
+  "no": "038",
+  "breedingRank": 2780,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Transporting": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Flying Trapeze",
+  "nocturnal": false,
+  "sellPrice": 102,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Hangyu Cryst",
+  "no": "038B",
+  "breedingRank": 2510,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 2,
+   "Gathering": 2,
+   "Handiwork": 3,
+   "Transporting": 3
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Winter Trapeze",
+  "nocturnal": false,
+  "sellPrice": 102,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Woolipop",
+  "no": "039",
+  "breedingRank": 2820,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Candy Pop",
+  "nocturnal": false,
+  "sellPrice": 145,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Woolipop Terra",
+  "no": "039B",
+  "breedingRank": 2030,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Farming": 1
+  },
+  "size": "Medium",
+  "partnerSkill": "Bitter Pop",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Mozzarina",
+  "no": "040",
+  "breedingRank": 2800,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Milk Maker",
+  "nocturnal": false,
+  "sellPrice": 262,
+  "hunger": 2,
+  "stats": {
+   "hp": 90,
+   "attack": 50,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 580,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Azurobe",
+  "no": "041",
+  "breedingRank": 1830,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Water"
+  ],
+  "work": {
+   "Watering": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Waterwing Dance",
+  "nocturnal": false,
+  "sellPrice": 560,
+  "hunger": 5,
+  "stats": {
+   "hp": 110,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 160,
+   "runSpeed": 600,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Azurobe Cryst",
+  "no": "041B",
+  "breedingRank": 1220,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Icewing Dance",
+  "nocturnal": false,
+  "sellPrice": 672,
+  "hunger": 5,
+  "stats": {
+   "hp": 115,
+   "attack": 105,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 160,
+   "runSpeed": 600,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Sparkit",
+  "no": "042",
+  "breedingRank": 3010,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Farming": 1,
+   "Generating Electricity": 1,
+   "Handiwork": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Static Electricity",
+  "nocturnal": false,
+  "sellPrice": 103,
+  "hunger": 1,
+  "stats": {
+   "hp": 60,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 350,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Kelpsea",
+  "no": "043",
+  "breedingRank": 2810,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Farming": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Aqua Spout",
+  "nocturnal": false,
+  "sellPrice": 126,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Kelpsea Ignis",
+  "no": "043B",
+  "breedingRank": 2470,
+  "eligibleChild": false,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Farming": 1,
+   "Kindling": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Lava Spout",
+  "nocturnal": false,
+  "sellPrice": 124,
+  "hunger": 1,
+  "stats": {
+   "hp": 70,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Ribbuny",
+  "no": "044",
+  "breedingRank": 2860,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Happy-Go-Lucky Bunny",
+  "nocturnal": false,
+  "sellPrice": 116,
+  "hunger": 1,
+  "stats": {
+   "hp": 75,
+   "attack": 65,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 245,
+   "rideSprintSpeed": 350
+  }
+ },
+ {
+  "name": "Ribbuny Botan",
+  "no": "044B",
+  "breedingRank": 2460,
+  "eligibleChild": false,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Handiwork": 2,
+   "Planting": 2,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Ground 'n' Pound",
+  "nocturnal": false,
+  "sellPrice": 162,
+  "hunger": 1,
+  "stats": {
+   "hp": 80,
+   "attack": 65,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 245,
+   "rideSprintSpeed": 350
+  }
+ },
+ {
+  "name": "Jelliette",
+  "no": "045",
+  "breedingRank": 2650,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Jelliette Drop",
+  "nocturnal": false,
+  "sellPrice": 178,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 90,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 240,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Jellroy",
+  "no": "046",
+  "breedingRank": 2590,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Medicine Production": 1,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Jellroy Drop",
+  "nocturnal": true,
+  "sellPrice": 163,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 75,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Amione",
+  "no": "047",
+  "breedingRank": 2520,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Transporting": 1,
+   "Watering": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Magical Twin Powers",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 3,
+  "stats": {
+   "hp": 65,
+   "attack": 70,
+   "defense": 65,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Gloopie",
+  "no": "048",
+  "breedingRank": 2530,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Transporting": 2,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Sticky Princess",
+  "nocturnal": true,
+  "sellPrice": 577,
+  "hunger": 3,
+  "stats": {
+   "hp": 70,
+   "attack": 85,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Gloopie Primo",
+  "no": "048B",
+  "breedingRank": 1630,
+  "eligibleChild": false,
+  "elements": [
+   "Neutral",
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Transporting": 2,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Cephalo-Princess",
+  "nocturnal": false,
+  "sellPrice": 1612,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Galeclaw",
+  "no": "049",
+  "breedingRank": 2570,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Galeclaw Glider",
+  "nocturnal": false,
+  "sellPrice": 201,
+  "hunger": 2,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Wispaw",
+  "no": "050",
+  "breedingRank": 2250,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Lumbering": 1,
+   "Medicine Production": 1,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Death-Cheating Feline",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 85,
+   "attack": 95,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 360,
+   "rideSprintSpeed": 540
+  }
+ },
+ {
+  "name": "Nitewing",
+  "no": "051",
+  "breedingRank": 2560,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Travel Companion",
+  "nocturnal": false,
+  "sellPrice": 630,
+  "hunger": 2,
+  "stats": {
+   "hp": 100,
+   "attack": 95,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Tombat",
+  "no": "052",
+  "breedingRank": 2340,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Mining": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Ultrasonic Sensor",
+  "nocturnal": true,
+  "sellPrice": 381,
+  "hunger": 2,
+  "stats": {
+   "hp": 95,
+   "attack": 95,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Tocotoco",
+  "no": "053",
+  "breedingRank": 2730,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Eggbomb Launcher",
+  "nocturnal": false,
+  "sellPrice": 109,
+  "hunger": 2,
+  "stats": {
+   "hp": 60,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Univolt",
+  "no": "054",
+  "breedingRank": 2270,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 3,
+   "Lumbering": 1
+  },
+  "size": "Medium",
+  "partnerSkill": "Swift Deity",
+  "nocturnal": false,
+  "sellPrice": 428,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 105,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 720,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Univolt Cryst",
+  "no": "054B",
+  "breedingRank": 540,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 6,
+   "Lumbering": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Frigid Deity",
+  "nocturnal": false,
+  "sellPrice": 1974,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 105,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 720,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Gobfin",
+  "no": "055",
+  "breedingRank": 2550,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Angry Shark",
+  "nocturnal": false,
+  "sellPrice": 184,
+  "hunger": 2,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Gobfin Ignis",
+  "no": "055B",
+  "breedingRank": 2430,
+  "eligibleChild": false,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Kindling": 2,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Angry Shark",
+  "nocturnal": false,
+  "sellPrice": 180,
+  "hunger": 2,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Loupmoon",
+  "no": "056",
+  "breedingRank": 2110,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Dark Gleam Strike",
+  "nocturnal": true,
+  "sellPrice": 240,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 100,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Loupmoon Cryst",
+  "no": "056B",
+  "breedingRank": 1290,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Handiwork": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Frozen Gleam Strike",
+  "nocturnal": false,
+  "sellPrice": 282,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 105,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Cawgnito",
+  "no": "057",
+  "breedingRank": 2370,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Farming": 1,
+   "Lumbering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Eerie Nightstreaker",
+  "nocturnal": true,
+  "sellPrice": 184,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 95,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 920,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Arsox",
+  "no": "058",
+  "breedingRank": 2320,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 3,
+   "Lumbering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Warm Body",
+  "nocturnal": false,
+  "sellPrice": 352,
+  "hunger": 3,
+  "stats": {
+   "hp": 85,
+   "attack": 95,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 120,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Muffly",
+  "no": "059",
+  "breedingRank": 2480,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 2,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Fluffy Flutterer",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 3,
+  "stats": {
+   "hp": 60,
+   "attack": 80,
+   "defense": 55,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Bristla",
+  "no": "060",
+  "breedingRank": 2690,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Handiwork": 2,
+   "Medicine Production": 2,
+   "Planting": 2,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Princess Gaze",
+  "nocturnal": false,
+  "sellPrice": 114,
+  "hunger": 2,
+  "stats": {
+   "hp": 80,
+   "attack": 80,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Cinnamoth",
+  "no": "061",
+  "breedingRank": 2620,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Medicine Production": 2,
+   "Planting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Mysterious Scales",
+  "nocturnal": false,
+  "sellPrice": 570,
+  "hunger": 2,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Puffolt",
+  "no": "062",
+  "breedingRank": 2360,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 2,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Crackle Booster",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 200,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Elphidran",
+  "no": "063",
+  "breedingRank": 2280,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon"
+  ],
+  "work": {
+   "Lumbering": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Amicable Holy Dragon",
+  "nocturnal": false,
+  "sellPrice": 523,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 80,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 630,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Elphidran Aqua",
+  "no": "063B",
+  "breedingRank": 1640,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Water"
+  ],
+  "work": {
+   "Lumbering": 3,
+   "Watering": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Amicable Water Dragon",
+  "nocturnal": false,
+  "sellPrice": 532,
+  "hunger": 3,
+  "stats": {
+   "hp": 115,
+   "attack": 80,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 630,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Vanwyrm",
+  "no": "064",
+  "breedingRank": 1650,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 2,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Aerial Marauder",
+  "nocturnal": true,
+  "sellPrice": 436,
+  "hunger": 6,
+  "stats": {
+   "hp": 90,
+   "attack": 115,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 700,
+   "rideSprintSpeed": 850
+  }
+ },
+ {
+  "name": "Vanwyrm Cryst",
+  "no": "064B",
+  "breedingRank": 1430,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 2,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Aerial Marauder",
+  "nocturnal": true,
+  "sellPrice": 461,
+  "hunger": 5,
+  "stats": {
+   "hp": 90,
+   "attack": 120,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 700,
+   "rideSprintSpeed": 850
+  }
+ },
+ {
+  "name": "Felbat",
+  "no": "065",
+  "breedingRank": 1570,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Medicine Production": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Life Steal",
+  "nocturnal": true,
+  "sellPrice": 210,
+  "hunger": 5,
+  "stats": {
+   "hp": 100,
+   "attack": 105,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Vaelet",
+  "no": "066",
+  "breedingRank": 1480,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Farming": 2,
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Medicine Production": 3,
+   "Planting": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Purification of Gaia",
+  "nocturnal": false,
+  "sellPrice": 196,
+  "hunger": 3,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Beegarde",
+  "no": "067",
+  "breedingRank": 2350,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Farming": 3,
+   "Gathering": 3,
+   "Handiwork": 2,
+   "Lumbering": 2,
+   "Medicine Production": 2,
+   "Planting": 2,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Worker Bee",
+  "nocturnal": false,
+  "sellPrice": 188,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 90,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Elizabee",
+  "no": "068",
+  "breedingRank": 1790,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 4,
+   "Lumbering": 3,
+   "Medicine Production": 4,
+   "Planting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Queen Bee Command",
+  "nocturnal": false,
+  "sellPrice": 683,
+  "hunger": 7,
+  "stats": {
+   "hp": 90,
+   "attack": 105,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Lovander",
+  "no": "069",
+  "breedingRank": 2090,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Medicine Production": 3,
+   "Mining": 2,
+   "Transporting": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Heart Drain",
+  "nocturnal": true,
+  "sellPrice": 245,
+  "hunger": 4,
+  "stats": {
+   "hp": 120,
+   "attack": 70,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 750,
+   "rideSprintSpeed": 850
+  }
+ },
+ {
+  "name": "Grintale",
+  "no": "070",
+  "breedingRank": 2120,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Glaring Cat's Eye",
+  "nocturnal": false,
+  "sellPrice": 551,
+  "hunger": 4,
+  "stats": {
+   "hp": 110,
+   "attack": 80,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 650,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Tarantriss",
+  "no": "071",
+  "breedingRank": 1730,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Medicine Production": 2,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Tarantriss’ Web",
+  "nocturnal": true,
+  "sellPrice": 429,
+  "hunger": 4,
+  "stats": {
+   "hp": 110,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 640,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Polapup",
+  "no": "072",
+  "breedingRank": 1660,
+  "eligibleChild": true,
+  "elements": [
+   "Ice",
+   "Water"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Watering": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Rider of the Snowy Mountain",
+  "nocturnal": false,
+  "sellPrice": 213,
+  "hunger": 3,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 120,
+   "runSpeed": 250,
+   "rideSprintSpeed": 375
+  }
+ },
+ {
+  "name": "Polapup Terra",
+  "no": "072B",
+  "breedingRank": 1100,
+  "eligibleChild": false,
+  "elements": [
+   "Ground",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Mining": 4
+  },
+  "size": "Small",
+  "partnerSkill": "Snowy Mountain Slider",
+  "nocturnal": false,
+  "sellPrice": 1942,
+  "hunger": 4,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 120,
+   "runSpeed": 250,
+   "rideSprintSpeed": 375
+  }
+ },
+ {
+  "name": "Leezpunk",
+  "no": "073",
+  "breedingRank": 2670,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 2,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Too Cool to be Seen",
+  "nocturnal": true,
+  "sellPrice": 172,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 80,
+   "defense": 50,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Leezpunk Ignis",
+  "no": "073B",
+  "breedingRank": 2640,
+  "eligibleChild": false,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 2,
+   "Kindling": 2,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Too Cool to be Seen",
+  "nocturnal": false,
+  "sellPrice": 164,
+  "hunger": 3,
+  "stats": {
+   "hp": 80,
+   "attack": 80,
+   "defense": 50,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Gorirat",
+  "no": "074",
+  "breedingRank": 2140,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Lumbering": 3,
+   "Transporting": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Full-Power Gorilla Mode",
+  "nocturnal": false,
+  "sellPrice": 201,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 95,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 720
+  }
+ },
+ {
+  "name": "Gorirat Terra",
+  "no": "074B",
+  "breedingRank": 1880,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Mining": 3,
+   "Transporting": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Full-Power Gorilla Mode",
+  "nocturnal": false,
+  "sellPrice": 402,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 100,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 720
+  }
+ },
+ {
+  "name": "Surfent",
+  "no": "075",
+  "breedingRank": 2440,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Farming": 2,
+   "Watering": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Swift Swimmer",
+  "nocturnal": false,
+  "sellPrice": 505,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Surfent Terra",
+  "no": "075B",
+  "breedingRank": 1840,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Sand Swimmer",
+  "nocturnal": false,
+  "sellPrice": 514,
+  "hunger": 5,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Robinquill",
+  "no": "076",
+  "breedingRank": 2260,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Lumbering": 2,
+   "Medicine Production": 1,
+   "Planting": 2,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Grounded Archer",
+  "nocturnal": false,
+  "sellPrice": 205,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 105,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Robinquill Terra",
+  "no": "076B",
+  "breedingRank": 2050,
+  "eligibleChild": false,
+  "elements": [
+   "Grass",
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Lumbering": 2,
+   "Medicine Production": 2,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Master Archer",
+  "nocturnal": false,
+  "sellPrice": 215,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 105,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Flopie",
+  "no": "077",
+  "breedingRank": 2660,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Handiwork": 2,
+   "Medicine Production": 1,
+   "Planting": 2,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Helper Bunny",
+  "nocturnal": false,
+  "sellPrice": 122,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 65,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Wixen",
+  "no": "078",
+  "breedingRank": 2080,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Kindling": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Lord Fox",
+  "nocturnal": false,
+  "sellPrice": 308,
+  "hunger": 5,
+  "stats": {
+   "hp": 90,
+   "attack": 110,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 440,
+   "rideSprintSpeed": 620
+  }
+ },
+ {
+  "name": "Wixen Noct",
+  "no": "078B",
+  "breedingRank": 1490,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 4,
+   "Kindling": 4,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Black Fox Lord",
+  "nocturnal": true,
+  "sellPrice": 408,
+  "hunger": 5,
+  "stats": {
+   "hp": 90,
+   "attack": 110,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 440,
+   "rideSprintSpeed": 620
+  }
+ },
+ {
+  "name": "Katress",
+  "no": "079",
+  "breedingRank": 2040,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Medicine Production": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Mystical Black Magic",
+  "nocturnal": true,
+  "sellPrice": 412,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 105,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 440,
+   "rideSprintSpeed": 620
+  }
+ },
+ {
+  "name": "Katress Ignis",
+  "no": "079B",
+  "breedingRank": 1800,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Kindling": 3,
+   "Medicine Production": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Blazing Black Magic",
+  "nocturnal": true,
+  "sellPrice": 412,
+  "hunger": 5,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 440,
+   "rideSprintSpeed": 620
+  }
+ },
+ {
+  "name": "Helzephyr",
+  "no": "080",
+  "breedingRank": 1130,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Wings of Death",
+  "nocturnal": true,
+  "sellPrice": 784,
+  "hunger": 8,
+  "stats": {
+   "hp": 100,
+   "attack": 125,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 170,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Helzephyr Lux",
+  "no": "080B",
+  "breedingRank": 960,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 3,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Wings of Thunder",
+  "nocturnal": true,
+  "sellPrice": 884,
+  "hunger": 8,
+  "stats": {
+   "hp": 105,
+   "attack": 125,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 170,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Elgrove",
+  "no": "081",
+  "breedingRank": 2020,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Lumbering": 3,
+   "Mining": 2,
+   "Planting": 3,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Mother Nature's Menace",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 105,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Elgrove Cryst",
+  "no": "081B",
+  "breedingRank": 440,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Lumbering": 3,
+   "Mining": 3,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Father Winter's Threat",
+  "nocturnal": false,
+  "sellPrice": 2484,
+  "hunger": 8,
+  "stats": {
+   "hp": 120,
+   "attack": 100,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Lunaris",
+  "no": "082",
+  "breedingRank": 2010,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Handiwork": 4,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Antigravity",
+  "nocturnal": false,
+  "sellPrice": 176,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 100,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 650
+  }
+ },
+ {
+  "name": "Fenglope",
+  "no": "083",
+  "breedingRank": 1960,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Lumbering": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Wind and Clouds",
+  "nocturnal": false,
+  "sellPrice": 225,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 110,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Fenglope Lux",
+  "no": "083B",
+  "breedingRank": 900,
+  "eligibleChild": false,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 5,
+   "Lumbering": 4
+  },
+  "size": "Small",
+  "partnerSkill": "Stormcloud",
+  "nocturnal": false,
+  "sellPrice": 272,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 115,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Dinossom",
+  "no": "084",
+  "breedingRank": 2100,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Grass"
+  ],
+  "work": {
+   "Lumbering": 3,
+   "Planting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Fragrant Dragon",
+  "nocturnal": false,
+  "sellPrice": 324,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1030
+  }
+ },
+ {
+  "name": "Dinossom Lux",
+  "no": "084B",
+  "breedingRank": 1890,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 2,
+   "Lumbering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Thunder Dragon",
+  "nocturnal": false,
+  "sellPrice": 338,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 90,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1030
+  }
+ },
+ {
+  "name": "Bushi",
+  "no": "085",
+  "breedingRank": 1560,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 2,
+   "Kindling": 2,
+   "Lumbering": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Brandish Blade",
+  "nocturnal": false,
+  "sellPrice": 452,
+  "hunger": 4,
+  "stats": {
+   "hp": 80,
+   "attack": 125,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Bushi Noct",
+  "no": "085B",
+  "breedingRank": 840,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Handiwork": 2,
+   "Kindling": 2,
+   "Lumbering": 5,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Void Blade",
+  "nocturnal": true,
+  "sellPrice": 452,
+  "hunger": 5,
+  "stats": {
+   "hp": 80,
+   "attack": 130,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Munchill",
+  "no": "086",
+  "breedingRank": 2130,
+  "eligibleChild": true,
+  "elements": [
+   "Ice",
+   "Water"
+  ],
+  "work": {
+   "Cooling": 3,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Icy Maw",
+  "nocturnal": false,
+  "sellPrice": 158,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 80,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Mammorest",
+  "no": "087",
+  "breedingRank": 1340,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Ground"
+  ],
+  "work": {
+   "Lumbering": 4,
+   "Mining": 4,
+   "Planting": 4
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Gaia Crusher",
+  "nocturnal": false,
+  "sellPrice": 945,
+  "hunger": 8,
+  "stats": {
+   "hp": 150,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 180,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1030
+  }
+ },
+ {
+  "name": "Mammorest Cryst",
+  "no": "087B",
+  "breedingRank": 1070,
+  "eligibleChild": false,
+  "elements": [
+   "Ground",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Lumbering": 5,
+   "Mining": 4
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Ice Crusher",
+  "nocturnal": false,
+  "sellPrice": 958,
+  "hunger": 8,
+  "stats": {
+   "hp": 150,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 180,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1030
+  }
+ },
+ {
+  "name": "Finsider",
+  "no": "088",
+  "breedingRank": 2450,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Echo Chamber",
+  "nocturnal": false,
+  "sellPrice": 110,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 250,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Finsider Ignis",
+  "no": "088B",
+  "breedingRank": 2240,
+  "eligibleChild": false,
+  "elements": [
+   "Fire",
+   "Water"
+  ],
+  "work": {
+   "Kindling": 2,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Ember Chamber",
+  "nocturnal": false,
+  "sellPrice": 129,
+  "hunger": 3,
+  "stats": {
+   "hp": 75,
+   "attack": 90,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 250,
+   "rideSprintSpeed": 400
+  }
+ },
+ {
+  "name": "Petallia",
+  "no": "089",
+  "breedingRank": 1720,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Medicine Production": 4,
+   "Planting": 4,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Blessing of the Flower Spirit",
+  "nocturnal": false,
+  "sellPrice": 359,
+  "hunger": 6,
+  "stats": {
+   "hp": 100,
+   "attack": 95,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Petallia Ignis",
+  "no": "089B",
+  "breedingRank": 820,
+  "eligibleChild": false,
+  "elements": [
+   "Fire",
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Kindling": 4,
+   "Medicine Production": 4,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Passion of the Flower Spirit",
+  "nocturnal": false,
+  "sellPrice": 2357,
+  "hunger": 6,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Leafan",
+  "no": "090",
+  "breedingRank": 1410,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Planting": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Selfless Discipline",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 7,
+  "stats": {
+   "hp": 100,
+   "attack": 115,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Incineram",
+  "no": "091",
+  "breedingRank": 1470,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Kindling": 3,
+   "Mining": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Flameclaw Hunter",
+  "nocturnal": true,
+  "sellPrice": 478,
+  "hunger": 4,
+  "stats": {
+   "hp": 95,
+   "attack": 100,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 960
+  }
+ },
+ {
+  "name": "Incineram Noct",
+  "no": "091B",
+  "breedingRank": 1310,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Mining": 4,
+   "Transporting": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Darkclaw Hunter",
+  "nocturnal": true,
+  "sellPrice": 487,
+  "hunger": 4,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 960
+  }
+ },
+ {
+  "name": "Dazzi",
+  "no": "092",
+  "breedingRank": 2400,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 3,
+   "Handiwork": 2,
+   "Transporting": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Lady of Lightning",
+  "nocturnal": false,
+  "sellPrice": 139,
+  "hunger": 2,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Dazzi Noct",
+  "no": "092B",
+  "breedingRank": 1910,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 1,
+   "Handiwork": 1,
+   "Medicine Production": 1,
+   "Transporting": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Lady of Dark Lightning",
+  "nocturnal": true,
+  "sellPrice": 181,
+  "hunger": 2,
+  "stats": {
+   "hp": 70,
+   "attack": 80,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Pyrin",
+  "no": "093",
+  "breedingRank": 1980,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 4,
+   "Lumbering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Red Hare",
+  "nocturnal": false,
+  "sellPrice": 672,
+  "hunger": 5,
+  "stats": {
+   "hp": 100,
+   "attack": 95,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 850,
+   "rideSprintSpeed": 1300
+  }
+ },
+ {
+  "name": "Pyrin Noct",
+  "no": "093B",
+  "breedingRank": 1870,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 4,
+   "Lumbering": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Black Hare",
+  "nocturnal": true,
+  "sellPrice": 727,
+  "hunger": 4,
+  "stats": {
+   "hp": 100,
+   "attack": 95,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 850,
+   "rideSprintSpeed": 1300
+  }
+ },
+ {
+  "name": "Relaxaurus",
+  "no": "094",
+  "breedingRank": 1090,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Water"
+  ],
+  "work": {
+   "Transporting": 3,
+   "Watering": 3
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Hungry Missile",
+  "nocturnal": false,
+  "sellPrice": 1024,
+  "hunger": 7,
+  "stats": {
+   "hp": 110,
+   "attack": 100,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 650,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Relaxaurus Lux",
+  "no": "094B",
+  "breedingRank": 770,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 4,
+   "Transporting": 3
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Missile Party",
+  "nocturnal": false,
+  "sellPrice": 1038,
+  "hunger": 7,
+  "stats": {
+   "hp": 110,
+   "attack": 110,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 650,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Foxcicle",
+  "no": "095",
+  "breedingRank": 1970,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Farming": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Aurora Guide",
+  "nocturnal": false,
+  "sellPrice": 373,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 95,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Beakon",
+  "no": "096",
+  "breedingRank": 1690,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Generating Electricity": 4,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Thunderous",
+  "nocturnal": false,
+  "sellPrice": 749,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 115,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 160,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Beakon Cryst",
+  "no": "096B",
+  "breedingRank": 580,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Gathering": 2,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Coldsnap",
+  "nocturnal": false,
+  "sellPrice": 2227,
+  "hunger": 5,
+  "stats": {
+   "hp": 105,
+   "attack": 115,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 160,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Ghangler",
+  "no": "097",
+  "breedingRank": 880,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Water"
+  ],
+  "work": {
+   "Transporting": 2,
+   "Watering": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Master Night Angler",
+  "nocturnal": true,
+  "sellPrice": 685,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 125,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 320,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Ghangler Ignis",
+  "no": "097B",
+  "breedingRank": 720,
+  "eligibleChild": false,
+  "elements": [
+   "Fire",
+   "Water"
+  ],
+  "work": {
+   "Kindling": 5,
+   "Transporting": 2,
+   "Watering": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Flame Lantern",
+  "nocturnal": false,
+  "sellPrice": 724,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 130,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 320,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Rayhound",
+  "no": "098",
+  "breedingRank": 1920,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Jumping Force",
+  "nocturnal": false,
+  "sellPrice": 388,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 100,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1150
+  }
+ },
+ {
+  "name": "Rayhound Cryst",
+  "no": "098B",
+  "breedingRank": 1600,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Snow Shepherd",
+  "nocturnal": false,
+  "sellPrice": 1138,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 105,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1150
+  }
+ },
+ {
+  "name": "Menasting",
+  "no": "099",
+  "breedingRank": 1120,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Ground"
+  ],
+  "work": {
+   "Lumbering": 3,
+   "Mining": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Steel Scorpion",
+  "nocturnal": true,
+  "sellPrice": 705,
+  "hunger": 6,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 130,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 1000,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Menasting Terra",
+  "no": "099B",
+  "breedingRank": 640,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Lumbering": 3,
+   "Mining": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Steel Scorpion",
+  "nocturnal": false,
+  "sellPrice": 805,
+  "hunger": 7,
+  "stats": {
+   "hp": 100,
+   "attack": 105,
+   "defense": 130,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 1000,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Needoll",
+  "no": "100",
+  "breedingRank": 2420,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Planting": 3,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Hug Me Please",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 2,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 525,
+   "rideSprintSpeed": 630
+  }
+ },
+ {
+  "name": "Needoll Noct",
+  "no": "100B",
+  "breedingRank": 1580,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Planting": 3,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Hug You So Much",
+  "nocturnal": true,
+  "sellPrice": 749,
+  "hunger": 2,
+  "stats": {
+   "hp": 75,
+   "attack": 90,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 525,
+   "rideSprintSpeed": 630
+  }
+ },
+ {
+  "name": "Reindrix",
+  "no": "101",
+  "breedingRank": 1930,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 3,
+   "Lumbering": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Cool Body",
+  "nocturnal": false,
+  "sellPrice": 280,
+  "hunger": 7,
+  "stats": {
+   "hp": 100,
+   "attack": 85,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1070
+  }
+ },
+ {
+  "name": "Mossanda",
+  "no": "102",
+  "breedingRank": 2060,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Lumbering": 4,
+   "Planting": 3,
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Grenadier Panda",
+  "nocturnal": false,
+  "sellPrice": 620,
+  "hunger": 5,
+  "stats": {
+   "hp": 100,
+   "attack": 90,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Mossanda Lux",
+  "no": "102B",
+  "breedingRank": 1440,
+  "eligibleChild": false,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 4,
+   "Handiwork": 3,
+   "Lumbering": 4,
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Grenadier Panda",
+  "nocturnal": false,
+  "sellPrice": 661,
+  "hunger": 5,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Chillet",
+  "no": "103",
+  "breedingRank": 2330,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 2,
+   "Gathering": 1
+  },
+  "size": "Medium",
+  "partnerSkill": "Wriggling Weasel",
+  "nocturnal": false,
+  "sellPrice": 345,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 80,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Chillet Ignis",
+  "no": "103B",
+  "breedingRank": 1950,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Fire"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Kindling": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Sparkling Weasel",
+  "nocturnal": false,
+  "sellPrice": 445,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 85,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Ragnahawk",
+  "no": "104",
+  "breedingRank": 1050,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 4,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Flame Wing",
+  "nocturnal": false,
+  "sellPrice": 672,
+  "hunger": 7,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1300
+  }
+ },
+ {
+  "name": "Moldron",
+  "no": "105",
+  "breedingRank": 750,
+  "eligibleChild": true,
+  "elements": [
+   "Fire",
+   "Ground"
+  ],
+  "work": {
+   "Kindling": 5,
+   "Mining": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Magma Overload",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 125,
+   "defense": 115,
+   "workSpeed": 100,
+   "stamina": 270,
+   "runSpeed": 650,
+   "rideSprintSpeed": 850
+  }
+ },
+ {
+  "name": "Moldron Cryst",
+  "no": "105B",
+  "breedingRank": 380,
+  "eligibleChild": false,
+  "elements": [
+   "Ground",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Mining": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Ice Overload",
+  "nocturnal": false,
+  "sellPrice": 3328,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 125,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 270,
+   "runSpeed": 650,
+   "rideSprintSpeed": 850
+  }
+ },
+ {
+  "name": "Palumba",
+  "no": "106",
+  "breedingRank": 1240,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Mining": 5,
+   "Planting": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Samba Step",
+  "nocturnal": false,
+  "sellPrice": 585,
+  "hunger": 5,
+  "stats": {
+   "hp": 105,
+   "attack": 110,
+   "defense": 115,
+   "workSpeed": 100,
+   "stamina": 180,
+   "runSpeed": 550,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Digtoise",
+  "no": "107",
+  "breedingRank": 1550,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Mining": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Drill Crusher",
+  "nocturnal": false,
+  "sellPrice": 298,
+  "hunger": 5,
+  "stats": {
+   "hp": 80,
+   "attack": 95,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 420
+  }
+ },
+ {
+  "name": "Broncherry",
+  "no": "108",
+  "breedingRank": 1380,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Planting": 5
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Love's First Blossom",
+  "nocturnal": false,
+  "sellPrice": 292,
+  "hunger": 6,
+  "stats": {
+   "hp": 120,
+   "attack": 90,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 550,
+   "rideSprintSpeed": 1020
+  }
+ },
+ {
+  "name": "Broncherry Aqua",
+  "no": "108B",
+  "breedingRank": 1080,
+  "eligibleChild": false,
+  "elements": [
+   "Grass",
+   "Water"
+  ],
+  "work": {
+   "Watering": 5
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Overaffectionate",
+  "nocturnal": false,
+  "sellPrice": 311,
+  "hunger": 7,
+  "stats": {
+   "hp": 120,
+   "attack": 95,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 550,
+   "rideSprintSpeed": 1020
+  }
+ },
+ {
+  "name": "Dumud",
+  "no": "109",
+  "breedingRank": 2290,
+  "eligibleChild": true,
+  "elements": [
+   "Ground",
+   "Water"
+  ],
+  "work": {
+   "Farming": 1,
+   "Mining": 2,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Soil Improver",
+  "nocturnal": false,
+  "sellPrice": 469,
+  "hunger": 3,
+  "stats": {
+   "hp": 100,
+   "attack": 70,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Dumud Gild",
+  "no": "109B",
+  "breedingRank": 1620,
+  "eligibleChild": false,
+  "elements": [
+   "Ground",
+   "Water"
+  ],
+  "work": {
+   "Farming": 4,
+   "Mining": 2,
+   "Transporting": 1,
+   "Watering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Golden Harvest",
+  "nocturnal": false,
+  "sellPrice": 2490,
+  "hunger": 3,
+  "stats": {
+   "hp": 105,
+   "attack": 75,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Braloha",
+  "no": "110",
+  "breedingRank": 1030,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Mining": 3,
+   "Planting": 5
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Balmy Weather",
+  "nocturnal": false,
+  "sellPrice": 650,
+  "hunger": 7,
+  "stats": {
+   "hp": 130,
+   "attack": 95,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 270,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1020
+  }
+ },
+ {
+  "name": "Kitsun",
+  "no": "111",
+  "breedingRank": 1670,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Wolf of the Sun",
+  "nocturnal": false,
+  "sellPrice": 317,
+  "hunger": 5,
+  "stats": {
+   "hp": 100,
+   "attack": 115,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Kitsun Noct",
+  "no": "111B",
+  "breedingRank": 800,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Kindling": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Fogged Mind",
+  "nocturnal": true,
+  "sellPrice": 317,
+  "hunger": 4,
+  "stats": {
+   "hp": 100,
+   "attack": 115,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Blazehowl",
+  "no": "112",
+  "breedingRank": 1360,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 5,
+   "Lumbering": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Hellflame Lion",
+  "nocturnal": false,
+  "sellPrice": 404,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 110,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Blazehowl Noct",
+  "no": "112B",
+  "breedingRank": 1270,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 5,
+   "Lumbering": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Darkflame Lion",
+  "nocturnal": true,
+  "sellPrice": 436,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 115,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Warsect",
+  "no": "113",
+  "breedingRank": 1280,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Lumbering": 4,
+   "Planting": 3,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Hard Armor",
+  "nocturnal": false,
+  "sellPrice": 683,
+  "hunger": 6,
+  "stats": {
+   "hp": 120,
+   "attack": 100,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Warsect Terra",
+  "no": "113B",
+  "breedingRank": 630,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Mining": 5,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Fortified Shell",
+  "nocturnal": false,
+  "sellPrice": 814,
+  "hunger": 6,
+  "stats": {
+   "hp": 120,
+   "attack": 105,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Frostplume",
+  "no": "114",
+  "breedingRank": 860,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Gathering": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Peacock Pounce",
+  "nocturnal": false,
+  "sellPrice": 146,
+  "hunger": 3,
+  "stats": {
+   "hp": 110,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Majex",
+  "no": "115",
+  "breedingRank": 1010,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 5,
+   "Kindling": 4,
+   "Medicine Production": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Phantasmal Arcana",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 115,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Sibelyx",
+  "no": "116",
+  "breedingRank": 1810,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 3,
+   "Farming": 3,
+   "Medicine Production": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Silk Maker",
+  "nocturnal": false,
+  "sellPrice": 590,
+  "hunger": 5,
+  "stats": {
+   "hp": 110,
+   "attack": 90,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Sibelyx Primo",
+  "no": "116B",
+  "breedingRank": 650,
+  "eligibleChild": false,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Farming": 4,
+   "Medicine Production": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Gilded Shroud",
+  "nocturnal": false,
+  "sellPrice": 2094,
+  "hunger": 5,
+  "stats": {
+   "hp": 115,
+   "attack": 90,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Maraith",
+  "no": "117",
+  "breedingRank": 1710,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Mining": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Messenger of Death",
+  "nocturnal": true,
+  "sellPrice": 157,
+  "hunger": 5,
+  "stats": {
+   "hp": 75,
+   "attack": 105,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Shroomer",
+  "no": "118",
+  "breedingRank": 1520,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Farming": 3,
+   "Gathering": 3,
+   "Handiwork": 2,
+   "Lumbering": 2,
+   "Planting": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Rampant Spores",
+  "nocturnal": false,
+  "sellPrice": 366,
+  "hunger": 3,
+  "stats": {
+   "hp": 110,
+   "attack": 80,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 740,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Shroomer Noct",
+  "no": "118B",
+  "breedingRank": 1450,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 3,
+   "Lumbering": 2,
+   "Planting": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Roiling Spores",
+  "nocturnal": true,
+  "sellPrice": 424,
+  "hunger": 3,
+  "stats": {
+   "hp": 110,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 740,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Icelyn",
+  "no": "119",
+  "breedingRank": 1260,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Handiwork": 5,
+   "Medicine Production": 4,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Witch's Icy Veil",
+  "nocturnal": false,
+  "sellPrice": 231,
+  "hunger": 3,
+  "stats": {
+   "hp": 95,
+   "attack": 115,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Gildra",
+  "no": "120",
+  "breedingRank": 1170,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 5,
+   "Medicine Production": 4,
+   "Transporting": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Resurrection",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 105,
+   "attack": 120,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 480,
+   "rideSprintSpeed": 720
+  }
+ },
+ {
+  "name": "Jormuntide",
+  "no": "121",
+  "breedingRank": 590,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Water"
+  ],
+  "work": {
+   "Watering": 7
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Stormbringer Sea Dragon",
+  "nocturnal": false,
+  "sellPrice": 932,
+  "hunger": 7,
+  "stats": {
+   "hp": 130,
+   "attack": 120,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Jormuntide Ignis",
+  "no": "121B",
+  "breedingRank": 170,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 7
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Stormbringer Lava Dragon",
+  "nocturnal": false,
+  "sellPrice": 950,
+  "hunger": 7,
+  "stats": {
+   "hp": 130,
+   "attack": 130,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 150,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Suzaku",
+  "no": "122",
+  "breedingRank": 1200,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 5
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Wings of Flame",
+  "nocturnal": false,
+  "sellPrice": 984,
+  "hunger": 8,
+  "stats": {
+   "hp": 120,
+   "attack": 105,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 350,
+   "runSpeed": 850,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Suzaku Aqua",
+  "no": "122B",
+  "breedingRank": 740,
+  "eligibleChild": false,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Watering": 6
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Wings of Water",
+  "nocturnal": false,
+  "sellPrice": 1011,
+  "hunger": 8,
+  "stats": {
+   "hp": 125,
+   "attack": 105,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 350,
+   "runSpeed": 850,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Dazemu",
+  "no": "123",
+  "breedingRank": 2210,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Sand Sprint",
+  "nocturnal": false,
+  "sellPrice": 261,
+  "hunger": 4,
+  "stats": {
+   "hp": 95,
+   "attack": 90,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 900,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Quivern",
+  "no": "124",
+  "breedingRank": 1210,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 2,
+   "Mining": 4,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Sky Dragon Affection",
+  "nocturnal": false,
+  "sellPrice": 683,
+  "hunger": 4,
+  "stats": {
+   "hp": 105,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 800,
+   "rideSprintSpeed": 950
+  }
+ },
+ {
+  "name": "Quivern Botan",
+  "no": "124B",
+  "breedingRank": 1300,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 2,
+   "Mining": 3,
+   "Planting": 5,
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Grass Dragon Affection",
+  "nocturnal": false,
+  "sellPrice": 783,
+  "hunger": 4,
+  "stats": {
+   "hp": 105,
+   "attack": 105,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 800,
+   "rideSprintSpeed": 950
+  }
+ },
+ {
+  "name": "Lullu",
+  "no": "125",
+  "breedingRank": 1990,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Handiwork": 3,
+   "Medicine Production": 3,
+   "Planting": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Floral Boost",
+  "nocturnal": false,
+  "sellPrice": 342,
+  "hunger": 2,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Kikit",
+  "no": "126",
+  "breedingRank": 2310,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Mining": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Rollin' Full Oil",
+  "nocturnal": false,
+  "sellPrice": 280,
+  "hunger": 2,
+  "stats": {
+   "hp": 75,
+   "attack": 70,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 800,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Yakumo",
+  "no": "127",
+  "breedingRank": 2230,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Birds of a Feather",
+  "nocturnal": false,
+  "sellPrice": 336,
+  "hunger": 3,
+  "stats": {
+   "hp": 85,
+   "attack": 85,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1080
+  }
+ },
+ {
+  "name": "Skutlass",
+  "no": "128",
+  "breedingRank": 1420,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Lumbering": 4,
+   "Watering": 4
+  },
+  "size": "",
+  "partnerSkill": "Fish Fillet",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 5,
+  "stats": {
+   "hp": 70,
+   "attack": 100,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Skutlass Ignis",
+  "no": "128B",
+  "breedingRank": 1590,
+  "eligibleChild": false,
+  "elements": [
+   "Fire",
+   "Water"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Kindling": 3,
+   "Lumbering": 3,
+   "Watering": 2
+  },
+  "size": "",
+  "partnerSkill": "Seared Fish Fillet",
+  "nocturnal": false,
+  "sellPrice": 1442,
+  "hunger": 5,
+  "stats": {
+   "hp": 70,
+   "attack": 105,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Reptyro",
+  "no": "129",
+  "breedingRank": 1060,
+  "eligibleChild": true,
+  "elements": [
+   "Fire",
+   "Ground"
+  ],
+  "work": {
+   "Kindling": 5,
+   "Mining": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Ore-Loving Beast",
+  "nocturnal": false,
+  "sellPrice": 694,
+  "hunger": 7,
+  "stats": {
+   "hp": 110,
+   "attack": 105,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 550,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Reptyro Cryst",
+  "no": "129B",
+  "breedingRank": 600,
+  "eligibleChild": false,
+  "elements": [
+   "Ground",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Mining": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Ice-Loving Beast",
+  "nocturnal": false,
+  "sellPrice": 738,
+  "hunger": 7,
+  "stats": {
+   "hp": 110,
+   "attack": 105,
+   "defense": 130,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 550,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Starryon",
+  "no": "130",
+  "breedingRank": 1150,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Night Dancer",
+  "nocturnal": true,
+  "sellPrice": 622,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 230,
+   "runSpeed": 900,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Starryon Primo",
+  "no": "130B",
+  "breedingRank": 430,
+  "eligibleChild": false,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 7
+  },
+  "size": "Medium",
+  "partnerSkill": "Light Dancer",
+  "nocturnal": false,
+  "sellPrice": 2514,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 105,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 230,
+   "runSpeed": 900,
+   "rideSprintSpeed": 1250
+  }
+ },
+ {
+  "name": "Pierdon",
+  "no": "131",
+  "breedingRank": 1110,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Mining": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Power Stone",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 100,
+   "attack": 105,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 350,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Pierdon Cryst",
+  "no": "131B",
+  "breedingRank": 460,
+  "eligibleChild": false,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 6,
+   "Mining": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Power Crystal",
+  "nocturnal": false,
+  "sellPrice": 2685,
+  "hunger": 8,
+  "stats": {
+   "hp": 100,
+   "attack": 110,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 350,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Cryolinx",
+  "no": "132",
+  "breedingRank": 1040,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 4,
+   "Handiwork": 3,
+   "Lumbering": 4,
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Dragon Hunter",
+  "nocturnal": false,
+  "sellPrice": 844,
+  "hunger": 7,
+  "stats": {
+   "hp": 100,
+   "attack": 100,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 720,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Cryolinx Terra",
+  "no": "132B",
+  "breedingRank": 470,
+  "eligibleChild": false,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 2,
+   "Lumbering": 6,
+   "Mining": 5,
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Electro Hunter",
+  "nocturnal": false,
+  "sellPrice": 916,
+  "hunger": 7,
+  "stats": {
+   "hp": 100,
+   "attack": 105,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 720,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Snugloo",
+  "no": "133",
+  "breedingRank": 2390,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 3,
+   "Handiwork": 2,
+   "Mining": 3,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Invisible Eye",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 5,
+  "stats": {
+   "hp": 80,
+   "attack": 75,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Wumpo",
+  "no": "134",
+  "breedingRank": 830,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 5,
+   "Handiwork": 3,
+   "Lumbering": 5,
+   "Transporting": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Guardian of the Snowy Mountain",
+  "nocturnal": false,
+  "sellPrice": 590,
+  "hunger": 8,
+  "stats": {
+   "hp": 140,
+   "attack": 80,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 240,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Wumpo Botan",
+  "no": "134B",
+  "breedingRank": 610,
+  "eligibleChild": false,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Lumbering": 5,
+   "Planting": 3,
+   "Transporting": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Guardian of the South",
+  "nocturnal": false,
+  "sellPrice": 570,
+  "hunger": 8,
+  "stats": {
+   "hp": 140,
+   "attack": 80,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 240,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Sootseer",
+  "no": "135",
+  "breedingRank": 980,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Farming": 2,
+   "Gathering": 2,
+   "Handiwork": 3,
+   "Kindling": 3,
+   "Mining": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Grave Robber",
+  "nocturnal": true,
+  "sellPrice": 489,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 125,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Carnibora",
+  "no": "136",
+  "breedingRank": 1700,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 4,
+   "Planting": 6,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Entangling Tongue",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 7,
+  "stats": {
+   "hp": 85,
+   "attack": 90,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Blazamut",
+  "no": "137",
+  "breedingRank": 410,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 6,
+   "Mining": 7
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Magma Kaiser",
+  "nocturnal": false,
+  "sellPrice": 1052,
+  "hunger": 9,
+  "stats": {
+   "hp": 100,
+   "attack": 125,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 190,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Blazamut Ryu",
+  "no": "137B",
+  "breedingRank": 100,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 6,
+   "Mining": 7
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Dragon Kaiser",
+  "nocturnal": false,
+  "sellPrice": 1052,
+  "hunger": 9,
+  "stats": {
+   "hp": 105,
+   "attack": 130,
+   "defense": 125,
+   "workSpeed": 100,
+   "stamina": 190,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Dualith",
+  "no": "138",
+  "breedingRank": 510,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Lumbering": 5,
+   "Mining": 6,
+   "Planting": 3,
+   "Transporting": 6
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Forest Laser",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 105,
+   "defense": 125,
+   "workSpeed": 100,
+   "stamina": 210,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Dualith Noct",
+  "no": "138B",
+  "breedingRank": 250,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Lumbering": 5,
+   "Mining": 6,
+   "Planting": 3,
+   "Transporting": 6
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Corruption Laser",
+  "nocturnal": true,
+  "sellPrice": 3234,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 110,
+   "defense": 125,
+   "workSpeed": 100,
+   "stamina": 210,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Anubis",
+  "no": "139",
+  "breedingRank": 480,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 6,
+   "Mining": 6,
+   "Transporting": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Guardian of the Desert",
+  "nocturnal": false,
+  "sellPrice": 496,
+  "hunger": 6,
+  "stats": {
+   "hp": 120,
+   "attack": 130,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Sekhmet",
+  "no": "140",
+  "breedingRank": 870,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Handiwork": 6,
+   "Mining": 3,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Desert Empress",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 7,
+  "stats": {
+   "hp": 110,
+   "attack": 115,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Prixter",
+  "no": "141",
+  "breedingRank": 1510,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Lumbering": 4,
+   "Medicine Production": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Phantom Venom",
+  "nocturnal": true,
+  "sellPrice": 393,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 110,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 720,
+   "rideSprintSpeed": -1
+  }
+ },
+ {
+  "name": "Prixter Lux",
+  "no": "141B",
+  "breedingRank": 850,
+  "eligibleChild": false,
+  "elements": [
+   "Electric",
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Generating Electricity": 3,
+   "Lumbering": 4,
+   "Medicine Production": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Scorpion Longwave",
+  "nocturnal": false,
+  "sellPrice": 1773,
+  "hunger": 5,
+  "stats": {
+   "hp": 90,
+   "attack": 115,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 720,
+   "rideSprintSpeed": -1
+  }
+ },
+ {
+  "name": "Tetroise",
+  "no": "142",
+  "breedingRank": 790,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Mining": 4
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Masonry Archelon",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 95,
+   "attack": 100,
+   "defense": 135,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 360,
+   "rideSprintSpeed": 540
+  }
+ },
+ {
+  "name": "Tetroise Primo",
+  "no": "142B",
+  "breedingRank": 200,
+  "eligibleChild": false,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Mining": 6
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Stone-Chaser Archelon",
+  "nocturnal": false,
+  "sellPrice": 2945,
+  "hunger": 8,
+  "stats": {
+   "hp": 95,
+   "attack": 100,
+   "defense": 140,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 360,
+   "rideSprintSpeed": 540
+  }
+ },
+ {
+  "name": "Nyafia",
+  "no": "143",
+  "breedingRank": 1250,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 4,
+   "Lumbering": 2,
+   "Transporting": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Shot-Nyan Mode",
+  "nocturnal": true,
+  "sellPrice": 518,
+  "hunger": 3,
+  "stats": {
+   "hp": 110,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Mimog",
+  "no": "144",
+  "breedingRank": 1740,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 1,
+   "Transporting": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Master of Unlocking",
+  "nocturnal": false,
+  "sellPrice": 615,
+  "hunger": 3,
+  "stats": {
+   "hp": 60,
+   "attack": 60,
+   "defense": 130,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 2000,
+   "rideSprintSpeed": -1
+  }
+ },
+ {
+  "name": "Xenovader",
+  "no": "145",
+  "breedingRank": 1820,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Lumbering": 3,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Unknown Invader",
+  "nocturnal": true,
+  "sellPrice": 675,
+  "hunger": 7,
+  "stats": {
+   "hp": 90,
+   "attack": 125,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Xenogard",
+  "no": "146",
+  "breedingRank": 990,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon"
+  ],
+  "work": {
+   "Mining": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Unknown Intruder",
+  "nocturnal": false,
+  "sellPrice": 881,
+  "hunger": 7,
+  "stats": {
+   "hp": 110,
+   "attack": 120,
+   "defense": 130,
+   "workSpeed": 100,
+   "stamina": 250,
+   "runSpeed": 790,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Prunelia",
+  "no": "147",
+  "breedingRank": 1390,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 2,
+   "Handiwork": 1,
+   "Medicine Production": 3,
+   "Planting": 3,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Prayer for Abundant Harvest",
+  "nocturnal": true,
+  "sellPrice": 602,
+  "hunger": 3,
+  "stats": {
+   "hp": 105,
+   "attack": 95,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Nitemary",
+  "no": "148",
+  "breedingRank": 1230,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 4,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Soul Collector",
+  "nocturnal": true,
+  "sellPrice": 718,
+  "hunger": 3,
+  "stats": {
+   "hp": 105,
+   "attack": 95,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 380,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Nitemary Botan",
+  "no": "148B",
+  "breedingRank": 1320,
+  "eligibleChild": false,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Handiwork": 4,
+   "Planting": 3,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Soul Binder",
+  "nocturnal": false,
+  "sellPrice": 2134,
+  "hunger": 6,
+  "stats": {
+   "hp": 110,
+   "attack": 95,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 380,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Smokie",
+  "no": "149",
+  "breedingRank": 1760,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Dig, Smokie! Dig!",
+  "nocturnal": true,
+  "sellPrice": 782,
+  "hunger": 3,
+  "stats": {
+   "hp": 85,
+   "attack": 90,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Smokie Cryst",
+  "no": "149B",
+  "breedingRank": 1610,
+  "eligibleChild": false,
+  "elements": [
+   "Dark",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 2,
+   "Gathering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Cryo Instincts",
+  "nocturnal": true,
+  "sellPrice": 1628,
+  "hunger": 3,
+  "stats": {
+   "hp": 85,
+   "attack": 90,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 80,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Omascul",
+  "no": "150",
+  "breedingRank": 1140,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 5
+  },
+  "size": "Small",
+  "partnerSkill": "Masquerade Dance",
+  "nocturnal": true,
+  "sellPrice": 582,
+  "hunger": 2,
+  "stats": {
+   "hp": 95,
+   "attack": 105,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 520
+  }
+ },
+ {
+  "name": "Whalaska",
+  "no": "151",
+  "breedingRank": 710,
+  "eligibleChild": true,
+  "elements": [
+   "Ice",
+   "Water"
+  ],
+  "work": {
+   "Cooling": 6,
+   "Watering": 5
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Chilled Whale Cruiser",
+  "nocturnal": false,
+  "sellPrice": 851,
+  "hunger": 6,
+  "stats": {
+   "hp": 105,
+   "attack": 115,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 550,
+   "rideSprintSpeed": 660
+  }
+ },
+ {
+  "name": "Whalaska Ignis",
+  "no": "151B",
+  "breedingRank": 370,
+  "eligibleChild": false,
+  "elements": [
+   "Fire",
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 6,
+   "Kindling": 5
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Cozy Whale Cruiser",
+  "nocturnal": false,
+  "sellPrice": 863,
+  "hunger": 6,
+  "stats": {
+   "hp": 105,
+   "attack": 120,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 550,
+   "rideSprintSpeed": 660
+  }
+ },
+ {
+  "name": "Verdash",
+  "no": "152",
+  "breedingRank": 1160,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Handiwork": 5,
+   "Lumbering": 3,
+   "Planting": 4,
+   "Transporting": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Grassland Gymnast",
+  "nocturnal": false,
+  "sellPrice": 220,
+  "hunger": 3,
+  "stats": {
+   "hp": 90,
+   "attack": 115,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Splatterina",
+  "no": "153",
+  "breedingRank": 780,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 6,
+   "Lumbering": 3,
+   "Medicine Production": 5,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Blade of Uncontrolled Passion",
+  "nocturnal": true,
+  "sellPrice": 442,
+  "hunger": 2,
+  "stats": {
+   "hp": 95,
+   "attack": 115,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 660
+  }
+ },
+ {
+  "name": "Gildane",
+  "no": "154",
+  "breedingRank": 730,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Sandstorm's Blessing",
+  "nocturnal": false,
+  "sellPrice": 875,
+  "hunger": 7,
+  "stats": {
+   "hp": 120,
+   "attack": 110,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 840,
+   "rideSprintSpeed": 1260
+  }
+ },
+ {
+  "name": "Dogen",
+  "no": "155",
+  "breedingRank": 1460,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Handiwork": 4,
+   "Lumbering": 3,
+   "Medicine Production": 2,
+   "Transporting": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Homeward Prayer",
+  "nocturnal": false,
+  "sellPrice": 444,
+  "hunger": 4,
+  "stats": {
+   "hp": 90,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Bulldosu",
+  "no": "156",
+  "breedingRank": 1190,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Mining": 4,
+   "Transporting": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Yokozuna's Presence",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 115,
+   "attack": 95,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 110,
+   "runSpeed": 600,
+   "rideSprintSpeed": 870
+  }
+ },
+ {
+  "name": "Celesdir",
+  "no": "157",
+  "breedingRank": 570,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Lumbering": 7
+  },
+  "size": "Medium",
+  "partnerSkill": "Blessing of Purification",
+  "nocturnal": false,
+  "sellPrice": 308,
+  "hunger": 6,
+  "stats": {
+   "hp": 120,
+   "attack": 110,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 260,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Celesdir Noct",
+  "no": "157B",
+  "breedingRank": 270,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Lumbering": 8
+  },
+  "size": "Medium",
+  "partnerSkill": "Blessing of Chaos",
+  "nocturnal": true,
+  "sellPrice": 3528,
+  "hunger": 8,
+  "stats": {
+   "hp": 120,
+   "attack": 115,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 260,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Astegon",
+  "no": "158",
+  "breedingRank": 490,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Dragon"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Mining": 7
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Black Ankylosaur",
+  "nocturnal": true,
+  "sellPrice": 820,
+  "hunger": 9,
+  "stats": {
+   "hp": 100,
+   "attack": 125,
+   "defense": 125,
+   "workSpeed": 100,
+   "stamina": 300,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Knocklem",
+  "no": "159",
+  "breedingRank": 260,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Mining": 7,
+   "Transporting": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Steel Guardian Mode",
+  "nocturnal": false,
+  "sellPrice": 1038,
+  "hunger": 9,
+  "stats": {
+   "hp": 105,
+   "attack": 110,
+   "defense": 135,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Knocklem Ignis",
+  "no": "159B",
+  "breedingRank": 210,
+  "eligibleChild": false,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 5,
+   "Mining": 7,
+   "Transporting": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Iron Guardian Mode",
+  "nocturnal": false,
+  "sellPrice": 3895,
+  "hunger": 9,
+  "stats": {
+   "hp": 105,
+   "attack": 115,
+   "defense": 135,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 550,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Silvegis",
+  "no": "160",
+  "breedingRank": 560,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon"
+  ],
+  "work": {
+   "Lumbering": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Aegis Shield",
+  "nocturnal": false,
+  "sellPrice": 742,
+  "hunger": 7,
+  "stats": {
+   "hp": 120,
+   "attack": 110,
+   "defense": 115,
+   "workSpeed": 100,
+   "stamina": 280,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1050
+  }
+ },
+ {
+  "name": "Azurmane",
+  "no": "161",
+  "breedingRank": 420,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Plasma Dash",
+  "nocturnal": false,
+  "sellPrice": 668,
+  "hunger": 6,
+  "stats": {
+   "hp": 130,
+   "attack": 120,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 900,
+   "rideSprintSpeed": 1260
+  }
+ },
+ {
+  "name": "Valentail",
+  "no": "162",
+  "breedingRank": 1900,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Big Stretch",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 4,
+  "stats": {
+   "hp": 75,
+   "attack": 80,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Snock",
+  "no": "163",
+  "breedingRank": 1780,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 4
+  },
+  "size": "Small",
+  "partnerSkill": "Charging Shell",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 4,
+  "stats": {
+   "hp": 65,
+   "attack": 70,
+   "defense": 75,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 360,
+   "rideSprintSpeed": 945
+  }
+ },
+ {
+  "name": "Snock Terra",
+  "no": "163B",
+  "breedingRank": 1500,
+  "eligibleChild": false,
+  "elements": [
+   "Electric",
+   "Ground"
+  ],
+  "work": {
+   "Generating Electricity": 4
+  },
+  "size": "Small",
+  "partnerSkill": "Grounding Shell",
+  "nocturnal": false,
+  "sellPrice": 1623,
+  "hunger": 4,
+  "stats": {
+   "hp": 65,
+   "attack": 70,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 360,
+   "rideSprintSpeed": 945
+  }
+ },
+ {
+  "name": "Souffline",
+  "no": "164",
+  "breedingRank": 2000,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Planting": 2,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Fuzzy Fairy",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 3,
+  "stats": {
+   "hp": 70,
+   "attack": 75,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Lapiron",
+  "no": "165",
+  "breedingRank": 1680,
+  "eligibleChild": true,
+  "elements": [
+   "Ground"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 3,
+   "Mining": 2,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Friend of Earth",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 4,
+  "stats": {
+   "hp": 70,
+   "attack": 75,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 480,
+   "rideSprintSpeed": 720
+  }
+ },
+ {
+  "name": "Hoodle",
+  "no": "166",
+  "breedingRank": 1770,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 1,
+   "Transporting": 1
+  },
+  "size": "Extra Small",
+  "partnerSkill": "Void-Dweller",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 3,
+  "stats": {
+   "hp": 70,
+   "attack": 85,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Slowatt",
+  "no": "167",
+  "breedingRank": 1750,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 3
+  },
+  "size": "Small",
+  "partnerSkill": "Chillswitch",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 4,
+  "stats": {
+   "hp": 80,
+   "attack": 75,
+   "defense": 70,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 390
+  }
+ },
+ {
+  "name": "Bakemi",
+  "no": "168",
+  "breedingRank": 1540,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 3,
+   "Medicine Production": 4,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Grinning Death",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 5,
+  "stats": {
+   "hp": 70,
+   "attack": 85,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Solmora",
+  "no": "169",
+  "breedingRank": 1370,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Watering": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Charming Fish",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 90,
+   "attack": 90,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 500,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Solmora Lux",
+  "no": "169B",
+  "breedingRank": 1000,
+  "eligibleChild": false,
+  "elements": [
+   "Electric",
+   "Water"
+  ],
+  "work": {
+   "Generating Electricity": 6,
+   "Watering": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Shocking Fish",
+  "nocturnal": false,
+  "sellPrice": 1843,
+  "hunger": 6,
+  "stats": {
+   "hp": 90,
+   "attack": 95,
+   "defense": 85,
+   "workSpeed": 100,
+   "stamina": 220,
+   "runSpeed": 500,
+   "rideSprintSpeed": 900
+  }
+ },
+ {
+  "name": "Lapure",
+  "no": "170",
+  "breedingRank": 810,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Handiwork": 6
+  },
+  "size": "Medium",
+  "partnerSkill": "Long-Sleeved Hurray",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 700
+  }
+ },
+ {
+  "name": "Eidrolon",
+  "no": "171",
+  "breedingRank": 300,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Dragon"
+  ],
+  "work": {
+   "Transporting": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Liberated Pterosaur",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 9,
+  "stats": {
+   "hp": 115,
+   "attack": 125,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 1400,
+   "rideSprintSpeed": 2750
+  }
+ },
+ {
+  "name": "Eidrolon Ignis",
+  "no": "171B",
+  "breedingRank": 140,
+  "eligibleChild": false,
+  "elements": [
+   "Dragon",
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 6,
+   "Transporting": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Resentful Pterosaur",
+  "nocturnal": false,
+  "sellPrice": 3521,
+  "hunger": 9,
+  "stats": {
+   "hp": 115,
+   "attack": 130,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 130,
+   "runSpeed": 1400,
+   "rideSprintSpeed": 2750
+  }
+ },
+ {
+  "name": "Dynamoff",
+  "no": "172",
+  "breedingRank": 1400,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Gathering": 3,
+   "Generating Electricity": 6,
+   "Transporting": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Electro-Massage Incubation",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 75,
+   "attack": 85,
+   "defense": 80,
+   "workSpeed": 100,
+   "stamina": 140,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Tropicaw",
+  "no": "173",
+  "breedingRank": 1350,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Planting": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Flower Dance",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 85,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Flaracle",
+  "no": "174",
+  "breedingRank": 390,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 6,
+   "Kindling": 7,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Burning Future",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 125,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Ophydia",
+  "no": "175",
+  "breedingRank": 230,
+  "eligibleChild": true,
+  "elements": [
+   "Grass",
+   "Water"
+  ],
+  "work": {
+   "Planting": 7,
+   "Watering": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Glorious Mist",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 9,
+  "stats": {
+   "hp": 130,
+   "attack": 115,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 700,
+   "rideSprintSpeed": 1500
+  }
+ },
+ {
+  "name": "Dupin",
+  "no": "176",
+  "breedingRank": 520,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 5,
+   "Kindling": 7,
+   "Medicine Production": 4,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Trick-Loving Fluffle",
+  "nocturnal": false,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 100,
+   "attack": 110,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Roujay",
+  "no": "177",
+  "breedingRank": 530,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Transporting": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Dark-Nester",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 115,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 200,
+   "runSpeed": 950,
+   "rideSprintSpeed": 1350
+  }
+ },
+ {
+  "name": "Venusa",
+  "no": "178",
+  "breedingRank": 970,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 6,
+   "Handiwork": 6,
+   "Medicine Production": 5,
+   "Transporting": 2
+  },
+  "size": "Small",
+  "partnerSkill": "Snake's Sagacity",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 6,
+  "stats": {
+   "hp": 80,
+   "attack": 85,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Mycora",
+  "no": "179",
+  "breedingRank": 760,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 4,
+   "Medicine Production": 6,
+   "Planting": 6
+  },
+  "size": "Medium",
+  "partnerSkill": "Charming Spore",
+  "nocturnal": false,
+  "sellPrice": 3087,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 95,
+   "defense": 90,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Loomen",
+  "no": "180",
+  "breedingRank": 890,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Fire"
+  ],
+  "work": {
+   "Handiwork": 4,
+   "Kindling": 4,
+   "Medicine Production": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Lantern Enchantment",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 7,
+  "stats": {
+   "hp": 90,
+   "attack": 100,
+   "defense": 95,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 300,
+   "rideSprintSpeed": 450
+  }
+ },
+ {
+  "name": "Wistella",
+  "no": "181",
+  "breedingRank": 1180,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 6,
+   "Medicine Production": 6,
+   "Transporting": 1
+  },
+  "size": "Small",
+  "partnerSkill": "Hidden Dark Energy",
+  "nocturnal": true,
+  "sellPrice": 2421,
+  "hunger": 5,
+  "stats": {
+   "hp": 80,
+   "attack": 90,
+   "defense": 60,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Solenne",
+  "no": "182",
+  "breedingRank": 280,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 8,
+   "Transporting": 2
+  },
+  "size": "Medium",
+  "partnerSkill": "Untainted Maiden",
+  "nocturnal": true,
+  "sellPrice": null,
+  "hunger": 9,
+  "stats": {
+   "hp": 110,
+   "attack": 115,
+   "defense": 115,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 600
+  }
+ },
+ {
+  "name": "Renjishi",
+  "no": "183",
+  "breedingRank": 290,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Handiwork": 6,
+   "Kindling": 8,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Stage Combat",
+  "nocturnal": false,
+  "sellPrice": 4028,
+  "hunger": 8,
+  "stats": {
+   "hp": 105,
+   "attack": 120,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 400,
+   "rideSprintSpeed": 500
+  }
+ },
+ {
+  "name": "Aegidron",
+  "no": "184",
+  "breedingRank": 30,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Ground"
+  ],
+  "work": {
+   "Mining": 8
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Insestructible Fortress",
+  "nocturnal": false,
+  "sellPrice": 4116,
+  "hunger": 9,
+  "stats": {
+   "hp": 105,
+   "attack": 125,
+   "defense": 140,
+   "workSpeed": 100,
+   "stamina": 300,
+   "runSpeed": 850,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Grizzbolt",
+  "no": "185",
+  "breedingRank": 1020,
+  "eligibleChild": true,
+  "elements": [
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 5,
+   "Handiwork": 4,
+   "Lumbering": 3,
+   "Transporting": 5
+  },
+  "size": "Large",
+  "partnerSkill": "Yellow Tank",
+  "nocturnal": false,
+  "sellPrice": 772,
+  "hunger": 7,
+  "stats": {
+   "hp": 105,
+   "attack": 100,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 180,
+   "runSpeed": 600,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Lyleen",
+  "no": "186",
+  "breedingRank": 240,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 6,
+   "Handiwork": 5,
+   "Medicine Production": 5,
+   "Planting": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Harvest Goddess",
+  "nocturnal": false,
+  "sellPrice": 716,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 110,
+   "defense": 105,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Lyleen Noct",
+  "no": "186B",
+  "breedingRank": 220,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 6,
+   "Handiwork": 5,
+   "Medicine Production": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Goddess of the Tranquil Light",
+  "nocturnal": true,
+  "sellPrice": 761,
+  "hunger": 8,
+  "stats": {
+   "hp": 110,
+   "attack": 110,
+   "defense": 115,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 450,
+   "rideSprintSpeed": 550
+  }
+ },
+ {
+  "name": "Orserk",
+  "no": "187",
+  "breedingRank": 120,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Electric"
+  ],
+  "work": {
+   "Generating Electricity": 8,
+   "Handiwork": 3,
+   "Transporting": 4
+  },
+  "size": "Large",
+  "partnerSkill": "Ferocious Thunder Dragon",
+  "nocturnal": false,
+  "sellPrice": 832,
+  "hunger": 7,
+  "stats": {
+   "hp": 100,
+   "attack": 130,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 900,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Faleris",
+  "no": "188",
+  "breedingRank": 500,
+  "eligibleChild": true,
+  "elements": [
+   "Fire"
+  ],
+  "work": {
+   "Kindling": 6,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Scorching Predator",
+  "nocturnal": false,
+  "sellPrice": 672,
+  "hunger": 8,
+  "stats": {
+   "hp": 100,
+   "attack": 105,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 230,
+   "runSpeed": 1000,
+   "rideSprintSpeed": 1400
+  }
+ },
+ {
+  "name": "Faleris Aqua",
+  "no": "188B",
+  "breedingRank": 450,
+  "eligibleChild": false,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Transporting": 5,
+   "Watering": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Tidal Predator",
+  "nocturnal": false,
+  "sellPrice": 726,
+  "hunger": 8,
+  "stats": {
+   "hp": 100,
+   "attack": 110,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 230,
+   "runSpeed": 1000,
+   "rideSprintSpeed": 1400
+  }
+ },
+ {
+  "name": "Shadowbeak",
+  "no": "189",
+  "breedingRank": 550,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Modified DNA",
+  "nocturnal": true,
+  "sellPrice": 906,
+  "hunger": 8,
+  "stats": {
+   "hp": 120,
+   "attack": 120,
+   "defense": 140,
+   "workSpeed": 100,
+   "stamina": 250,
+   "runSpeed": 850,
+   "rideSprintSpeed": 1200
+  }
+ },
+ {
+  "name": "Selyne",
+  "no": "190",
+  "breedingRank": 360,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Neutral"
+  ],
+  "work": {
+   "Handiwork": 7,
+   "Medicine Production": 6,
+   "Transporting": 3
+  },
+  "size": "Large",
+  "partnerSkill": "Celestial Darkness",
+  "nocturnal": true,
+  "sellPrice": 950,
+  "hunger": 2,
+  "stats": {
+   "hp": 130,
+   "attack": 115,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 300,
+   "runSpeed": 1000,
+   "rideSprintSpeed": 1600
+  }
+ },
+ {
+  "name": "Bastigor",
+  "no": "191",
+  "breedingRank": 50,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 8,
+   "Lumbering": 6,
+   "Mining": 5
+  },
+  "size": "Medium",
+  "partnerSkill": "Blizzard Crash",
+  "nocturnal": false,
+  "sellPrice": 902,
+  "hunger": 6,
+  "stats": {
+   "hp": 140,
+   "attack": 130,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 270,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1100
+  }
+ },
+ {
+  "name": "Shaolong",
+  "no": "192",
+  "breedingRank": 40,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon",
+   "Water"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Watering": 8
+  },
+  "size": "",
+  "partnerSkill": "Azure Sovreign",
+  "nocturnal": false,
+  "sellPrice": 4531,
+  "hunger": 9,
+  "stats": {
+   "hp": 140,
+   "attack": 135,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 1400,
+   "rideSprintSpeed": 2800
+  }
+ },
+ {
+  "name": "Silvance",
+  "no": "193",
+  "breedingRank": 80,
+  "eligibleChild": true,
+  "elements": [
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 4,
+   "Handiwork": 6,
+   "Medicine Production": 8,
+   "Planting": 6,
+   "Transporting": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Spore Stalwart",
+  "nocturnal": false,
+  "sellPrice": 4436,
+  "hunger": 9,
+  "stats": {
+   "hp": 140,
+   "attack": 120,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 500,
+   "rideSprintSpeed": 750
+  }
+ },
+ {
+  "name": "Dandilord",
+  "no": "194",
+  "breedingRank": 60,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Grass"
+  ],
+  "work": {
+   "Gathering": 5,
+   "Handiwork": 6,
+   "Medicine Production": 6,
+   "Planting": 8,
+   "Transporting": 3
+  },
+  "size": "Medium",
+  "partnerSkill": "Mist Stalwart",
+  "nocturnal": true,
+  "sellPrice": 4442,
+  "hunger": 9,
+  "stats": {
+   "hp": 125,
+   "attack": 135,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 1000,
+   "rideSprintSpeed": 1000
+  }
+ },
+ {
+  "name": "Bellanoir",
+  "no": "195",
+  "breedingRank": 620,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 5,
+   "Medicine Production": 5,
+   "Transporting": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Nightmare Iris",
+  "nocturnal": true,
+  "sellPrice": 1003,
+  "hunger": 4,
+  "stats": {
+   "hp": 120,
+   "attack": 150,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Bellanoir Libero",
+  "no": "195B",
+  "breedingRank": 130,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Handiwork": 6,
+   "Medicine Production": 7,
+   "Transporting": 4
+  },
+  "size": "Medium",
+  "partnerSkill": "Nightmare Stare",
+  "nocturnal": true,
+  "sellPrice": 1003,
+  "hunger": 4,
+  "stats": {
+   "hp": 120,
+   "attack": 150,
+   "defense": 100,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 600,
+   "rideSprintSpeed": 800
+  }
+ },
+ {
+  "name": "Xenolord",
+  "no": "196",
+  "breedingRank": 400,
+  "eligibleChild": true,
+  "elements": [
+   "Dark",
+   "Dragon"
+  ],
+  "work": {
+   "Gathering": 2
+  },
+  "size": "Large",
+  "partnerSkill": "Meteor Wings",
+  "nocturnal": true,
+  "sellPrice": 612,
+  "hunger": 8,
+  "stats": {
+   "hp": 130,
+   "attack": 120,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 300,
+   "runSpeed": 550,
+   "rideSprintSpeed": 660
+  }
+ },
+ {
+  "name": "Hartalis",
+  "no": "197",
+  "breedingRank": 90,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Gathering": 7,
+   "Lumbering": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Sacred Barrier",
+  "nocturnal": false,
+  "sellPrice": 1062,
+  "hunger": 7,
+  "stats": {
+   "hp": 135,
+   "attack": 130,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 400,
+   "runSpeed": 900,
+   "rideSprintSpeed": 1900
+  }
+ },
+ {
+  "name": "Paladius",
+  "no": "198",
+  "breedingRank": 180,
+  "eligibleChild": true,
+  "elements": [
+   "Neutral"
+  ],
+  "work": {
+   "Lumbering": 6,
+   "Mining": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Holy Knight of the Firmament",
+  "nocturnal": false,
+  "sellPrice": 881,
+  "hunger": 9,
+  "stats": {
+   "hp": 130,
+   "attack": 120,
+   "defense": 145,
+   "workSpeed": 100,
+   "stamina": 400,
+   "runSpeed": 800,
+   "rideSprintSpeed": 1800
+  }
+ },
+ {
+  "name": "Necromus",
+  "no": "199",
+  "breedingRank": 190,
+  "eligibleChild": true,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Lumbering": 6,
+   "Mining": 6
+  },
+  "size": "Large",
+  "partnerSkill": "Dark Knight of the Abyss",
+  "nocturnal": true,
+  "sellPrice": 893,
+  "hunger": 9,
+  "stats": {
+   "hp": 130,
+   "attack": 145,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 350,
+   "runSpeed": 1300,
+   "rideSprintSpeed": 1900
+  }
+ },
+ {
+  "name": "Frostallion",
+  "no": "200",
+  "breedingRank": 150,
+  "eligibleChild": true,
+  "elements": [
+   "Ice"
+  ],
+  "work": {
+   "Cooling": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Ice Steed",
+  "nocturnal": false,
+  "sellPrice": 844,
+  "hunger": 7,
+  "stats": {
+   "hp": 140,
+   "attack": 140,
+   "defense": 120,
+   "workSpeed": 100,
+   "stamina": 300,
+   "runSpeed": 1200,
+   "rideSprintSpeed": 1800
+  }
+ },
+ {
+  "name": "Frostallion Noct",
+  "no": "200B",
+  "breedingRank": 110,
+  "eligibleChild": false,
+  "elements": [
+   "Dark"
+  ],
+  "work": {
+   "Gathering": 7
+  },
+  "size": "Large",
+  "partnerSkill": "Black Steed",
+  "nocturnal": true,
+  "sellPrice": 856,
+  "hunger": 7,
+  "stats": {
+   "hp": 140,
+   "attack": 140,
+   "defense": 135,
+   "workSpeed": 100,
+   "stamina": 300,
+   "runSpeed": 1200,
+   "rideSprintSpeed": 1800
+  }
+ },
+ {
+  "name": "Neptilius",
+  "no": "201",
+  "breedingRank": 160,
+  "eligibleChild": true,
+  "elements": [
+   "Water"
+  ],
+  "work": {
+   "Watering": 7
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Sentinel of the Great Sea",
+  "nocturnal": false,
+  "sellPrice": 4277,
+  "hunger": 9,
+  "stats": {
+   "hp": 105,
+   "attack": 145,
+   "defense": 125,
+   "workSpeed": 100,
+   "stamina": 410,
+   "runSpeed": 750,
+   "rideSprintSpeed": 1120
+  }
+ },
+ {
+  "name": "Jetragon",
+  "no": "202",
+  "breedingRank": 70,
+  "eligibleChild": true,
+  "elements": [
+   "Dragon"
+  ],
+  "work": {
+   "Gathering": 8
+  },
+  "size": "Extra Large",
+  "partnerSkill": "Aerial Missile",
+  "nocturnal": false,
+  "sellPrice": 868,
+  "hunger": 9,
+  "stats": {
+   "hp": 110,
+   "attack": 140,
+   "defense": 110,
+   "workSpeed": 100,
+   "stamina": 100,
+   "runSpeed": 1700,
+   "rideSprintSpeed": 3300
+  }
+ }
+]

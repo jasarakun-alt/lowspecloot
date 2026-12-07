@@ -4,7 +4,7 @@ description: Simple ways to get more from a gaming laptop: plug in, set power mo
 date: 2026-12-02
 category: pc-performance
 tags: [gaming laptop, power mode, cooling]
-game: LAPT
+label: LAPT
 ---
 Laptops are the most common reason for the question "why is my game so slow when the specs look fine?" A gaming laptop has the same type of parts as a desktop, but with strict limits on power and heat. Most of the easy wins come from making sure the laptop is allowed to use its full power and is not choking on heat.
 

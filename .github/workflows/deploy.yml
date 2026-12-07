@@ -1,20 +1,22 @@
-# Samodejno: vsake 3 ure osveži brezplačne igre, pošlje Discord obvestilo (če je nastavljeno) in objavi stran na GitHub Pages.
+# Objava strani na GitHub Pages: ob vsakem pushu, vsake 3 ure (sledilnik brezplačnih iger) in kot korak tedenskega nadzora.
 name: Build & deploy
 on:
   push: { branches: [main] }
   schedule: [{ cron: '15 */3 * * *' }]
   workflow_dispatch:
+  workflow_call:
 permissions:
   contents: read
   pages: write
   id-token: write
-concurrency: { group: pages, cancel-in-progress: true }
+concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   deploy:
     runs-on: ubuntu-latest
     environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
     steps:
       - uses: actions/checkout@v4
+        with: { ref: main }
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: node scripts/fetch-free-games.js

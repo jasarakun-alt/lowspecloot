@@ -4,7 +4,7 @@ description: Epic, Steam, GOG, Amazon and itch.io all give away games you keep f
 date: 2026-12-07
 category: free-games
 tags: [epic games, steam, gog, free games]
-game: Free
+label: Free
 ---
 You can build a big PC library without spending a cent. Several stores give away full games that stay in your account forever once you claim them. The catch: most offers last only a few days, so timing matters.
 

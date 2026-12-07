@@ -4,7 +4,7 @@ description: How Epic's December daily free and mystery games work, when new one
 date: 2026-12-03
 category: free-games
 tags: [epic games store, mystery games, holiday sale]
-game: EGS
+label: EGS
 ---
 Every December, the Epic Games Store turns its free-game giveaway into a daily event. For a couple of weeks you can claim a new free game every day, and some of them are hidden behind a "mystery" tile until they unlock. Here is how the tradition works, what to expect, and how to make sure you do not miss a day.
 

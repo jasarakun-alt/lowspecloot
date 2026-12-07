@@ -4,7 +4,7 @@ description: GTA VI is out on PS5 and Xbox Series X|S, but PC players are still 
 date: 2026-12-06
 category: news
 tags: [gta 6, rockstar, pc]
-game: GTA VI
+label: GTA VI
 ---
 *This page is updated whenever there is real news. Last check: 7 December 2026.*
 

@@ -1,0 +1,35 @@
+# TEDENSKI NADZOR IGER – vsak ponedeljek ob 6:00 UTC (in ročno: Actions → Weekly game check → Run workflow).
+# Prenese podatke iger, preveri Steam novice in wiki strani, shrani spremembe v repozitorij
+# in odpre "issue" s seznamom vodičev, ki jih je treba posodobiti. Podatkovne strani (npr. pali) se objavijo samodejno.
+name: Weekly game check
+on:
+  schedule: [{ cron: '0 6 * * 1' }]
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+  pages: write
+  id-token: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs: { changed: '${{ steps.u.outputs.changed }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - id: u
+        run: node scripts/update-games.js
+      - name: Shrani podatke in poročilo
+        run: |
+          git config user.name "game-check-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data reports
+          git diff --cached --quiet || git commit -m "Weekly game check $(date -u +%F)" && git push
+      - name: Odpri issue s poročilom
+        if: steps.u.outputs.changed == 'true'
+        env: { GH_TOKEN: '${{ secrets.GITHUB_TOKEN }}' }
+        run: gh issue create --title "Tedenski pregled iger $(date -u +%F)" --body-file reports/latest.md --label "game-update" || gh issue create --title "Tedenski pregled iger $(date -u +%F)" --body-file reports/latest.md
+  deploy:
+    needs: check
+    uses: ./.github/workflows/deploy.yml
