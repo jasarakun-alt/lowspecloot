@@ -1,0 +1,13 @@
+{
+ "name": "Fields of Mistria Wiki",
+ "url": "https://fieldsofmistria.wiki.gg",
+ "license": "CC BY-SA 4.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+ "revisions": {
+  "Villagers": 61379,
+  "Crops": 59510,
+  "Fruit Trees": 62993,
+  "Fish": 62798
+ },
+ "fetched": "2026-12-07T23:20:53.254Z"
+}

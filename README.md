@@ -14,6 +14,20 @@ cd "/Volumes/NO NAME/Igricarski-blog" && node scripts/fetch-free-games.js && nod
 
 Nato odpri http://localhost:4321
 
+## Igre
+
+| Igra | Podatki (samodejno) | Vir in licenca |
+|---|---|---|
+| Palworld | 286 palov, križanje, kalkulator | palworld.wiki.gg · CC BY-SA 4.0 |
+| Enshrouded | recepti, bitja, orožja | enshrouded.wiki.gg · CC BY-SA 4.0 |
+| Fields of Mistria | vaščani + darila, pridelki, ribe | fieldsofmistria.wiki.gg · CC BY-SA 4.0 |
+| Baldur's Gate 3 | orožja, oprema (kje jo najdeš) | bg3.wiki · CC BY-SA 4.0 |
+| Valheim | hrana, bitja, oprema, materiali | valheim.fandom.com · CC BY-SA |
+| RimWorld | živali, orožja | rimworldwiki.com · CC BY-SA 3.0 |
+| Monster Hunter Wilds | pošasti (slabosti), materiali | monsterhunter.fandom.com · CC BY-SA |
+| Stardew Valley | samo nadzor (wiki je nekomercialen) | – |
+| Subnautica 2 | samo nadzor (wiki še premalo popoln) | – |
+
 ## Kako deluje tedenski nadzor
 
 Vsak ponedeljek ob 7.00 (po slovenskem času) GitHub sam zažene `scripts/update-games.js`, ki za vsako igro:
@@ -38,6 +52,8 @@ Poročila so v mapi `reports/`.
 2. Po želji `games/<ime-igre>/pages.js` – strani, ki se ustvarijo iz podatkov.
 3. V `site.json` pod `games` dodaj ime, barvo in opis.
 4. Vodiči za to igro dobijo v glavi `game: <ime-igre>` in `sources: [wiki strani]`.
+
+**Pozor glede `robots.txt`:** skupni modul `scripts/lib/http.js` pred vsakim zahtevkom preveri pravila strežnika in prepovedan naslov zavrne. wiki.gg (Palworld, Enshrouded, Fields of Mistria) in bg3.wiki robotom prepovedujeta API, zato njihovi zbiralniki berejo samo navadne strani člankov (`revisionMode: 'html'`). Fandom, RimWorld in Stardew API dovolijo. Če kakšen wiki blokira GitHub ali zahteva preverjanje »nisi robot«, tega NE obhajamo – nadzor za to igro zaženi lokalno.
 
 **Pozor glede licenc:** podatke smemo prenašati samo z virov, ki dovolijo komercialno rabo (npr. Palworld wiki: CC BY-SA). Stardew wiki je *nekomercialen*, zato ga le spremljamo, vodiče pa pišemo sami. Nikoli ne kopiraj besedil z IGN, Game8 ipd.
 

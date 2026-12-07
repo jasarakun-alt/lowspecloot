@@ -1,0 +1,20 @@
+{
+ "name": "Valheim Wiki (Fandom)",
+ "url": "https://valheim.fandom.com",
+ "license": "CC BY-SA 3.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+ "revisions": {
+  "Eikthyr": 52017,
+  "The Elder": 52019,
+  "Bonemass": 51492,
+  "Moder": 51507,
+  "Yagluth": 51513,
+  "The Queen": 51847,
+  "Fader": 52028,
+  "Iron Sword": 47749,
+  "Biomes": 52330,
+  "Food": 52241,
+  "Boss": 30481
+ },
+ "fetched": "2026-12-07T23:26:28.421Z"
+}

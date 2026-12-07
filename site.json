@@ -20,6 +20,10 @@
   "logoSvg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\"4\" y=\"12\" width=\"24\" height=\"15\" rx=\"3\" fill=\"#1d2450\" stroke=\"#7cf29a\" stroke-width=\"2.2\"/><path d=\"M4 15c0-5 5-9 12-9s12 4 12 9\" fill=\"none\" stroke=\"#7cf29a\" stroke-width=\"2.2\"/><rect x=\"13\" y=\"14\" width=\"6\" height=\"7\" rx=\"1.5\" fill=\"#ffd166\"/><path d=\"M8 24h4M20 24h4\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".7\"/></svg>",
   "nav": [
     {
+      "label": "All games",
+      "url": "/games/"
+    },
+    {
       "label": "Palworld",
       "url": "/palworld/"
     },
@@ -30,10 +34,6 @@
     {
       "label": "Stardew Valley",
       "url": "/stardew-valley/"
-    },
-    {
-      "label": "PC tips",
-      "url": "/category/pc-performance/"
     },
     {
       "label": "Free games",
@@ -104,6 +104,69 @@
       "description": "Stardew Valley guides: best crops for every season, how to make money fast, and practical tips for new farmers. Re-checked after every game update.",
       "attribution": "Stardew Valley is a trademark of ConcernedApe LLC. Our guides are written independently.",
       "toolCount": 0
+    },
+    "subnautica-2": {
+      "name": "Subnautica 2",
+      "short": "SN2",
+      "color": "#26c6da",
+      "steamAppId": 1962700,
+      "blurb": "Biomes, resources, blueprints and survival tips for the new ocean.",
+      "description": "Subnautica 2 guides: where to find resources, blueprints and biomes, crafting and survival tips. Re-checked every week as early access updates land.",
+      "attribution": "Our Subnautica 2 guides are written independently and re-checked against the community wiki. Subnautica is a trademark of Unknown Worlds Entertainment."
+    },
+    "enshrouded": {
+      "name": "Enshrouded",
+      "short": "ENS",
+      "color": "#ab47bc",
+      "steamAppId": 1203620,
+      "blurb": "Crafting recipes, materials, bosses and base building.",
+      "description": "Enshrouded guides and crafting database: recipes, materials, where to find them, bosses and base-building tips. Checked weekly against game updates.",
+      "attribution": "Game data adapted from the <a href=\"https://enshrouded.wiki.gg\" target=\"_blank\" rel=\"noopener\">Enshrouded Wiki</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>; our data pages are shared under the same license. Enshrouded is a trademark of Keen Games GmbH."
+    },
+    "baldurs-gate-3": {
+      "name": "Baldur's Gate 3",
+      "short": "BG3",
+      "color": "#ef5350",
+      "steamAppId": 1086940,
+      "blurb": "Builds, classes, items and quest help for every act.",
+      "description": "Baldur's Gate 3 guides: class builds, best items, spells and quest walkthrough help for every act. Data checked weekly.",
+      "attribution": "Game data adapted from the <a href=\"https://bg3.wiki\" target=\"_blank\" rel=\"noopener\">bg3.wiki</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>; our data pages are shared under the same license. Baldur's Gate 3 is a trademark of Larian Studios; Baldur's Gate is a trademark of Wizards of the Coast."
+    },
+    "valheim": {
+      "name": "Valheim",
+      "short": "VAL",
+      "color": "#ffb74d",
+      "steamAppId": 892970,
+      "blurb": "Food, crafting, bosses and biome progression.",
+      "description": "Valheim guides: best food combos, crafting recipes, boss order and biome progression. Re-checked after every update.",
+      "attribution": "Game data adapted from the <a href=\"https://valheim.fandom.com\" target=\"_blank\" rel=\"noopener\">Valheim Wiki</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>; our data pages are shared under the same license. Valheim is a trademark of Iron Gate AB."
+    },
+    "rimworld": {
+      "name": "RimWorld",
+      "short": "RIM",
+      "color": "#90a4ae",
+      "steamAppId": 294100,
+      "blurb": "Colony tips, research, genes and DLC mechanics explained.",
+      "description": "RimWorld guides: colony setup, research priorities, genes and xenotypes, and DLC mechanics explained clearly. Checked weekly.",
+      "attribution": "Game data adapted from the <a href=\"https://rimworldwiki.com\" target=\"_blank\" rel=\"noopener\">RimWorld Wiki</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>; our data pages are shared under the same license. RimWorld is a trademark of Ludeon Studios."
+    },
+    "monster-hunter-wilds": {
+      "name": "Monster Hunter Wilds",
+      "short": "MHW",
+      "color": "#66bb6a",
+      "steamAppId": 2246340,
+      "blurb": "Monster weaknesses, materials and weapon guides.",
+      "description": "Monster Hunter Wilds guides: monster weaknesses, where to farm materials, weapon tips and title update changes. Re-checked every week.",
+      "attribution": "Game data adapted from the <a href=\"https://monsterhunter.fandom.com\" target=\"_blank\" rel=\"noopener\">Monster Hunter Wiki</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 3.0</a>; our data pages are shared under the same license. Monster Hunter is a trademark of CAPCOM Co., Ltd."
+    },
+    "fields-of-mistria": {
+      "name": "Fields of Mistria",
+      "short": "FOM",
+      "color": "#f48fb1",
+      "steamAppId": 2142790,
+      "blurb": "Crops, villagers, gifts and farming guides.",
+      "description": "Fields of Mistria guides: best crops, villager gifts, money tips and update changes, written plainly. Checked weekly.",
+      "attribution": "Game data adapted from the <a href=\"https://fieldsofmistria.wiki.gg\" target=\"_blank\" rel=\"noopener\">Fields of Mistria Wiki</a>, licensed <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\" target=\"_blank\" rel=\"noopener\">CC BY-SA 4.0</a>; our data pages are shared under the same license. Fields of Mistria is a trademark of NPC Studio."
     }
   }
 }

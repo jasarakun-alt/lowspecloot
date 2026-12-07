@@ -1,0 +1,67 @@
+{
+ "news": [
+  "694279538276827673",
+  "694278903563291534",
+  "694278903563291174",
+  "694278903563290222",
+  "694277269707817970",
+  "694277269707817959",
+  "694277000588690058",
+  "694276363007298573",
+  "694276363007298785",
+  "694276363007298066"
+ ],
+ "revisions": {
+  "Crafting": {
+   "revid": 57465,
+   "timestamp": "2026-12-07T23:19:53.833Z",
+   "comment": ""
+  },
+  "Workbench": {
+   "revid": 52824,
+   "timestamp": "2026-12-07T23:19:54.531Z",
+   "comment": ""
+  },
+  "Glider": {
+   "revid": 58591,
+   "timestamp": "2026-12-07T23:19:55.365Z",
+   "comment": ""
+  },
+  "Flame Altar": {
+   "revid": 60496,
+   "timestamp": "2026-12-07T23:19:55.932Z",
+   "comment": ""
+  },
+  "Quests/Claim A Spot For Your Base": {
+   "revid": 59030,
+   "timestamp": "2026-12-07T23:19:57.058Z",
+   "comment": ""
+  },
+  "Quests/Flame Altar And Base Improvements (1)": {
+   "revid": 59037,
+   "timestamp": "2026-12-07T23:19:57.700Z",
+   "comment": ""
+  },
+  "Skills": {
+   "revid": 57129,
+   "timestamp": "2026-12-07T23:19:58.168Z",
+   "comment": ""
+  },
+  "Attributes": {
+   "revid": 60030,
+   "timestamp": "2026-12-07T23:19:58.867Z",
+   "comment": ""
+  },
+  "Elixir Well": {
+   "revid": 42224,
+   "timestamp": "2026-12-07T23:19:59.568Z",
+   "comment": ""
+  },
+  "Shroud": {
+   "revid": 50640,
+   "timestamp": "2026-12-07T23:20:00.284Z",
+   "comment": ""
+  }
+ },
+ "lastRun": "2026-12-07T23:20:00.284Z"
+}

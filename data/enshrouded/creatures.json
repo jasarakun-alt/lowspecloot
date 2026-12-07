@@ -1,0 +1,7531 @@
+[
+ {
+  "name": "Ancient B.L.D.R. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Ancient C.R.T.R. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Ancient G.A.R.D. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Ancient G.T.H.R. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Ancient G.U.N.R. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Ancient M.I.N.R. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Ancient S.I.R.N. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Ancient S.P.D.R. Construct",
+  "faction": "Ancients",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Ancient S.P.D.R. Construct Eye",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Core",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Shards",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Moonstone",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Essence (45)",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ascendant Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Astrodome Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Firebird's Claw",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greatsword Of The Motherflame",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Recent Drak Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shellbreaker Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Tomb Raider's Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Baby Capybara",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Common Goat",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Dune Armadillo",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Fae Deer",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Flightless Redtail",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Frizzy Goat",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Hophare",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Round-Billed Sailer",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Baby Yak",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Bat",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Blackmire",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Fur Patch",
+    "qty": "1-3",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Bees",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Boar",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "2",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Captain Whiskers",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Capybara",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Capybara Bristles",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Crab",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Crab Meat",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Critter Parts",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Cyclops",
+  "faction": "Cyclops",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Cyclops Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Dried Fur",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Cyclops Pelvis",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Left Cyclops Arm",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Left Cyclops Leg",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Right Cyclops Arm",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Right Cyclops Leg",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Direwolf",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "0-9",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "0-10",
+    "note": "Drop"
+   },
+   {
+    "item": "Direwolf Head",
+    "qty": "1-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Wolf Meat",
+    "qty": "6-8",
+    "note": "Drop"
+   },
+   {
+    "item": "Bronze Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Forest Longbow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Pine Shortbow",
+    "qty": "0-1",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Frozen Core Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greatsword Of The Old Order",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Misfortune Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shivs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Scout Boots",
+    "qty": "0-1",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Draconian Vulture",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Feather",
+    "qty": "5",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "2",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Drak Broodwarden",
+  "faction": "Drak",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Drak Teeth",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Blood",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Scales",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Claws",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "0-4",
+    "note": "General Drop"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Pearl",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Drak Chieftain",
+  "faction": "Drak",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Drak Teeth",
+    "qty": "0-6",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Blood",
+    "qty": "0-5",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Scales",
+    "qty": "0-4",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Claws",
+    "qty": "0-6",
+    "note": "General Drop"
+   },
+   {
+    "item": "Pearl",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "0-8",
+    "note": "General Drop"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "0-12",
+    "note": "General Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "0-10",
+    "note": "Drop"
+   },
+   {
+    "item": "Drak'Dal Chieftain Axe",
+    "qty": "0-1",
+    "note": "Uncommon Drop"
+   },
+   {
+    "item": "Baby Capybara",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Aerobatics",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Armoring",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Cleansing",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Destiny",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Hyperspecialization",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Drak Hunter",
+  "faction": "Drak",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Drak Teeth",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Blood",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Scales",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Claws",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "0-4",
+    "note": "General Drop"
+   },
+   {
+    "item": "Pearl",
+    "qty": "0-1",
+    "note": "General Drop"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "0-3",
+    "note": "General Drop"
+   }
+  ]
+ },
+ {
+  "name": "Drak Priest",
+  "faction": "Drak",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Drak Teeth",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Blood",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Scales",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Drak Claws",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "0-4",
+    "note": "General Drop"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Pearl",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Drak Spearfisher",
+  "faction": "Drak",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Drak Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Claws",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Scales",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Teeth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Pearl",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Spearfisher's Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Dune Armadillo",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Scales",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Fae Deer",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Uncooked Fae Deer Milk",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Fell Armored Thunderbrute",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Fell Thunderbrute Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Shroud Core",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Blizzard Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Curse Bringer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Cyclone Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Thunderbrute Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Horned Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Makeshift Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightwind Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ornate Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Parade Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shield of Arisztar",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Snowflake Splicer",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Talion's Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Valiant Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Wolf Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Banshee",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Revelwood",
+   "Kindlewastes",
+   "Blackmire",
+   "Nomad Highlands",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Aerated Banshee Gel",
+    "qty": "1-4",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Gem of Aerobatics",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Armoring",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Battle Mania",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Burning",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Cold Composure",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Destiny",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Hyperspecialization",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Overpowering",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Swiftness",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Berserker",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Runes",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Shroud Spores",
+    "qty": "0-5",
+    "note": "Springlands and Revelwood Fell"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Exceptional Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feathered Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Black Knight",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Fell Black Knight Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Aerobatics",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Armoring",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Boar",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Sack",
+    "qty": "1-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Corrupted Boar Tusk",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Fell Commander",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Essence IV",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Broad Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shroud Spores",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Crab",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Critter Parts",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Fell Crimson Critter Queen",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Fell Crimson Critter Queen Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Giant Critter Scales",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Blizzard Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Curse Bringer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Forked Tongue",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Horned Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Parade Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shield of Arisztar",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Snowflake Splicer",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Critter",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Blackmire",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Critter Parts",
+    "qty": "1-2",
+    "note": "Springlands and Revelwood critters"
+   },
+   {
+    "item": "Critter Glands",
+    "qty": "1-2",
+    "note": "Nomad Highlands and Kindlewastes critters"
+   },
+   {
+    "item": "Critter Carapace",
+    "qty": "1-2",
+    "note": "Albaneve Summits and Veilwater Basin critters"
+   }
+  ]
+ },
+ {
+  "name": "Fell Critter Queen",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Blackmire"
+  ],
+  "drops": [
+   {
+    "item": "Giant Critter Scales",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Fell Critter Queen Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Banebringer",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Blink Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chimerical Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Cyclone Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elder's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Makeshift Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightwind Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ornate Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivering Skeans",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stonewrought Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stormshield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Valiant Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Wolf Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Crusader",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Ancient Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Broad Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Crusader Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Armoring",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Battle Mania",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Bloodlust",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Corruption",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Destiny",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Meteoric Impact",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Cyclops",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Fell Cyclops Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Enshrouded Cyclops Eye",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Shroud Nexus",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Cyclops Torso",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Draconian Vulture",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Enshrouded Vulture Talon",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Fell Dragon Youngling",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Core",
+    "qty": "5",
+    "note": "Drop"
+   },
+   {
+    "item": "Fell Dragon Youngling Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Horn Daggers",
+    "qty": "1",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fang Blade",
+    "qty": "1",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Exploding Critter",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Critter Parts",
+    "qty": "1-2",
+    "note": "Springlands and Revelwood critters"
+   },
+   {
+    "item": "Critter Glands",
+    "qty": "1-2",
+    "note": "Nomad Highlands and Kindlewastes critters"
+   },
+   {
+    "item": "Critter Carapace",
+    "qty": "1-2",
+    "note": "Albaneve Summits and Veilwater Basin critters"
+   },
+   {
+    "item": "Sulfur",
+    "qty": "1",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Footsoldier",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Runes",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Shroud Spores",
+    "qty": "0-5",
+    "note": "Springlands and Revelwood Footsoldiers"
+   },
+   {
+    "item": "Shroud Particles",
+    "qty": "0-3",
+    "note": "Nomad Highlands, Kindlewastes, Albaneve Summits, and Veilwater Basin Footsoldiers"
+   },
+   {
+    "item": "Archaic Essence I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence IV",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ancient Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shroud Relic",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Sigil Ring of the Elder Guard",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Knight",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Spores",
+    "qty": "2-5",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Broad Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Marksman",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Bronze Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Obsidian Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Golden Steel Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Celestium Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Marksman Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Exceptional Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Exceptional Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Exceptional Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ancient Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ancient Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ancient Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Monstrosity",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Fell Monstrosity Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Monstrous Ribs",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Shroud Nexus",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Banebringer",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Blink Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Blizzard Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chimerical Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Curse Bringer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elder's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Horned Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Parade Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shield of Arisztar",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivering Skeans",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Snowflake Splicer",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stonewrought Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stormshield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Mushroom Crab",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands"
+  ],
+  "drops": [
+   {
+    "item": "Ammonia Gland",
+    "qty": "1-6",
+    "note": "Drop"
+   },
+   {
+    "item": "Shroud Sack",
+    "qty": "1-3",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Fell Scout",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Torn Cloth",
+    "qty": "0-3",
+    "note": "General Drop"
+   },
+   {
+    "item": "Runes",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Shroud Spores",
+    "qty": "0-5",
+    "note": "Springlands and Revelwood Fell"
+   },
+   {
+    "item": "Arrows",
+    "qty": "Varies",
+    "note": "Chance to drop arrows that are appropriate for the biome and level"
+   },
+   {
+    "item": "Ancient Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Celestium Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Copper Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Exceptional Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Marksman Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Scout Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Golden Steel Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Iron Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Obsidian Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scrap Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Superior Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ultimate Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Sentinel",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Obsidian Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Golden Steel Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Celestium Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Corrosive Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Marksman Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Shackled Banshee",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Aerated Banshee Gel",
+    "qty": "1-4",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Gem of Agility",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Overpowering",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Battle Mania",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Corruption",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Bloodlust",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Cold Composure",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Meteoric Impact",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Aerobatics",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Cleansing",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Armoring",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Destiny",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Hyperspecialization",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Sicklescythe",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Nexus",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Fell Sicklescythe Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Mist of a Fell Sicklescythe",
+    "qty": "1-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Fell Spitting Critter",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Critter Carapace",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Critter Glands",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Sporeseeker",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Nomad Highlands",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shroud Particles",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shroud Relic",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Striker",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Fell Striker Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Shroud Core",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Blizzard Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Curse Bringer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Striker Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Forest Longbow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Frozen Core Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of The Old Order",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Horned Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Misfortune Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Parade Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shield of Arisztar",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivs",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Snowflake Splicer",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Thunderbrute",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Core",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Fell Thunderbrute Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Barbarian Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fell Thunderbrute Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Forest Longbow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Frozen Core Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of The Old Order",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Guillotine",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Hatchet",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Misfortune Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivs",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Tainted Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Vicious Vine",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Sack",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Brittle Shroud Petals",
+    "qty": "1 - 6",
+    "note": "Drop"
+   },
+   {
+    "item": "Cursed Shroud Sack",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Vinebloom",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Brittle Shroud Petals",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Cursed Shroud Sack",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shroud Sack",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Fell Wispwyvern",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Core",
+    "qty": "3",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Fell Wispwyvern Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Commander's Ring",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Key to The Pike",
+    "qty": "1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Flaming Scorpion",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Ember Carapace",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Flightless Redtail",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Eggs",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Frizzy Goat",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Frizzy Goat Milk",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Frost Wisp",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Goat",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Milk",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Cyclops",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Hollow Cyclops Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Giant Bones",
+    "qty": "4-8",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Blazing Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Corrosive Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ethereal Plane",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fool's Demise",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ghostly Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ignited Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Infernal Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lightforged Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Sacrilegious Steelsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Sinister Crescent Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Spinechill Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Tarred Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Damned",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Salt",
+    "qty": "1-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "1-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Ectoplasm Fragment",
+    "qty": "0-3",
+    "note": "Dropped by enemies in Springlands & Revelwood Hollow Halls"
+   },
+   {
+    "item": "Ectoplasm Shard",
+    "qty": "0-3",
+    "note": "Dropped by enemies in Nomad Highlands Hollow Halls"
+   },
+   {
+    "item": "Ectoplasm Crystal",
+    "qty": "0-3",
+    "note": "Dropped by enemies in Kindlewastes Hollow Halls"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Hound",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Crystal",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Fragment",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Shard",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Necromancer",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   },
+   {
+    "item": "Gem of Greater Necromancy",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (from a summoned skull; conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Reaper",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Ectoplasm Fragment",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Crystal",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Shard",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Battle Mania",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Greater Necromancy",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ornate Hand Drum",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Skull",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Hollow Summoner",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Ectoplasm Fragment",
+    "qty": "Varies",
+    "note": "Dropped by enemies in Springlands & Revelwood Hollow Halls"
+   },
+   {
+    "item": "Ectoplasm Shard",
+    "qty": "Varies",
+    "note": "Dropped by enemies in Nomad Highlands Hollow Halls"
+   },
+   {
+    "item": "Ectoplasm Crystal",
+    "qty": "Varies",
+    "note": "Dropped by enemies in Kindlewastes Hollow Halls"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Skull Summoning Vessel I",
+    "qty": "Varies",
+    "note": "Dropped by enemies in Springlands & Revelwood Hollow Halls"
+   },
+   {
+    "item": "Skull Summoning Vessel II",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Skull Summoning Vessel III",
+    "qty": "Varies",
+    "note": "Dropped by enemies in Nomad Highlands Hollow Halls"
+   },
+   {
+    "item": "Skull Summoning Vessel IV",
+    "qty": "Varies",
+    "note": "Dropped by enemies in Kindlewastes Hollow Halls"
+   },
+   {
+    "item": "Skull Summoning Vessel V",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ice Bolt I",
+    "qty": "0-17",
+    "note": "Dropped by enemies in Springlands Hollow Halls"
+   },
+   {
+    "item": "Eternal Ice Bolt I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ice Bolt II",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ice Bolt III",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Titan",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Hollow Titan Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Icy Giant Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Avalanche Starter",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Fool's Demise",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Proud Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Sacrilegious Steelsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Snakespine Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Spinechill Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Wispwyvern",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Hollow Wispwyvern Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Icy Giant Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Bonescourge Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Cursed Mocking Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Death Gazer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eagle Eye Gloves",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Elder Boots",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Elder Hat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Polymath's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Prismatic Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Sharktooth Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shellbreaker Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Spiked Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Tribal Hammer",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Venerable Hollow Chestplate",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Hollow Wretch",
+  "faction": "Hollow",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Ectoplasm Aggregate",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Cluster",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Crystal",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Fragment",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ectoplasm Shard",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Hophare",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Albaneve Summits",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Hydrak'Dal",
+  "faction": "Drak",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Hydrak'Dal Head",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Blizzard Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Breaching Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Curse Bringer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Blood",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Claws",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Scales",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drak Soulward Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Drak Teeth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Drakian Boots",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gold Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Horned Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ony's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Parade Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Pearl",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shield of Arisztar",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Snowflake Splicer",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Underwater Grappling Hook",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Ikko",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Lord Vorgoth",
+  "faction": "",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (some variants)"
+   },
+   {
+    "item": "Shroud Vessel's Greatsword",
+    "qty": "1",
+    "note": "Drop (some variants)"
+   },
+   {
+    "item": "Vorgoth's Bound Essence",
+    "qty": "Varies",
+    "note": "Drop (some variants)"
+   },
+   {
+    "item": "Vorgoth's Eye",
+    "qty": "Varies",
+    "note": "Drop (some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Mushroom Crab",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood"
+  ],
+  "drops": [
+   {
+    "item": "Penny Bun",
+    "qty": "2-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Poison Sack",
+    "qty": "1-2",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Piglet",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [],
+  "drops": []
+ },
+ {
+  "name": "Pink Stinger",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Critter Parts",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Venom Stinger",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Toxic Sack",
+    "qty": "1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Pompom Jr.",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Rat",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Fur Patch",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "0-1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Raven",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Round-Billed Sailer",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Feather",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Ruffles",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Sabertooth Tiger",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "3",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Sapphire",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Scavenger Artificer",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Metal Scraps",
+    "qty": "1-12",
+    "note": "Drop"
+   },
+   {
+    "item": "Scavenger Artificer Head",
+    "qty": "2",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "1-22",
+    "note": "Drop"
+   },
+   {
+    "item": "Highly Polished Stone Block",
+    "qty": "506",
+    "note": "Drop"
+   },
+   {
+    "item": "Ethereal Ward",
+    "qty": "1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Ballisteer",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Bronze Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Overpowering",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Iron Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Poisoned Bronze Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Poisoned Iron Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Berserker",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Acid Cleaver",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Corruption",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mirage",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Blaster",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Black Powder Ball",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Corruption",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Bully",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Gorger Matron",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Scavenger Matron Helmet",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Almanac of Plants and Seedlings",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Baroness Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chimerical Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elder's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Forest Longbow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Frozen Core Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of The Old Order",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Misfortune Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivering Skeans",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivs",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stonewrought Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stormshield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Tarred Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Grizzler Matron",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Scavenger Matron Helmet",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Cyclone Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Retaliation",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Makeshift Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightwind Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ornate Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Valiant Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Wolf Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Matron",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Scavenger Matron Helmet",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Almanac of Plants and Seedlings",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Baroness Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chimerical Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Cyclone Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elder's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Forest Longbow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Frozen Core Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Retaliation",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of The Old Order",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Makeshift Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Misfortune Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightwind Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ornate Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivering Skeans",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivs",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stonewrought Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stormshield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Tarred Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Valiant Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Wolf Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Miner",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Amethyst",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Silver Ore",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Granite",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Coal",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Crab Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Iron Ore",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Fatty Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Red Marble Fragment",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Scavenger Miner Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Shell Limestone",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Sulfur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Pyreblade",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Obsidian",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "0 - 6",
+    "note": "Drop"
+   },
+   {
+    "item": "Amethyst",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Fatty Meat",
+    "qty": "0 - 1",
+    "note": "Drop"
+   },
+   {
+    "item": "Crab Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Exceptional Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Meteoric Impact",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Sulfur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ultimate Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Pyro",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Flammable Goo",
+    "qty": "1-5",
+    "note": "Drop"
+   },
+   {
+    "item": "Grilled Bird Meat",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Grilled Fatty Meat",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Grilled Crab Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Raven",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Scab",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Lesser Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Provisional Scythe",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Scalper",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Blackmire"
+  ],
+  "drops": [
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Provisional Scythe",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Scattershot",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood"
+  ],
+  "drops": [
+   {
+    "item": "Metal Scraps",
+    "qty": "1-12",
+    "note": "Drop"
+   },
+   {
+    "item": "Scavenger Scattershot Head",
+    "qty": "2",
+    "note": "Drop"
+   },
+   {
+    "item": "Ring of Health",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Ice Beam Wand",
+    "qty": "1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Scrapgun",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Black Powder Ball",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Copper Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Crab Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Explosive Powder Ball",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Explosive Powder Ball Net",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Golden Steel Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Hunter Boots",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Hunter Garb",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Hunter Headband",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Hunter Pants",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Incendiary Ball",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Iron Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Obsidian Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Fatty Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scrap Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Scrapshield",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Lesser Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Metal Scraps",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Scrap Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Snow Sabertooth",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Fatty Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Tyrant",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Hardened Leather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Obsidian",
+    "qty": "0-8",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Scavenger Tyrant Head",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Aurora Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Blizzard Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Broodmother's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Curse Bringer Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Devilish Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of Rivalry",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Horned Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Invisible Barrier Ward",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nightnebula",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Parade Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scholar's Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shield of Arisztar",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Snowflake Splicer",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff Of Reeds",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Staff of the Taurus",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Scavenger Wolf",
+  "faction": "Scavenger",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Blackmire",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Raw Wolf Meat",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Acid Cleaver",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Alchemical Base",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Antidote",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Aquamarine Dust",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Arc Lightning",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bandage",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bonemeal",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Lightning I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Cleaned Bandage",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Drak'Dal Chieftain Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Dried Fur",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fabric",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Feathered Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Broad Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Crusader Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Defender Shield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Marksman Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Scout Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fell Thunderbrute Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fireball I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fired Bricks",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Flour",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Aerobatics",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Agility",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Battle Mania",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Bloodlust",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gold Bars",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gold Dust",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Golden Steel Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Antidote",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Green Vitriol Dust",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Hardened Leather",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ice Bolt I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Improved Bandage",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Incendiary Ball",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Iron Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Iron Dust",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Leather",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Linen",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Mysterious Flask",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nails",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Nitrate",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Obsidian Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Padding",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Protective Barrier",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Pyreblade",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Rusty Short Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scavenger Miner Axe",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Scrap Arrow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shock Wisp II",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Short Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shroud Meteor",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Soldier's Broadsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Steel Bars",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "String",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Tin Bars",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Torn Cloth",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Warm Padding",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Water Reptile Leather",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Wood Planks",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Wool",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Scorpion",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Kindlewastes",
+   "Nomad Highlands"
+  ],
+  "drops": [
+   {
+    "item": "Scales",
+    "qty": "1-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Poison Sack",
+    "qty": "1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Shroud Depthdweller",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Gelatin",
+    "qty": "1-12",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Shroud Flayer",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Adhesive",
+    "qty": "Varies",
+    "note": "General Drop"
+   }
+  ]
+ },
+ {
+  "name": "Shroud Flayer Root",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Shroud Adhesive",
+    "qty": "Varies",
+    "note": "General Drop"
+   },
+   {
+    "item": "Shroud Flayer Seedling",
+    "qty": "Varies",
+    "note": "General Drop"
+   }
+  ]
+ },
+ {
+  "name": "Shroud Gazer",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Blackmire",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Archaic Essence",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Archaic Essence I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence II",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence III",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence IV",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence V",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence VI",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Archaic Essence VII",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Shroud Muck",
+  "faction": "",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Shroud Stalker",
+  "faction": "Fell",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Revelwood",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Petrified Shroud Stalker Shell",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Blood Rose Boots",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Aerobatics",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Armoring",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Battle Mania",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Cleansing",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Corruption",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Currents",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Destiny",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Hopeful Embers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Hyperspecialization",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Swiftness",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Gem of Toxic Betrayal",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Snapjaw",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Blackmire",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Reptile Hide",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Snow Leopard",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Fatty Meat",
+    "qty": "0-1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Spider",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Blackmire",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "String",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Spider Gland",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Poison Sack",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Toxic Sack",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Tyger",
+  "faction": "Pet",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Vicious Vine",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Veilwater Basin"
+  ],
+  "drops": [
+   {
+    "item": "Poison Sack",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Toxic Sack",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Beastmaster Shaman",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Beastmaster Shaman Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Linen",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Resin",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Chain Heal I",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Chain Heal II",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Heal Beam",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Focused Light",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Overpowering",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Berserker",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Nomad Highlands",
+   "Blackmire"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Linen",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Bonehunter",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Blackmire",
+   "Nomad Highlands"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Agility",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Overpowering",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Retaliation",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Linen",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Brawler",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Low Meadows",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": [
+   {
+    "item": "Vukah Brawler Head",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Baroness Daggers",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Bronze Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chimerical Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elder's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Elm's Eye Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Ethereal Plane",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Extinguished Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Fireblood",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Forest Longbow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Frozen Core Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greatsword Of The Old Order",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Mirage",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Misfortune Mace",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Princely Greatsword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shepherd's Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivering Skeans",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shivs",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Shroudbinder Wand",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Silver Haze",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stonewrought Sword",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Stormshield",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Tarred Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Traitor's Bow",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Venomkiss",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Lightning Shaman",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands",
+   "Blackmire",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "1-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Vaporous Staff",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Arc Lightning",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Heal I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Heal II",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Lightning I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Heal Beam",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Heal Cascade I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Resin",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Twigs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Ranger",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Nomad Highlands",
+   "Blackmire",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "1-4",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Resin",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Twigs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Shaman",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Nomad Highlands",
+   "Blackmire",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "1-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Vaporous Staff",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Arc Lightning",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Heal I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Heal II",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Chain Lightning I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Exceptional Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Heal Beam",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Heal Cascade I",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Mana",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Lesser Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Game",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Resin",
+    "qty": "Varies",
+    "note": "Drop (conditional; some variants)"
+   },
+   {
+    "item": "Twigs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Totem Shaman",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Nomad Highlands"
+  ],
+  "drops": [
+   {
+    "item": "Arc Lightning",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Bones",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Chain Lightning I",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Eggs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Agility",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Overpowering",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Gem of Storm's Eye",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Greater Ring of Health",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Legendary Runes",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Lightning Shaman Staff",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Linen",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Twigs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Vukah Warrior",
+  "faction": "Vukah",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Nomad Highlands",
+   "Blackmire",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Animal Fur",
+    "qty": "1-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-3",
+    "note": "Drop"
+   },
+   {
+    "item": "Feather",
+    "qty": "Varies",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "0-2",
+    "note": "Drop"
+   },
+   {
+    "item": "Short Sword",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Greater Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Dune Armadillo Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Raw Lean Meat",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Resin",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Superior Ring of Stamina",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   },
+   {
+    "item": "Twigs",
+    "qty": "Varies",
+    "note": "Drop (conditional)"
+   }
+  ]
+ },
+ {
+  "name": "Water Reptile",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Water Reptile Hide",
+    "qty": "1",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "0-3",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Whitewing Vulture",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits"
+  ],
+  "drops": [
+   {
+    "item": "Feather",
+    "qty": "5",
+    "note": "Drop"
+   },
+   {
+    "item": "Bones",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Bird Meat",
+    "qty": "2",
+    "note": "Drop"
+   },
+   {
+    "item": "Eggs",
+    "qty": "0-1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Wisp",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "drops": []
+ },
+ {
+  "name": "Wolf",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Springlands",
+   "Low Meadows",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Bones",
+    "qty": "2",
+    "note": "Drop"
+   },
+   {
+    "item": "Animal Fur",
+    "qty": "0-1",
+    "note": "Drop"
+   },
+   {
+    "item": "Raw Wolf Meat",
+    "qty": "0-1",
+    "note": "Drop"
+   }
+  ]
+ },
+ {
+  "name": "Yak",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Albaneve Summits",
+   "Cinder's Cradle"
+  ],
+  "drops": [
+   {
+    "item": "Raw Wool",
+    "qty": "1",
+    "note": "Product"
+   }
+  ]
+ },
+ {
+  "name": "Yellow Stinger",
+  "faction": "Wildlife",
+  "type": "",
+  "health": "",
+  "regions": [
+   "Revelwood",
+   "Blackmire"
+  ],
+  "drops": [
+   {
+    "item": "Critter Parts",
+    "qty": "1-5",
+    "note": "Drop"
+   },
+   {
+    "item": "Poison Sack",
+    "qty": "1-2",
+    "note": "Drop"
+   }
+  ]
+ }
+]

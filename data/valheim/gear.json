@@ -1,0 +1,9923 @@
+[
+ {
+  "name": "{{PAGENAME}}",
+  "page": "Dundr",
+  "kind": "weapon",
+  "type": "Elemental magic",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 10
+   },
+   {
+    "item": "Flametal",
+    "qty": 4
+   },
+   {
+    "item": "Celestial feather",
+    "qty": 3
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ashwood",
+     "qty": 5
+    },
+    {
+     "item": "Flametal",
+     "qty": 2
+    },
+    {
+     "item": "Celestial feather",
+     "qty": 3
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 10
+    },
+    {
+     "item": "Flametal",
+     "qty": 4
+    },
+    {
+     "item": "Celestial feather",
+     "qty": 6
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 15
+    },
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Celestial feather",
+     "qty": 9
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "lightning": 20,
+   "knockback": 210,
+   "block armor": 48,
+   "durability": 200,
+   "weight": 1.5,
+   "movement speed": "-5%",
+   "backstab": 1,
+   "eitr": 25
+  }
+ },
+ {
+  "name": "Abyssal razor",
+  "page": "Abyssal Razor",
+  "kind": "weapon",
+  "type": "Knife",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 4
+   },
+   {
+    "item": "Chitin",
+    "qty": 20
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Chitin",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Chitin",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Chitin",
+     "qty": 30
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 20,
+   "pierce": 20,
+   "stamina": 8
+  }
+ },
+ {
+  "name": "Ancient bark spear",
+  "page": "Ancient Bark Spear",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Troll hide",
+    "qty": 4
+   },
+   {
+    "item": "Iron",
+    "qty": 10
+   },
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Troll hide",
+     "qty": 1
+    },
+    {
+     "item": "Iron",
+     "qty": 5
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 3
+    },
+    {
+     "item": "Iron",
+     "qty": 15
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 55,
+   "stamina": 10,
+   "block armor": 21
+  }
+ },
+ {
+  "name": "Antler pickaxe",
+  "page": "Antler Pickaxe",
+  "kind": "weapon",
+  "type": "Pickaxe",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Hard antler",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 18,
+   "pickaxe": 18,
+   "stamina": 6,
+   "durability": 100
+  }
+ },
+ {
+  "name": "Arbalest",
+  "page": "Arbalest",
+  "kind": "weapon",
+  "type": "Crossbow",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 8
+   },
+   {
+    "item": "Root",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 5
+    },
+    {
+     "item": "Iron",
+     "qty": 4
+    },
+    {
+     "item": "Root",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 10
+    },
+    {
+     "item": "Iron",
+     "qty": 8
+    },
+    {
+     "item": "Root",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 15
+    },
+    {
+     "item": "Iron",
+     "qty": 12
+    },
+    {
+     "item": "Root",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 200,
+   "stamina": 1
+  }
+ },
+ {
+  "name": "Ash Fang",
+  "page": "Ash Fang",
+  "kind": "weapon",
+  "type": "Bow",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 10
+   },
+   {
+    "item": "Charred Bone",
+    "qty": 16
+   },
+   {
+    "item": "Flametal",
+    "qty": 5
+   },
+   {
+    "item": "Bonemaw Tooth",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ashwood",
+     "qty": 5
+    },
+    {
+     "item": "Charred Bone",
+     "qty": 10
+    },
+    {
+     "item": "Flametal",
+     "qty": 5
+    },
+    {
+     "item": "Bonemaw Tooth",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 10
+    },
+    {
+     "item": "Charred Bone",
+     "qty": 20
+    },
+    {
+     "item": "Flametal",
+     "qty": 10
+    },
+    {
+     "item": "Bonemaw Tooth",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 15
+    },
+    {
+     "item": "Charred Bone",
+     "qty": 30
+    },
+    {
+     "item": "Flametal",
+     "qty": 15
+    },
+    {
+     "item": "Bonemaw Tooth",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 82,
+   "spirit": 0,
+   "knockback": 25,
+   "stamina": 14,
+   "block armor": 3,
+   "durability": 100
+  }
+ },
+ {
+  "name": "Ashen cape",
+  "page": "Ashen Cape",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Asksvin hide",
+    "qty": 6
+   },
+   {
+    "item": "Morgen sinew",
+    "qty": 2
+   },
+   {
+    "item": "Flametal",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Asksvin hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Asksvin hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 12,
+   "durability": 1200,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Asksvin cloak",
+  "page": "Asksvin Cloak",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Asksvin hide",
+    "qty": 6
+   },
+   {
+    "item": "Morgen sinew",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Asksvin hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Asksvin hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "durability": 1500,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Banded shield",
+  "page": "Banded Shield",
+  "kind": "weapon",
+  "type": "Shield Round",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 8
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Iron",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 20
+    },
+    {
+     "item": "Iron",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 42,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Battleaxe",
+  "page": "Battleaxe",
+  "kind": "weapon",
+  "type": "Axe 2h",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Ancient bark",
+    "qty": 30
+   },
+   {
+    "item": "Iron",
+    "qty": 35
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    },
+    {
+     "item": "Iron",
+     "qty": 15
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    },
+    {
+     "item": "Iron",
+     "qty": 30
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 15
+    },
+    {
+     "item": "Iron",
+     "qty": 45
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 70,
+   "chop": 40,
+   "knockback": 70,
+   "stamina": 16,
+   "block armor": 28,
+   "durability": 200
+  }
+ },
+ {
+  "name": "Black metal atgeir",
+  "page": "Black Metal Atgeir",
+  "kind": "weapon",
+  "type": "Polearm",
+  "station": "Forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Black metal",
+    "qty": 30
+   },
+   {
+    "item": "Linen thread",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Black metal",
+     "qty": 15
+    },
+    {
+     "item": "Linen thread",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 30
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 45
+    },
+    {
+     "item": "Linen thread",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 105,
+   "stamina": 18,
+   "block armor": 52
+  }
+ },
+ {
+  "name": "Black metal axe",
+  "page": "Black Metal Axe",
+  "kind": "weapon",
+  "type": "Axe 1h",
+  "station": "Forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 6
+   },
+   {
+    "item": "Black metal",
+    "qty": 20
+   },
+   {
+    "item": "Linen thread",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Black metal",
+     "qty": 10
+    },
+    {
+     "item": "Linen thread",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 20
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 30
+    },
+    {
+     "item": "Linen thread",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 100,
+   "chop": 60,
+   "knockback": 60,
+   "stamina": 14,
+   "block armor": 39,
+   "durability": 175
+  }
+ },
+ {
+  "name": "Black metal knife",
+  "page": "Black Metal Knife",
+  "kind": "weapon",
+  "type": "Knife",
+  "station": "Forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 4
+   },
+   {
+    "item": "Black metal",
+    "qty": 10
+   },
+   {
+    "item": "Linen thread",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Black metal",
+     "qty": 4
+    },
+    {
+     "item": "Linen thread",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 8
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 12
+    },
+    {
+     "item": "Linen thread",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 34,
+   "pierce": 34,
+   "stamina": 12
+  }
+ },
+ {
+  "name": "Black metal missile",
+  "page": "Black Metal Missile",
+  "kind": "weapon",
+  "type": "Missile",
+  "station": "Artisan table",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Black metal",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 120,
+   "knockback": 60,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Black metal shield",
+  "page": "Black Metal Shield",
+  "kind": "weapon",
+  "type": "Shield Round",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Black metal",
+    "qty": 8
+   },
+   {
+    "item": "Chain",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Black metal",
+     "qty": 4
+    },
+    {
+     "item": "Chain",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 20
+    },
+    {
+     "item": "Black metal",
+     "qty": 8
+    },
+    {
+     "item": "Chain",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 78
+  }
+ },
+ {
+  "name": "Black metal sword",
+  "page": "Black Metal Sword",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 2
+   },
+   {
+    "item": "Black metal",
+    "qty": 20
+   },
+   {
+    "item": "Linen thread",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Black metal",
+     "qty": 10
+    },
+    {
+     "item": "Linen thread",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 20
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Black metal",
+     "qty": 40
+    },
+    {
+     "item": "Linen thread",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 95,
+   "stamina": 14,
+   "block armor": 39
+  }
+ },
+ {
+  "name": "Bloodgeon",
+  "page": "Bloodgeon",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Flametal mace",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 135,
+   "knockback": 100,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 150,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Bone bolt",
+  "page": "Bone Bolt",
+  "kind": "weapon",
+  "type": "Bolt",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Bone fragments",
+    "qty": 8
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 32,
+   "knockback": 0,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Breastplate of Ask",
+  "page": "Ask Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 15
+   },
+   {
+    "item": "Lox pelt",
+    "qty": 4
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 2
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 4
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 30
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 6
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 28,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Bronze atgeir",
+  "page": "Bronze Atgeir",
+  "kind": "weapon",
+  "type": "Polearm",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Bronze",
+    "qty": 8
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 45,
+   "stamina": 12,
+   "block armor": 16,
+   "durability": 125
+  }
+ },
+ {
+  "name": "Bronze axe",
+  "page": "Bronze Axe",
+  "kind": "weapon",
+  "type": "Axe 1h",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 4
+   },
+   {
+    "item": "Bronze",
+    "qty": 8
+   },
+   {
+    "item": "Leather Scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 4
+    },
+    {
+     "item": "Leather Scraps",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 8
+    },
+    {
+     "item": "Leather Scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 12
+    },
+    {
+     "item": "Leather Scraps",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 40,
+   "chop": 40,
+   "knockback": 50,
+   "stamina": 8,
+   "block armor": 12,
+   "durability": 125
+  }
+ },
+ {
+  "name": "Bronze buckler",
+  "page": "Bronze Buckler",
+  "kind": "weapon",
+  "type": "Shield Buckler",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Bronze",
+    "qty": 10
+   },
+   {
+    "item": "Wood",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 5
+    },
+    {
+     "item": "Wood",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 10
+    },
+    {
+     "item": "Wood",
+     "qty": 2
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 16,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Bronze helmet",
+  "page": "Bronze Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Bronze",
+    "qty": 5
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 6
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 9
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 1000,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Bronze mace",
+  "page": "Bronze Mace",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 4
+   },
+   {
+    "item": "Bronze",
+    "qty": 8
+   },
+   {
+    "item": "Leather Scraps",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 35,
+   "knockback": 80,
+   "stamina": 8,
+   "block armor": 12,
+   "durability": 200
+  }
+ },
+ {
+  "name": "Bronze pickaxe",
+  "page": "Bronze Pickaxe",
+  "kind": "weapon",
+  "type": "Pickaxe",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Corewood",
+    "qty": 3
+   },
+   {
+    "item": "Bronze",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Corewood",
+     "qty": 1
+    },
+    {
+     "item": "Bronze",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 2
+    },
+    {
+     "item": "Bronze",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 3
+    },
+    {
+     "item": "Bronze",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 25,
+   "pickaxe": 25,
+   "stamina": 8,
+   "durability": 120
+  }
+ },
+ {
+  "name": "Bronze plate cuirass",
+  "page": "Bronze Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Bronze",
+    "qty": 5
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 6
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 9
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 1000,
+   "weight": 3,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Bronze plate leggings",
+  "page": "Bronze Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Bronze",
+    "qty": 5
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bronze",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 6
+    }
+   ],
+   [
+    {
+     "item": "Bronze",
+     "qty": 9
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 1000,
+   "weight": 3,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Bronzehead arrow",
+  "page": "Bronzehead Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Bronze",
+    "qty": 1
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 32,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Butcher knife",
+  "page": "Butcher Knife",
+  "kind": "weapon",
+  "type": "Knife",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 2
+   },
+   {
+    "item": "Tin",
+    "qty": 4
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "knockback": 0,
+   "stamina": 5,
+   "block armor": 2,
+   "backstab": 1
+  }
+ },
+ {
+  "name": "Cape of Odin",
+  "page": "Cape of Odin",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Leather scraps",
+    "qty": 10
+   },
+   {
+    "item": "Coal",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 5
+    },
+    {
+     "item": "Coal",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 10
+    },
+    {
+     "item": "Coal",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 15
+    },
+    {
+     "item": "Coal",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 1500,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Carapace arrow",
+  "page": "Carapace Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Carapace",
+    "qty": 4
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   },
+   {
+    "item": "Wood",
+    "qty": 8
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 72,
+   "knockback": 15,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Carapace bolt",
+  "page": "Carapace Bolt",
+  "kind": "weapon",
+  "type": "Bolt",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Carapace",
+    "qty": 2
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 72,
+   "knockback": 0,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Carapace breastplate",
+  "page": "Carapace Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Carapace",
+    "qty": 20
+   },
+   {
+    "item": "Scale hide",
+    "qty": 3
+   },
+   {
+    "item": "Iron",
+    "qty": 5
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Carapace",
+     "qty": 10
+    },
+    {
+     "item": "Scale hide",
+     "qty": 1
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 20
+    },
+    {
+     "item": "Scale hide",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 30
+    },
+    {
+     "item": "Scale hide",
+     "qty": 3
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 32,
+   "durability": 1200,
+   "weight": 10,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Carapace greaves",
+  "page": "Carapace Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Carapace",
+    "qty": 20
+   },
+   {
+    "item": "Scale hide",
+    "qty": 3
+   },
+   {
+    "item": "Iron",
+    "qty": 5
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Carapace",
+     "qty": 10
+    },
+    {
+     "item": "Scale hide",
+     "qty": 1
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 20
+    },
+    {
+     "item": "Scale hide",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 30
+    },
+    {
+     "item": "Scale hide",
+     "qty": 3
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 32,
+   "durability": 1200,
+   "weight": 10,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Carapace helmet",
+  "page": "Carapace Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Carapace",
+    "qty": 16
+   },
+   {
+    "item": "Scale hide",
+    "qty": 3
+   },
+   {
+    "item": "Mandible",
+    "qty": 2
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Carapace",
+     "qty": 8
+    },
+    {
+     "item": "Scale hide",
+     "qty": 1
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 16
+    },
+    {
+     "item": "Scale hide",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 24
+    },
+    {
+     "item": "Scale hide",
+     "qty": 3
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 32,
+   "durability": 1200,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Carapace shield",
+  "page": "Carapace Shield",
+  "kind": "weapon",
+  "type": "Shield Round",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Carapace",
+    "qty": 20
+   },
+   {
+    "item": "Scale hide",
+    "qty": 3
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Carapace",
+     "qty": 10
+    },
+    {
+     "item": "Scale hide",
+     "qty": 3
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Carapace",
+     "qty": 20
+    },
+    {
+     "item": "Scale hide",
+     "qty": 6
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 96
+  }
+ },
+ {
+  "name": "Carapace Spear",
+  "page": "Carapace Spear",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil wood",
+    "qty": 10
+   },
+   {
+    "item": "Carapace",
+    "qty": 4
+   },
+   {
+    "item": "Mandible",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 5
+    },
+    {
+     "item": "Carapace",
+     "qty": 4
+    },
+    {
+     "item": "Mandible",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 10
+    },
+    {
+     "item": "Carapace",
+     "qty": 8
+    },
+    {
+     "item": "Mandible",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 15
+    },
+    {
+     "item": "Carapace",
+     "qty": 12
+    },
+    {
+     "item": "Mandible",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 115,
+   "stamina": 16,
+   "block armor": 48,
+   "durability": 100,
+   "weight": 1.5
+  }
+ },
+ {
+  "name": "Celebratory cap",
+  "page": "Celebratory cap",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Deer hide",
+    "qty": 2
+   },
+   {
+    "item": "Bronze",
+    "qty": 1
+   },
+   {
+    "item": "Bear hide",
+    "qty": 1
+   },
+   {
+    "item": "Amber pearl",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Deer hide",
+     "qty": 1
+    },
+    {
+     "item": "Bronze",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 2
+    },
+    {
+     "item": "Bronze",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 3
+    },
+    {
+     "item": "Bronze",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 800,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Charred arrow",
+  "page": "Charred Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Charred bone",
+    "qty": 4
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   },
+   {
+    "item": "Ashwood",
+    "qty": 8
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 82,
+   "knockback": 15,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Charred bolt",
+  "page": "Charred Bolt",
+  "kind": "weapon",
+  "type": "Bolts",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 8
+   },
+   {
+    "item": "Charred bone",
+    "qty": 2
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 82,
+   "knockback": 0,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Club",
+  "page": "Club",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Player crafting menu",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 6
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 12,
+   "knockback": 30,
+   "stamina": 6,
+   "block armor": 3,
+   "durability": 100
+  }
+ },
+ {
+  "name": "Copper knife",
+  "page": "Copper Knife",
+  "kind": "weapon",
+  "type": "Knife",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 2
+   },
+   {
+    "item": "Copper",
+    "qty": 8
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Greydwarf eye",
+     "qty": 8
+    },
+    {
+     "item": "Copper",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Greydwarf eye",
+     "qty": 16
+    },
+    {
+     "item": "Copper",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Greydwarf eye",
+     "qty": 24
+    },
+    {
+     "item": "Copper",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 12,
+   "pierce": 12,
+   "stamina": 6
+  }
+ },
+ {
+  "name": "Crude bow",
+  "page": "Crude Bow",
+  "kind": "weapon",
+  "type": "Bow",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 8
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 5
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    },
+    {
+     "item": "Deer hide",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 10
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 8
+    },
+    {
+     "item": "Deer hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 15
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 12
+    },
+    {
+     "item": "Deer hide",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 22,
+   "knockback": 0,
+   "stamina": 4,
+   "block armor": 3,
+   "durability": 50
+  }
+ },
+ {
+  "name": "Crystal battleaxe",
+  "page": "Crystal Battleaxe",
+  "kind": "weapon",
+  "type": "Axe 2h",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Ancient bark",
+    "qty": 40
+   },
+   {
+    "item": "Silver",
+    "qty": 30
+   },
+   {
+    "item": "Crystal",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    },
+    {
+     "item": "Silver",
+     "qty": 15
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    },
+    {
+     "item": "Silver",
+     "qty": 30
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 15
+    },
+    {
+     "item": "Silver",
+     "qty": 45
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 90,
+   "chop": 50,
+   "spirit": 30,
+   "knockback": 70,
+   "stamina": 18,
+   "block armor": 40,
+   "durability": 200
+  }
+ },
+ {
+  "name": "Cultivator",
+  "page": "Cultivator",
+  "kind": "weapon",
+  "type": "Tool",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Corewood",
+    "qty": 5
+   },
+   {
+    "item": "Bronze",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Corewood",
+     "qty": 1
+    },
+    {
+     "item": "Bronze",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 2
+    },
+    {
+     "item": "Bronze",
+     "qty": 2
+    }
+   ]
+  ],
+  "stats": {
+   "durability": 200,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Dead Raiser",
+  "page": "Dead Raiser",
+  "kind": "weapon",
+  "type": "Blood magic",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Bone fragments",
+    "qty": 10
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 16
+   },
+   {
+    "item": "Skeleton trophy",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 8
+    },
+    {
+     "item": "Skeleton trophy",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 16
+    },
+    {
+     "item": "Skeleton trophy",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 24
+    },
+    {
+     "item": "Skeleton trophy",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 48,
+   "durability": 200,
+   "weight": 0.3,
+   "movement speed": "-5%",
+   "eitr": 100
+  }
+ },
+ {
+  "name": "Deer hide cape",
+  "page": "Leather Armor",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Deer hide",
+    "qty": 4
+   },
+   {
+    "item": "Bone fragments",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Deer hide",
+     "qty": 4
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 8
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 12
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 400,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Demolisher",
+  "page": "Demolisher",
+  "kind": "weapon",
+  "type": "Club 2h",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil wood",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 15
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 4
+    },
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 6
+    },
+    {
+     "item": "Iron",
+     "qty": 45
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 145,
+   "knockback": 210,
+   "stamina": 28,
+   "block armor": 52,
+   "durability": 100
+  }
+ },
+ {
+  "name": "Drake helmet",
+  "page": "Wolf Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Silver",
+    "qty": 20
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 2
+   },
+   {
+    "item": "Drake trophy",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Silver",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 20,
+   "durability": 1000,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Draugr Fang",
+  "page": "Draugr Fang",
+  "kind": "weapon",
+  "type": "Bow",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Silver",
+    "qty": 20
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   },
+   {
+    "item": "Guck",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    },
+    {
+     "item": "Silver",
+     "qty": 10
+    },
+    {
+     "item": "Deer hide",
+     "qty": 2
+    },
+    {
+     "item": "Guck",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    },
+    {
+     "item": "Silver",
+     "qty": 20
+    },
+    {
+     "item": "Deer hide",
+     "qty": 4
+    },
+    {
+     "item": "Guck",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 20
+    },
+    {
+     "item": "Silver",
+     "qty": 40
+    },
+    {
+     "item": "Deer hide",
+     "qty": 8
+    },
+    {
+     "item": "Guck",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 47,
+   "poison": 5,
+   "knockback": 20,
+   "stamina": 10,
+   "block armor": 3
+  }
+ },
+ {
+  "name": "Dyrnwyn",
+  "page": "Dyrnwyn",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Dyrnwyn hilt fragment",
+    "qty": 1
+   },
+   {
+    "item": "Dyrnwyn blade fragment",
+    "qty": 1
+   },
+   {
+    "item": "Dyrnwyn tip fragment",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 20
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 10
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 20
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 30
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 145,
+   "fire": 10,
+   "knockback": 40,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 200,
+   "weight": 0.8
+  }
+ },
+ {
+  "name": "Early axes",
+  "page": "Early Axes",
+  "kind": "weapon",
+  "type": "axe dw",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Curious axe head",
+    "qty": 1
+   },
+   {
+    "item": "Mysterious axe head",
+    "qty": 1
+   },
+   {
+    "item": "Wood",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 2
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 4
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 30,
+   "chop": 35,
+   "knockback": 20,
+   "stamina": 6,
+   "block armor": 4,
+   "durability": 175,
+   "weight": 2,
+   "movement speed": "-5%",
+   "backstab": 3
+  }
+ },
+ {
+  "name": "Eitr-weave hood",
+  "page": "Eitr-weave Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 16
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 15
+   },
+   {
+    "item": "Iron",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 8
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 16
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 32
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 16,
+   "durability": 1000,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Eitr-weave robe",
+  "page": "Eitr-weave Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 20
+   },
+   {
+    "item": "Feathers",
+    "qty": 10
+   },
+   {
+    "item": "Scale hide",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 40
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 16,
+   "durability": 1000,
+   "weight": 5,
+   "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Eitr-weave trousers",
+  "page": "Eitr-weave Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 20
+   },
+   {
+    "item": "Scale hide",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 40
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 16,
+   "durability": 1000,
+   "weight": 5,
+   "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Fang spear",
+  "page": "Fang Spear",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Wolf fang",
+    "qty": 4
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   },
+   {
+    "item": "Silver",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    },
+    {
+     "item": "Wolf fang",
+     "qty": 2
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 1
+    },
+    {
+     "item": "Silver",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    },
+    {
+     "item": "Wolf fang",
+     "qty": 4
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    },
+    {
+     "item": "Silver",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 15
+    },
+    {
+     "item": "Wolf fang",
+     "qty": 6
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 3
+    },
+    {
+     "item": "Silver",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 75,
+   "stamina": 12,
+   "block armor": 30
+  }
+ },
+ {
+  "name": "Feather cape",
+  "page": "Eitr-weave Set",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Feathers",
+    "qty": 10
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 20
+   },
+   {
+    "item": "Scale hide",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Feathers",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 3
+    },
+    {
+     "item": "Scale hide",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Feathers",
+     "qty": 4
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    },
+    {
+     "item": "Scale hide",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Feathers",
+     "qty": 8
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 12
+    },
+    {
+     "item": "Scale hide",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 1000,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Fenris coat",
+  "page": "Fenris Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Fenris hair",
+    "qty": 20
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 5
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 5
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 3
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 10
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 6
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 15
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 9
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 10,
+   "durability": 1000,
+   "weight": 10,
+   "movement speed": "+3%"
+  }
+ },
+ {
+  "name": "Fenris hood",
+  "page": "Fenris Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Fenris hair",
+    "qty": 20
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 2
+   },
+   {
+    "item": "Cultist trophy",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 5
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 10
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 15
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 10,
+   "durability": 1000,
+   "weight": 1,
+   "movement speed": "+3%"
+  }
+ },
+ {
+  "name": "Fenris leggings",
+  "page": "Fenris Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Fenris hair",
+    "qty": 20
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 5
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 5
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 3
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 10
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 6
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Fenris hair",
+     "qty": 15
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 9
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 10,
+   "durability": 1000,
+   "weight": 10,
+   "movement speed": "+3%"
+  }
+ },
+ {
+  "name": "Fire arrow",
+  "page": "Fire Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Resin",
+    "qty": 8
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 11,
+   "fire": 22,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Fishing hat",
+  "page": "Fishing Hat",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Perch",
+    "qty": 1
+   },
+   {
+    "item": "Pike",
+    "qty": 1
+   },
+   {
+    "item": "Tuna",
+    "qty": 1
+   },
+   {
+    "item": "Tetra",
+    "qty": 1
+   },
+   {
+    "item": "Trollfish",
+    "qty": 1
+   },
+   {
+    "item": "Giant herring",
+    "qty": 1
+   },
+   {
+    "item": "Grouper",
+    "qty": 1
+   },
+   {
+    "item": "Coral cod",
+    "qty": 1
+   },
+   {
+    "item": "Anglerfish",
+    "qty": 1
+   },
+   {
+    "item": "Northern salmon",
+    "qty": 1
+   },
+   {
+    "item": "Magmafish",
+    "qty": 1
+   },
+   {
+    "item": "Pufferfish",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Perch",
+     "qty": 1
+    },
+    {
+     "item": "Pike",
+     "qty": 1
+    },
+    {
+     "item": "Tuna",
+     "qty": 1
+    },
+    {
+     "item": "Tetra",
+     "qty": 1
+    },
+    {
+     "item": "Trollfish",
+     "qty": 1
+    },
+    {
+     "item": "Giant herring",
+     "qty": 1
+    },
+    {
+     "item": "Grouper",
+     "qty": 1
+    },
+    {
+     "item": "Coral cod",
+     "qty": 1
+    },
+    {
+     "item": "Anglerfish",
+     "qty": 1
+    },
+    {
+     "item": "Northern salmon",
+     "qty": 1
+    },
+    {
+     "item": "Magmafish",
+     "qty": 1
+    },
+    {
+     "item": "Pufferfish",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Perch",
+     "qty": 2
+    },
+    {
+     "item": "Pike",
+     "qty": 2
+    },
+    {
+     "item": "Tuna",
+     "qty": 2
+    },
+    {
+     "item": "Tetra",
+     "qty": 2
+    },
+    {
+     "item": "Trollfish",
+     "qty": 2
+    },
+    {
+     "item": "Giant herring",
+     "qty": 2
+    },
+    {
+     "item": "Grouper",
+     "qty": 2
+    },
+    {
+     "item": "Coral cod",
+     "qty": 2
+    },
+    {
+     "item": "Anglerfish",
+     "qty": 2
+    },
+    {
+     "item": "Northern salmon",
+     "qty": 2
+    },
+    {
+     "item": "Magmafish",
+     "qty": 2
+    },
+    {
+     "item": "Pufferfish",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Perch",
+     "qty": 4
+    },
+    {
+     "item": "Pike",
+     "qty": 4
+    },
+    {
+     "item": "Tuna",
+     "qty": 4
+    },
+    {
+     "item": "Tetra",
+     "qty": 4
+    },
+    {
+     "item": "Trollfish",
+     "qty": 4
+    },
+    {
+     "item": "Giant herring",
+     "qty": 4
+    },
+    {
+     "item": "Grouper",
+     "qty": 4
+    },
+    {
+     "item": "Coral cod",
+     "qty": 4
+    },
+    {
+     "item": "Anglerfish",
+     "qty": 4
+    },
+    {
+     "item": "Northern salmon",
+     "qty": 4
+    },
+    {
+     "item": "Magmafish",
+     "qty": 4
+    },
+    {
+     "item": "Pufferfish",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 1000,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Flametal Breastplate",
+  "page": "Flametal Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Flametal",
+    "qty": 20
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 3
+   },
+   {
+    "item": "Charred bone",
+    "qty": 5
+   },
+   {
+    "item": "Morgen heart",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 10
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 20
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 30
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 38,
+   "durability": 1000,
+   "weight": 10,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Flametal Greaves",
+  "page": "Flametal Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Flametal",
+    "qty": 20
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 3
+   },
+   {
+    "item": "Charred bone",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 10
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 20
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 30
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 38,
+   "durability": 1000,
+   "weight": 10,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Flametal Helmet",
+  "page": "Flametal Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Flametal",
+    "qty": 16
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 3
+   },
+   {
+    "item": "Charred bone",
+    "qty": 2
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 1
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 3
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 38,
+   "durability": 800,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Flametal mace",
+  "page": "Flametal Mace",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Charred bone",
+    "qty": 10
+   },
+   {
+    "item": "Flametal",
+    "qty": 15
+   },
+   {
+    "item": "Sulfur",
+    "qty": 5
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Charred bone",
+     "qty": 5
+    },
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Sulfur",
+     "qty": 3
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Charred bone",
+     "qty": 10
+    },
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Sulfur",
+     "qty": 6
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Charred bone",
+     "qty": 15
+    },
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Sulfur",
+     "qty": 9
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 135,
+   "knockback": 100,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 150,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Flametal missile",
+  "page": "Flametal Missile",
+  "kind": "weapon",
+  "type": "Missile",
+  "station": "Artisan table",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 10
+   },
+   {
+    "item": "Flametal",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 140,
+   "knockback": 60,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Flint axe",
+  "page": "Flint Axe",
+  "kind": "weapon",
+  "type": "Axe",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 4
+   },
+   {
+    "item": "Flint",
+    "qty": 6
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flint",
+     "qty": 3
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flint",
+     "qty": 6
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Flint",
+     "qty": 9
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 20,
+   "chop": 30,
+   "knockback": 50,
+   "stamina": 6,
+   "block armor": 4,
+   "durability": 100,
+   "weight": 1.5
+  }
+ },
+ {
+  "name": "Flint knife",
+  "page": "Flint Knife",
+  "kind": "weapon",
+  "type": "Knife",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 2
+   },
+   {
+    "item": "Flint",
+    "qty": 4
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flint",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flint",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Flint",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 5,
+   "pierce": 5,
+   "stamina": 4
+  }
+ },
+ {
+  "name": "Flint spear",
+  "page": "Flint Spear",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 5
+   },
+   {
+    "item": "Flint",
+    "qty": 10
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 3
+    },
+    {
+     "item": "Flint",
+     "qty": 5
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Flint",
+     "qty": 10
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 9
+    },
+    {
+     "item": "Flint",
+     "qty": 15
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 20,
+   "stamina": 6,
+   "block armor": 4
+  }
+ },
+ {
+  "name": "Flinthead arrow",
+  "page": "Flinthead Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Flint",
+    "qty": 2
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 27,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Frost arrow",
+  "page": "Frost Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 4,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Obsidian",
+    "qty": 4
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   },
+   {
+    "item": "Freeze gland",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 26,
+   "frost": 52,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Frostner",
+  "page": "Frostner",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Silver",
+    "qty": 30
+   },
+   {
+    "item": "Ymir flesh",
+    "qty": 5
+   },
+   {
+    "item": "Freeze gland",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Silver",
+     "qty": 15
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 30
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 60
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 35,
+   "frost": 40,
+   "spirit": 20,
+   "knockback": 100,
+   "stamina": 12,
+   "block armor": 30,
+   "durability": 200
+  }
+ },
+ {
+  "name": "Grappling Hook",
+  "page": "Grappling Hook",
+  "kind": "weapon",
+  "type": "Crossbow",
+  "station": "Black Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil Wood",
+    "qty": 10
+   },
+   {
+    "item": "Refined Eitr",
+    "qty": 10
+   },
+   {
+    "item": "Mandible",
+    "qty": 4
+   },
+   {
+    "item": "Hook",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 10,
+   "knockback": 20,
+   "stamina": 15,
+   "block armor": 21,
+   "durability": 300,
+   "weight": 1.5,
+   "movement speed": "0%"
+  }
+ },
+ {
+  "name": "Hammer",
+  "page": "Hammer",
+  "kind": "weapon",
+  "type": "Tool",
+  "station": "Player crafting menu",
+  "craftingLevel": null,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 3
+   },
+   {
+    "item": "Stone",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 1
+    },
+    {
+     "item": "Stone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 2
+    },
+    {
+     "item": "Stone",
+     "qty": 2
+    }
+   ]
+  ],
+  "stats": {
+   "durability": 100,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Headdress of the Bear",
+  "page": "Bear Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Bear hide",
+    "qty": 5
+   },
+   {
+    "item": "Bear trophy",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bear hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 7,
+   "durability": 1000,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Hoe",
+  "page": "Hoe",
+  "kind": "weapon",
+  "type": "Tool",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 5
+   },
+   {
+    "item": "Stone",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 1
+    },
+    {
+     "item": "Stone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 2
+    },
+    {
+     "item": "Stone",
+     "qty": 2
+    }
+   ]
+  ],
+  "stats": {
+   "durability": 200,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Hood of Ask",
+  "page": "Ask Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 15
+   },
+   {
+    "item": "Lox pelt",
+    "qty": 4
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 2
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 4
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 30
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 6
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 28,
+   "durability": 1000,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Hood of Embla",
+  "page": "Embla Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 16
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 15
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 8
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 16
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 24
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 19,
+   "durability": 1000,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Hood of Odin",
+  "page": "Hood of Odin",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Leather scraps",
+    "qty": 10
+   },
+   {
+    "item": "Coal",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 5
+    },
+    {
+     "item": "Coal",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 10
+    },
+    {
+     "item": "Coal",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 15
+    },
+    {
+     "item": "Coal",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 300,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Huntsman bow",
+  "page": "Huntsman Bow",
+  "kind": "weapon",
+  "type": "Bow",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Feathers",
+    "qty": 10
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 5
+    },
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Feathers",
+     "qty": 5
+    },
+    {
+     "item": "Deer hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Iron",
+     "qty": 20
+    },
+    {
+     "item": "Feathers",
+     "qty": 10
+    },
+    {
+     "item": "Deer hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 15
+    },
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Feathers",
+     "qty": 15
+    },
+    {
+     "item": "Deer hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 42,
+   "knockback": 10,
+   "stamina": 8
+  }
+ },
+ {
+  "name": "Iron atgeir",
+  "page": "Iron Atgeir",
+  "kind": "weapon",
+  "type": "Polearm",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 30
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 15
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 45
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 65,
+   "stamina": 14,
+   "block armor": 28
+  }
+ },
+ {
+  "name": "Iron axe",
+  "page": "Iron Axe",
+  "kind": "weapon",
+  "type": "Axe 1h",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 4
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Leather Scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Leather Scraps",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 20
+    },
+    {
+     "item": "Leather Scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Leather Scraps",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 60,
+   "chop": 50,
+   "knockback": 50,
+   "stamina": 10,
+   "block armor": 21,
+   "durability": 175
+  }
+ },
+ {
+  "name": "Iron bolt",
+  "page": "Iron Bolt",
+  "kind": "weapon",
+  "type": "Bolt",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Iron",
+    "qty": 1
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 42,
+   "knockback": 0,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Iron buckler",
+  "page": "Iron Buckler",
+  "kind": "weapon",
+  "type": "Shield Buckler",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 10
+   },
+   {
+    "item": "Ancient bark",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 2
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 28,
+   "weight": 4,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Iron greaves",
+  "page": "Iron Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 14,
+   "durability": 1000,
+   "weight": 15,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Iron helmet",
+  "page": "Iron Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 14,
+   "durability": 1000,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Iron mace",
+  "page": "Iron Mace",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 4
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 30
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 55,
+   "knockback": 90,
+   "stamina": 10,
+   "block armor": 21,
+   "durability": 200
+  }
+ },
+ {
+  "name": "Iron pickaxe",
+  "page": "Iron Pickaxe",
+  "kind": "weapon",
+  "type": "Pickaxe",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Corewood",
+    "qty": 3
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Corewood",
+     "qty": 1
+    },
+    {
+     "item": "Iron",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 3
+    },
+    {
+     "item": "Iron",
+     "qty": 30
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 33,
+   "pickaxe": 33,
+   "stamina": 10,
+   "durability": 150
+  }
+ },
+ {
+  "name": "Iron scale mail",
+  "page": "Iron Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 14,
+   "durability": 1000,
+   "weight": 15,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Iron sledge",
+  "page": "Iron Sledge",
+  "kind": "weapon",
+  "type": "Club 2h",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 30
+   },
+   {
+    "item": "Ymir flesh",
+    "qty": 4
+   },
+   {
+    "item": "Draugr Elite trophy",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 15
+    },
+    {
+     "item": "Ymir flesh",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 4
+    },
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Ymir flesh",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Ancient bark",
+     "qty": 6
+    },
+    {
+     "item": "Iron",
+     "qty": 45
+    },
+    {
+     "item": "Ymir flesh",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 55,
+   "knockback": 200,
+   "stamina": 20,
+   "block armor": 28,
+   "durability": 100
+  }
+ },
+ {
+  "name": "Iron sword",
+  "page": "Iron Sword",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 2
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 1
+    },
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 20
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 3
+    },
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 55,
+   "stamina": 10,
+   "block armor": 21
+  }
+ },
+ {
+  "name": "Iron tower shield",
+  "page": "Iron Tower Shield",
+  "kind": "weapon",
+  "type": "Shield Tower",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 15
+   },
+   {
+    "item": "Iron",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Iron",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 20
+    },
+    {
+     "item": "Iron",
+     "qty": 10
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 52,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Ironhead arrow",
+  "page": "Ironhead Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Iron",
+    "qty": 1
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 42,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Jotun Bane",
+  "page": "Jotun Bane",
+  "kind": "weapon",
+  "type": "Axe 1h",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil wood",
+    "qty": 5
+   },
+   {
+    "item": "Iron",
+    "qty": 15
+   },
+   {
+    "item": "Bilebag",
+    "qty": 3
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Bilebag",
+     "qty": 1
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 20
+    },
+    {
+     "item": "Bilebag",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Bilebag",
+     "qty": 3
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 80,
+   "chop": 70,
+   "poison": 40,
+   "stamina": 16,
+   "block armor": 48,
+   "durability": 175,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Klossen",
+  "page": "Klossen",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Flametal mace",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Jade",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Jade",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Jade",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Jade",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 135,
+   "poison": 10,
+   "knockback": 100,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 150,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Krom",
+  "page": "Krom",
+  "kind": "weapon",
+  "type": "Sword 2h",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 30
+   },
+   {
+    "item": "Bronze",
+    "qty": 20
+   },
+   {
+    "item": "Scale hide",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 15
+    },
+    {
+     "item": "Bronze",
+     "qty": 10
+    },
+    {
+     "item": "Scale hide",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Bronze",
+     "qty": 20
+    },
+    {
+     "item": "Scale hide",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 60
+    },
+    {
+     "item": "Bronze",
+     "qty": 40
+    },
+    {
+     "item": "Scale hide",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 150,
+   "knockback": 55,
+   "stamina": 20,
+   "block armor": 52
+  }
+ },
+ {
+  "name": "Leather helmet",
+  "page": "Leather Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Deer hide",
+    "qty": 6
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Deer hide",
+     "qty": 6
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 12
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 18
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 2,
+   "durability": 400,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Leather pants",
+  "page": "Leather Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Deer hide",
+    "qty": 6
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Deer hide",
+     "qty": 6
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 12
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 18
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 2,
+   "durability": 400,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Leather tunic",
+  "page": "Leather Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Deer hide",
+    "qty": 6
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Deer hide",
+     "qty": 6
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 12
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Deer hide",
+     "qty": 18
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 2,
+   "durability": 400,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Linen cape",
+  "page": "Padded Armor",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Silver",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 1500,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Loincloth of the Bear",
+  "page": "Bear Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Bear hide",
+    "qty": 5
+   },
+   {
+    "item": "Blueberries",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bear hide",
+     "qty": 2
+    },
+    {
+     "item": "Blueberries",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 4
+    },
+    {
+     "item": "Blueberries",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 6
+    },
+    {
+     "item": "Blueberries",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 7,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Lox Cape",
+  "page": "Lox Fur Set",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Lox Pelt",
+    "qty": 6
+   },
+   {
+    "item": "Silver",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 1200,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Lox Fur Hood",
+  "page": "Lox Fur Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Lox Pelt",
+    "qty": 4
+   },
+   {
+    "item": "Bone Fragments",
+    "qty": 4
+   },
+   {
+    "item": "Writhan roots",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 2
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 2
+    },
+    {
+     "item": "Writhan Roots",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 4
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 4
+    },
+    {
+     "item": "Writhan Roots",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 8
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 8
+    },
+    {
+     "item": "Writhan Roots",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 16,
+   "durability": 500,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Lox Fur Jacket",
+  "page": "Lox Fur Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Lox Pelt",
+    "qty": 5
+   },
+   {
+    "item": "Bone Fragments",
+    "qty": 8
+   },
+   {
+    "item": "Root (item)",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 6
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 4
+    },
+    {
+     "item": "Root (item)",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 12
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 8
+    },
+    {
+     "item": "Root (item)",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 24
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 16
+    },
+    {
+     "item": "Root (item)",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 16,
+   "durability": 500,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Lox Fur Trousers",
+  "page": "Lox Fur Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Lox Pelt",
+    "qty": 5
+   },
+   {
+    "item": "Bone Fragments",
+    "qty": 8
+   },
+   {
+    "item": "Root (item)",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 3
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 4
+    },
+    {
+     "item": "Root (item)",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 6
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 8
+    },
+    {
+     "item": "Root (item)",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Lox Pelt",
+     "qty": 12
+    },
+    {
+     "item": "Bone Fragments",
+     "qty": 16
+    },
+    {
+     "item": "Root (item)",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 16,
+   "durability": 500,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Midsummer Crown",
+  "page": "Midsummer Crown",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Dandelion",
+    "qty": 10
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "armor": 1,
+   "durability": 0,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Mistwalker",
+  "page": "Mistwalker",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 3
+   },
+   {
+    "item": "Iron",
+    "qty": 15
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 10
+   },
+   {
+    "item": "Wisp",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    },
+    {
+     "item": "Wisp",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 20
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    },
+    {
+     "item": "Wisp",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 30
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 15
+    },
+    {
+     "item": "Wisp",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 75,
+   "frost": 40,
+   "spirit": 0,
+   "stamina": 16,
+   "block armor": 48
+  }
+ },
+ {
+  "name": "Needle arrow",
+  "page": "Needle Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 4,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Needle",
+    "qty": 4
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 62,
+   "knockback": 15,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Nidhögg",
+  "page": "Nidhögg",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Charred bone",
+    "qty": 3
+   },
+   {
+    "item": "Flametal",
+    "qty": 12
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 10
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 20
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 30
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 135,
+   "knockback": 40,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 200,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Nidhögg the Bleeding",
+  "page": "Nidhögg the Bleeding",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Nidhögg",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 135,
+   "knockback": 40,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 200,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Nidhögg the Primal",
+  "page": "Nidhögg the Primal",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Nidhögg",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Jade",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Jade",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Jade",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Jade",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 135,
+   "poison": 10,
+   "knockback": 40,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 200,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Nidhögg the Thundering",
+  "page": "Nidhögg the Thundering",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Nidhögg",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Iolite",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Iolite",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Iolite",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Iolite",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 135,
+   "lightning": 10,
+   "knockback": 40,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 200,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Obsidian arrow",
+  "page": "Obsidian Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 3,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Obsidian",
+    "qty": 4
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 52,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Ooze bomb",
+  "page": "Ooze Bomb",
+  "kind": "weapon",
+  "type": "Bomb",
+  "station": "Workbench",
+  "craftingLevel": null,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Leather scraps",
+    "qty": 5
+   },
+   {
+    "item": "Ooze",
+    "qty": 5
+   },
+   {
+    "item": "Resin",
+    "qty": 3
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "blunt": 5,
+   "knockback": 40,
+   "stamina": 8,
+   "block armor": 2,
+   "weight": 0.3,
+   "backstab": 3,
+   "quantity": 5
+  }
+ },
+ {
+  "name": "Padded cuirass",
+  "page": "Padded Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 10
+   },
+   {
+    "item": "Linen thread",
+    "qty": 15
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Linen thread",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 12
+    },
+    {
+     "item": "Linen thread",
+     "qty": 40
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 26,
+   "durability": 1000,
+   "weight": 10,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Padded greaves",
+  "page": "Padded Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 10
+   },
+   {
+    "item": "Linen thread",
+    "qty": 15
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Linen thread",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 12
+    },
+    {
+     "item": "Linen thread",
+     "qty": 40
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 26,
+   "durability": 1000,
+   "weight": 10,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Padded helmet",
+  "page": "Padded Armor",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 10
+   },
+   {
+    "item": "Linen thread",
+    "qty": 15
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 5
+    },
+    {
+     "item": "Linen thread",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 10
+    },
+    {
+     "item": "Linen thread",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 20
+    },
+    {
+     "item": "Linen thread",
+     "qty": 40
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 26,
+   "durability": 1000,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Patterns of the Bear",
+  "page": "Bear Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Bear hide",
+    "qty": 5
+   },
+   {
+    "item": "Bear paw",
+    "qty": 2
+   },
+   {
+    "item": "Blueberries",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bear hide",
+     "qty": 2
+    },
+    {
+     "item": "Blueberries",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 4
+    },
+    {
+     "item": "Blueberries",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 6
+    },
+    {
+     "item": "Blueberries",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 7,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Poison arrow",
+  "page": "Poison Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 3,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Obsidian",
+    "qty": 4
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   },
+   {
+    "item": "Ooze",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 26,
+   "poison": 52,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Porcupine",
+  "page": "Porcupine",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 5
+   },
+   {
+    "item": "Iron",
+    "qty": 20
+   },
+   {
+    "item": "Needle",
+    "qty": 5
+   },
+   {
+    "item": "Linen thread",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 2
+    },
+    {
+     "item": "Needle",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 4
+    },
+    {
+     "item": "Needle",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 6
+    },
+    {
+     "item": "Needle",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 45,
+   "blunt": 50,
+   "knockback": 100,
+   "stamina": 14,
+   "block armor": 39,
+   "durability": 150
+  }
+ },
+ {
+  "name": "Rag trousers",
+  "page": "Rag Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Leather scraps",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 5
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 2,
+   "durability": 200,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Rag tunic",
+  "page": "Rag Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Leather scraps",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Leather scraps",
+     "qty": 5
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 2,
+   "durability": 200,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Ripper",
+  "page": "Ripper",
+  "kind": "weapon",
+  "type": "Crossbow",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 10
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Morgen sinew",
+    "qty": 2
+   },
+   {
+    "item": "Bonemaw tooth",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ashwood",
+     "qty": 5
+    },
+    {
+     "item": "Flametal",
+     "qty": 4
+    },
+    {
+     "item": "Morgen sinew",
+     "qty": 1
+    },
+    {
+     "item": "Bonemaw tooth",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 10
+    },
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Morgen sinew",
+     "qty": 2
+    },
+    {
+     "item": "Bonemaw tooth",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 15
+    },
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Morgen sinew",
+     "qty": 3
+    },
+    {
+     "item": "Bonemaw tooth",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 220,
+   "stamina": 1
+  }
+ },
+ {
+  "name": "Robes of Embla",
+  "page": "Embla Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 20
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 30
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 19,
+   "durability": 1000,
+   "weight": 5,
+   "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Root harnesk",
+  "page": "Root Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Root",
+    "qty": 10
+   },
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Root",
+     "qty": 2
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Root",
+     "qty": 4
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Root",
+     "qty": 8
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 800,
+   "weight": 10,
+   "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Root leggings",
+  "page": "Root Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Root",
+    "qty": 10
+   },
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Deer hide",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Root",
+     "qty": 2
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Root",
+     "qty": 4
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Root",
+     "qty": 8
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 800,
+   "weight": 10,
+   "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Root mask",
+  "page": "Root Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Root",
+    "qty": 10
+   },
+   {
+    "item": "Ancient bark",
+    "qty": 10
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Root",
+     "qty": 2
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Root",
+     "qty": 4
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Root",
+     "qty": 8
+    },
+    {
+     "item": "Ancient bark",
+     "qty": 20
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 8,
+   "durability": 800,
+   "weight": 3
+  }
+ },
+ {
+  "name": "Root Ripper",
+  "page": "Root Ripper",
+  "kind": "weapon",
+  "type": "Crossbow",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Ripper",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Jade",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Jade",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Jade",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Jade",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 220,
+   "poison": 10,
+   "stamina": 1
+  }
+ },
+ {
+  "name": "Scythe",
+  "page": "Scythe",
+  "kind": "weapon",
+  "type": "Tool",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Scythe handle",
+    "qty": 1
+   },
+   {
+    "item": "Silver",
+    "qty": 6
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Silver",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 10
+    }
+   ]
+  ],
+  "stats": {
+   "durability": 200,
+   "weight": 2
+  }
+ },
+ {
+  "name": "Serpent scale shield",
+  "page": "Serpent Scale Shield",
+  "kind": "weapon",
+  "type": "Shield Tower",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Iron",
+    "qty": 4
+   },
+   {
+    "item": "Serpent scale",
+    "qty": 8
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Iron",
+     "qty": 2
+    },
+    {
+     "item": "Serpent scale",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 20
+    },
+    {
+     "item": "Iron",
+     "qty": 4
+    },
+    {
+     "item": "Serpent scale",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 60,
+   "durability": 250,
+   "movement speed": "-10%"
+  }
+ },
+ {
+  "name": "Shield of Roots",
+  "page": "Shield of Roots",
+  "kind": "weapon",
+  "type": "Shield Round",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Writhan Roots",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 5
+    },
+    {
+     "item": "Writhan Roots",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Writhan Roots",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 48,
+   "durability": 200,
+   "weight": 4,
+   "movement speed": "0%"
+  }
+ },
+ {
+  "name": "Silver arrow",
+  "page": "Silver Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   },
+   {
+    "item": "Silver",
+    "qty": 1
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 52,
+   "spirit": 20,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Silver knife",
+  "page": "Silver Knife",
+  "kind": "weapon",
+  "type": "Knife",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 2
+   },
+   {
+    "item": "Silver",
+    "qty": 10
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 3
+   },
+   {
+    "item": "Iron",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 1
+    },
+    {
+     "item": "Silver",
+     "qty": 5
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 1
+    },
+    {
+     "item": "Iron",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 2
+    },
+    {
+     "item": "Silver",
+     "qty": 10
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 3
+    },
+    {
+     "item": "Silver",
+     "qty": 15
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 3
+    },
+    {
+     "item": "Iron",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 25,
+   "pierce": 25,
+   "spirit": 12,
+   "stamina": 10
+  }
+ },
+ {
+  "name": "Silver shield",
+  "page": "Silver Shield",
+  "kind": "weapon",
+  "type": "Shield Round",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Silver",
+    "qty": 8
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Silver",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 20
+    },
+    {
+     "item": "Silver",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 60
+  }
+ },
+ {
+  "name": "Silver sword",
+  "page": "Silver Sword",
+  "kind": "weapon",
+  "type": "Sword",
+  "station": "Forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 2
+   },
+   {
+    "item": "Silver",
+    "qty": 40
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 3
+   },
+   {
+    "item": "Iron",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 1
+    },
+    {
+     "item": "Silver",
+     "qty": 20
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 1
+    },
+    {
+     "item": "Iron",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 2
+    },
+    {
+     "item": "Silver",
+     "qty": 40
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    },
+    {
+     "item": "Iron",
+     "qty": 6
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 3
+    },
+    {
+     "item": "Silver",
+     "qty": 60
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 3
+    },
+    {
+     "item": "Iron",
+     "qty": 9
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 75,
+   "spirit": 30,
+   "stamina": 12,
+   "block armor": 30,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Skoll and Hati",
+  "page": "Skoll and Hati",
+  "kind": "weapon",
+  "type": "Knife 2h",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 4
+   },
+   {
+    "item": "Iron",
+    "qty": 10
+   },
+   {
+    "item": "Black metal",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Iron",
+     "qty": 4
+    },
+    {
+     "item": "Black metal",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 8
+    },
+    {
+     "item": "Black metal",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Iron",
+     "qty": 12
+    },
+    {
+     "item": "Black metal",
+     "qty": 12
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 45,
+   "pierce": 45,
+   "stamina": 14
+  }
+ },
+ {
+  "name": "Slayer",
+  "page": "Slayer",
+  "kind": "weapon",
+  "type": "Sword 2h",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Flametal",
+    "qty": 30
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 5
+   },
+   {
+    "item": "Morgen sinew",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 15
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 5
+    },
+    {
+     "item": "Morgen sinew",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 30
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 10
+    },
+    {
+     "item": "Morgen sinew",
+     "qty": 6
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 45
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 15
+    },
+    {
+     "item": "Morgen sinew",
+     "qty": 9
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 170,
+   "knockback": 55,
+   "stamina": 20,
+   "block armor": 64,
+   "durability": 200,
+   "weight": 4,
+   "movement speed": "-5%",
+   "backstab": 3
+  }
+ },
+ {
+  "name": "Smoke bomb",
+  "page": "Smoke Bomb",
+  "kind": "weapon",
+  "type": "Bomb",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Smoke puff",
+    "qty": 1
+   },
+   {
+    "item": "Asksvin bladder",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "blunt": 5,
+   "knockback": 40,
+   "stamina": 8,
+   "block armor": 2,
+   "weight": 0.3,
+   "backstab": 3,
+   "quantity": 10
+  }
+ },
+ {
+  "name": "Spinesnap",
+  "page": "Spinesnap",
+  "kind": "weapon",
+  "type": "Bow",
+  "station": "Black forge",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 10
+   },
+   {
+    "item": "Bone fragments",
+    "qty": 40
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Finewood",
+     "qty": 5
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 10
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 40
+    }
+   ],
+   [
+    {
+     "item": "Finewood",
+     "qty": 15
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 60
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 72,
+   "spirit": 5,
+   "knockback": 25,
+   "stamina": 14
+  }
+ },
+ {
+  "name": "Splitnir",
+  "page": "Splitnir",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 10
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 2
+   },
+   {
+    "item": "Bonemaw tooth",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ashwood",
+     "qty": 5
+    },
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 1
+    },
+    {
+     "item": "Bonemaw tooth",
+     "qty": 3
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 10
+    },
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 2
+    },
+    {
+     "item": "Bonemaw tooth",
+     "qty": 6
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 15
+    },
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 3
+    },
+    {
+     "item": "Bonemaw tooth",
+     "qty": 9
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 135,
+   "knockback": 20,
+   "stamina": 16,
+   "block armor": 57,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Splitnir the Bleeding",
+  "page": "Splitnir the Bleeding",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Splitnir",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 135,
+   "knockback": 20,
+   "stamina": 16,
+   "block armor": 57,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Splitnir the Primal",
+  "page": "Splitnir the Primal",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Splitnir",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Jade",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Jade",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Jade",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Jade",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 135,
+   "poison": 10,
+   "knockback": 20,
+   "stamina": 16,
+   "block armor": 57,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Splitnir the Storming",
+  "page": "Splitnir the Storming",
+  "kind": "weapon",
+  "type": "Spear",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Splitnir",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Iolite",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Iolite",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 12
+    },
+    {
+     "item": "Iolite",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 18
+    },
+    {
+     "item": "Iolite",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 135,
+   "knockback": 20,
+   "stamina": 16,
+   "block armor": 57,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Staff of Embers",
+  "page": "Staff of Embers",
+  "kind": "weapon",
+  "type": "Elemental magic",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil wood",
+    "qty": 20
+   },
+   {
+    "item": "Surtling core",
+    "qty": 4
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 16
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 10
+    },
+    {
+     "item": "Surtling core",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 20
+    },
+    {
+     "item": "Surtling core",
+     "qty": 4
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 16
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 30
+    },
+    {
+     "item": "Surtling core",
+     "qty": 6
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 24
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 120,
+   "fire": 120,
+   "knockback": 100,
+   "block armor": 48,
+   "weight": 0.3,
+   "eitr": 35
+  }
+ },
+ {
+  "name": "Staff of Fracturing",
+  "page": "Staff of Fracturing",
+  "kind": "weapon",
+  "type": "Elemental magic",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Charred bone",
+    "qty": 15
+   },
+   {
+    "item": "Ashwood",
+    "qty": 5
+   },
+   {
+    "item": "Proustite powder",
+    "qty": 8
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Charred bone",
+     "qty": 5
+    },
+    {
+     "item": "Ashwood",
+     "qty": 3
+    },
+    {
+     "item": "Proustite powder",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Charred bone",
+     "qty": 10
+    },
+    {
+     "item": "Ashwood",
+     "qty": 6
+    },
+    {
+     "item": "Proustite powder",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Charred bone",
+     "qty": 15
+    },
+    {
+     "item": "Ashwood",
+     "qty": 9
+    },
+    {
+     "item": "Proustite powder",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 12,
+   "fire": 12,
+   "knockback": 100,
+   "block armor": 48,
+   "durability": 200,
+   "weight": 0.3,
+   "movement speed": "-5%",
+   "eitr": 30
+  }
+ },
+ {
+  "name": "Staff of Frost",
+  "page": "Staff of Frost",
+  "kind": "weapon",
+  "type": "Elemental magic",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil wood",
+    "qty": 20
+   },
+   {
+    "item": "Freeze gland",
+    "qty": 4
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 16
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 10
+    },
+    {
+     "item": "Freeze gland",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 20
+    },
+    {
+     "item": "Freeze gland",
+     "qty": 4
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 16
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 30
+    },
+    {
+     "item": "Freeze gland",
+     "qty": 6
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 24
+    }
+   ]
+  ],
+  "stats": {
+   "frost": 30,
+   "knockback": 10,
+   "block armor": 48,
+   "durability": 200,
+   "weight": 0.3,
+   "movement speed": "-5%",
+   "eitr": 5
+  }
+ },
+ {
+  "name": "Staff of Protection",
+  "page": "Staff of Protection",
+  "kind": "weapon",
+  "type": "Blood magic",
+  "station": "Galdr table",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Yggdrasil wood",
+    "qty": 20
+   },
+   {
+    "item": "Blood clot",
+    "qty": 4
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 16
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 10
+    },
+    {
+     "item": "Blood clot",
+     "qty": 2
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 8
+    }
+   ],
+   [
+    {
+     "item": "Yggdrasil wood",
+     "qty": 20
+    },
+    {
+     "item": "Blood clot",
+     "qty": 4
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 16
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 48,
+   "durability": 200,
+   "weight": 0.3,
+   "movement speed": "-5%",
+   "eitr": 60
+  }
+ },
+ {
+  "name": "Staff of the Wild",
+  "page": "Staff of the Wild",
+  "kind": "weapon",
+  "type": "Elemental magic",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Ashwood",
+    "qty": 15
+   },
+   {
+    "item": "Fiddlehead",
+    "qty": 10
+   },
+   {
+    "item": "Celestial feather",
+    "qty": 3
+   },
+   {
+    "item": "Jade",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Ashwood",
+     "qty": 5
+    },
+    {
+     "item": "Fiddlehead",
+     "qty": 2
+    },
+    {
+     "item": "Celestial feather",
+     "qty": 3
+    },
+    {
+     "item": "Jade",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 10
+    },
+    {
+     "item": "Fiddlehead",
+     "qty": 4
+    },
+    {
+     "item": "Celestial feather",
+     "qty": 6
+    },
+    {
+     "item": "Jade",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Ashwood",
+     "qty": 15
+    },
+    {
+     "item": "Fiddlehead",
+     "qty": 6
+    },
+    {
+     "item": "Celestial feather",
+     "qty": 9
+    },
+    {
+     "item": "Jade",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 20,
+   "poison": 20,
+   "block armor": 48,
+   "durability": 200,
+   "weight": 0.3,
+   "movement speed": "-5%",
+   "eitr": 55
+  }
+ },
+ {
+  "name": "Stagbreaker",
+  "page": "Stagbreaker",
+  "kind": "weapon",
+  "type": "Club 2h",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Corewood",
+    "qty": 20
+   },
+   {
+    "item": "Deer trophy",
+    "qty": 5
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 2
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Corewood",
+     "qty": 5
+    },
+    {
+     "item": "Deer trophy",
+     "qty": 2
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 1
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 10
+    },
+    {
+     "item": "Deer trophy",
+     "qty": 4
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 20
+    }
+   ],
+   [
+    {
+     "item": "Corewood",
+     "qty": 20
+    },
+    {
+     "item": "Deer trophy",
+     "qty": 8
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 40
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 5,
+   "blunt": 20,
+   "knockback": 150,
+   "stamina": 12,
+   "block armor": 4,
+   "durability": 100
+  }
+ },
+ {
+  "name": "Stone axe",
+  "page": "Stone Axe",
+  "kind": "weapon",
+  "type": "Axe 1h",
+  "station": "Player crafting menu",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 5
+   },
+   {
+    "item": "Stone",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Stone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Stone",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Stone",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "slash": 15,
+   "chop": 20,
+   "knockback": 50,
+   "stamina": 5,
+   "block armor": 3,
+   "durability": 100,
+   "weight": 1.5
+  }
+ },
+ {
+  "name": "Storm Ripper",
+  "page": "Storm Ripper",
+  "kind": "weapon",
+  "type": "Crossbow",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Ripper",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Iolite",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Iolite",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Iolite",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Iolite",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 220,
+   "lightning": 10,
+   "stamina": 1
+  }
+ },
+ {
+  "name": "Storm Star",
+  "page": "Storm Star",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Flametal mace",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Iolite",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Iolite",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Iolite",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Iolite",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "blunt": 135,
+   "lightning": 10,
+   "knockback": 100,
+   "stamina": 16,
+   "block armor": 57,
+   "durability": 150,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Tankard",
+  "page": "Tankard",
+  "kind": "weapon",
+  "type": "Tool",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Finewood",
+    "qty": 5
+   },
+   {
+    "item": "Resin",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "knockback": 30,
+   "block armor": 4,
+   "durability": 0,
+   "weight": 1,
+   "backstab": 4
+  }
+ },
+ {
+  "name": "Torch",
+  "page": "Torch",
+  "kind": "weapon",
+  "type": "Club 1h",
+  "station": "Player crafting menu",
+  "craftingLevel": null,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 1
+   },
+   {
+    "item": "Resin",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "blunt": 4,
+   "fire": 15,
+   "knockback": 30,
+   "stamina": 4,
+   "durability": 20,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Troll hide cape",
+  "page": "Troll Hide Cape",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Troll hide",
+    "qty": 10
+   },
+   {
+    "item": "Bone fragments",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Troll hide",
+     "qty": 5
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 10
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 15
+    },
+    {
+     "item": "Bone fragments",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 500
+  }
+ },
+ {
+  "name": "Troll leather hood",
+  "page": "Troll Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Troll hide",
+    "qty": 5
+   },
+   {
+    "item": "Bone fragments",
+    "qty": 3
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Troll hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 6,
+   "durability": 500,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Troll leather trousers",
+  "page": "Troll Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Troll hide",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Troll hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 6,
+   "durability": 500,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Troll leather tunic",
+  "page": "Troll Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Troll hide",
+    "qty": 5
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Troll hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Troll hide",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 6,
+   "durability": 500,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Trollstav",
+  "page": "Trollstav",
+  "kind": "weapon",
+  "type": "Blood magic",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Charred bone",
+    "qty": 15
+   },
+   {
+    "item": "Troll trophy",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 3
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Charred bone",
+     "qty": 5
+    },
+    {
+     "item": "Troll trophy",
+     "qty": 1
+    },
+    {
+     "item": "Flametal",
+     "qty": 3
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Charred bone",
+     "qty": 10
+    },
+    {
+     "item": "Troll trophy",
+     "qty": 2
+    },
+    {
+     "item": "Flametal",
+     "qty": 6
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Charred bone",
+     "qty": 15
+    },
+    {
+     "item": "Troll trophy",
+     "qty": 3
+    },
+    {
+     "item": "Flametal",
+     "qty": 9
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "chop": 100,
+   "pickaxe": 100,
+   "fire": 300,
+   "block armor": 48,
+   "weight": 0.3,
+   "movement speed": "-5%",
+   "eitr": 120
+  }
+ },
+ {
+  "name": "Trousers of Ask",
+  "page": "Ask Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Black forge",
+  "craftingLevel": 3,
+  "repairLevel": 3,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 15
+   },
+   {
+    "item": "Lox pelt",
+    "qty": 4
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 2
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 4
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 30
+    },
+    {
+     "item": "Lox pelt",
+     "qty": 6
+    },
+    {
+     "item": "Asksvin hide",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 28,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Trousers of Embla",
+  "page": "Embla Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Galdr table",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Refined eitr",
+    "qty": 20
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 10
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Linen thread",
+     "qty": 10
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 5
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 20
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 10
+    }
+   ],
+   [
+    {
+     "item": "Linen thread",
+     "qty": 30
+    },
+    {
+     "item": "Refined eitr",
+     "qty": 15
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 19,
+   "durability": 1000,
+   "weight": 5,
+   "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Vilebone cage",
+  "page": "Vilebone Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Bear hide",
+    "qty": 4
+   },
+   {
+    "item": "Vile ribcage",
+    "qty": 3
+   },
+   {
+    "item": "Linen thread",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bear hide",
+     "qty": 2
+    },
+    {
+     "item": "Vile ribcage",
+     "qty": 1
+    },
+    {
+     "item": "Linen thread",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 4
+    },
+    {
+     "item": "Vile ribcage",
+     "qty": 2
+    },
+    {
+     "item": "Linen thread",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 8
+    },
+    {
+     "item": "Vile ribcage",
+     "qty": 4
+    },
+    {
+     "item": "Linen thread",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 18,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Vilebone drapes",
+  "page": "Vilebone Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Bear hide",
+    "qty": 10
+   },
+   {
+    "item": "Vile ribcage",
+    "qty": 1
+   },
+   {
+    "item": "Linen thread",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bear hide",
+     "qty": 5
+    },
+    {
+     "item": "Vile ribcage",
+     "qty": 1
+    },
+    {
+     "item": "Linen thread",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 10
+    },
+    {
+     "item": "Vile ribcage",
+     "qty": 2
+    },
+    {
+     "item": "Linen thread",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 20
+    },
+    {
+     "item": "Vile ribcage",
+     "qty": 4
+    },
+    {
+     "item": "Linen thread",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 18,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
+  "name": "Vilebone visage",
+  "page": "Vilebone Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Bear hide",
+    "qty": 5
+   },
+   {
+    "item": "Vile trophy",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bear hide",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bear hide",
+     "qty": 8
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 12,
+   "durability": 1000,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Wisplight",
+  "page": "Wisplight",
+  "kind": "armor",
+  "type": "Accessory",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Silver",
+    "qty": 1
+   },
+   {
+    "item": "Wisp",
+    "qty": 1
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "armor": 0,
+   "weight": 0.1
+  }
+ },
+ {
+  "name": "Wolf fur cape",
+  "page": "Wolf Fur Cape",
+  "kind": "armor",
+  "type": "Cape",
+  "station": "Workbench",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Wolf pelt",
+    "qty": 6
+   },
+   {
+    "item": "Silver",
+    "qty": 4
+   },
+   {
+    "item": "Wolf trophy",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wolf pelt",
+     "qty": 4
+    },
+    {
+     "item": "Silver",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wolf pelt",
+     "qty": 8
+    },
+    {
+     "item": "Silver",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Wolf pelt",
+     "qty": 12
+    },
+    {
+     "item": "Silver",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 1,
+   "durability": 1000
+  }
+ },
+ {
+  "name": "Wolf hide chestpiece",
+  "page": "Wolf Armor",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Silver",
+    "qty": 20
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 5
+   },
+   {
+    "item": "Chain",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Silver",
+     "qty": 5
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 10
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 15
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 20,
+   "durability": 1000,
+   "weight": 15,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Wolf hide trousers",
+  "page": "Wolf Armor",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Forge",
+  "craftingLevel": 2,
+  "repairLevel": 2,
+  "recipe": [
+   {
+    "item": "Silver",
+    "qty": 20
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 5
+   },
+   {
+    "item": "Wolf fang",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Silver",
+     "qty": 5
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 2
+    },
+    {
+     "item": "Wolf fang",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 10
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 4
+    },
+    {
+     "item": "Wolf fang",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Silver",
+     "qty": 15
+    },
+    {
+     "item": "Wolf pelt",
+     "qty": 6
+    },
+    {
+     "item": "Wolf fang",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 20,
+   "durability": 1000,
+   "weight": 15,
+   "movement speed": "-5%"
+  }
+ },
+ {
+  "name": "Wood arrow",
+  "page": "Wood Arrow",
+  "kind": "weapon",
+  "type": "Arrow",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 8
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 22,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Wood shield",
+  "page": "Wood Shield",
+  "kind": "weapon",
+  "type": "Shield Round",
+  "station": "Workbench",
+  "craftingLevel": 1,
+  "repairLevel": 1,
+  "recipe": [
+   {
+    "item": "Wood",
+    "qty": 10
+   },
+   {
+    "item": "Resin",
+    "qty": 4
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Wood",
+     "qty": 5
+    },
+    {
+     "item": "Resin",
+     "qty": 2
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Wood",
+     "qty": 10
+    },
+    {
+     "item": "Resin",
+     "qty": 4
+    },
+    {
+     "item": "Leather scraps",
+     "qty": 4
+    }
+   ]
+  ],
+  "stats": {
+   "block armor": 6,
+   "weight": 4
+  }
+ },
+ {
+  "name": "Wooden missile",
+  "page": "Wooden Missile",
+  "kind": "weapon",
+  "type": "Missile",
+  "station": "Artisan table",
+  "craftingLevel": 1,
+  "repairLevel": null,
+  "recipe": [
+   {
+    "item": "Corewood",
+    "qty": 5
+   },
+   {
+    "item": "Feathers",
+    "qty": 2
+   }
+  ],
+  "upgrades": [],
+  "stats": {
+   "pierce": 75,
+   "knockback": 45,
+   "quantity": 20
+  }
+ },
+ {
+  "name": "Wound Ripper",
+  "page": "Wound Ripper",
+  "kind": "weapon",
+  "type": "Crossbow",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Ripper",
+    "qty": 1
+   },
+   {
+    "item": "Flametal",
+    "qty": 8
+   },
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Flametal",
+     "qty": 8
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 16
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Flametal",
+     "qty": 24
+    },
+    {
+     "item": "Bloodstone",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "pierce": 220,
+   "stamina": 1
+  }
+ }
+]

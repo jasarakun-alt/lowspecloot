@@ -1,0 +1,16 @@
+{
+ "name": "RimWorld Wiki",
+ "url": "https://rimworldwiki.com",
+ "license": "CC BY-SA 3.0",
+ "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+ "revisions": {
+  "Animals": 184463,
+  "Taming": 148138,
+  "Training": 183446,
+  "Weapons": 183965,
+  "Genes": 184765,
+  "Xenotypes": 174905,
+  "Research": 183523
+ },
+ "fetched": "2026-12-07T23:26:10.896Z"
+}

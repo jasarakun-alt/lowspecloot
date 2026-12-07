@@ -1,0 +1,162 @@
+[
+ {
+  "name": "All Blunt Damage",
+  "description": "Increases all Blunt Damage"
+ },
+ {
+  "name": "All Cut Damage",
+  "description": "Increases all Cutting Damage"
+ },
+ {
+  "name": "Blazing",
+  "description": "Increases all Magic Fire Damage"
+ },
+ {
+  "name": "Blunt Armor",
+  "description": "Adds Blunt Armor"
+ },
+ {
+  "name": "Blunt Damage",
+  "description": "Adds Blunt Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Brutal",
+  "description": "Increased Critical Strike Damage"
+ },
+ {
+  "name": "Cleansing",
+  "description": "Increased damage against Fell"
+ },
+ {
+  "name": "Cutting Damage",
+  "description": "Adds Cutting Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Dragon's Strength",
+  "description": "Strike harder midair, borne on wings of the dragon"
+ },
+ {
+  "name": "Glacial",
+  "description": "Increases all Magic Ice Damage"
+ },
+ {
+  "name": "Headseeker",
+  "description": "Skillshots restore 10 Stamina"
+ },
+ {
+  "name": "Healer",
+  "description": "Increases the skill level of Healer"
+ },
+ {
+  "name": "Health Leech",
+  "description": "Hits restore Health; the amount is fixed or a percentage of damage dealt, depending on the weapon variant"
+ },
+ {
+  "name": "Magic Fire Damage",
+  "description": "Adds Magic Fire Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Magic Ice Damage",
+  "description": "Adds Magic Ice Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Magic Shock Damage",
+  "description": "Adds Magic Shock Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Magic Shroud Damage",
+  "description": "Adds Magic Shroud Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Mana Currents",
+  "description": "Increases the skill level of Mana Currents"
+ },
+ {
+  "name": "Mana Leech",
+  "description": "Hits restore Mana; the amount is fixed or a percentage of damage dealt, depending on the weapon variant"
+ },
+ {
+  "name": "Merciless",
+  "description": "Increased Merciless Attack Damage"
+ },
+ {
+  "name": "Nebulous",
+  "description": "Increases all Magic Shroud Damage"
+ },
+ {
+  "name": "Necromancer",
+  "description": "Increases the skill level of Necromancer"
+ },
+ {
+  "name": "Ophidian",
+  "description": "Increased damage against Drak"
+ },
+ {
+  "name": "Opportunistic",
+  "description": "Increased critical strike chance against soaked enemies"
+ },
+ {
+  "name": "Piercing Damage",
+  "description": "Adds Piercing Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Poison Damage",
+  "description": "Adds Poison Damage equal to 10% of base damage"
+ },
+ {
+  "name": "Precise",
+  "description": "Increased Critical Strike Chance"
+ },
+ {
+  "name": "Primal",
+  "description": "Increased damage against Vukah"
+ },
+ {
+  "name": "Reaping",
+  "description": "Defeat an enemy to gain a Stamina Regeneration Buff"
+ },
+ {
+  "name": "Renewal",
+  "description": "Defeat an enemy to restore Durability"
+ },
+ {
+  "name": "Retaliation",
+  "description": "A percentage of received Melee Damage is dealt back to attackers"
+ },
+ {
+  "name": "Ruthless",
+  "description": "Increased critical strike damage against soaked enemies"
+ },
+ {
+  "name": "Sacred",
+  "description": "Increased damage against Hollow"
+ },
+ {
+  "name": "Scrounging",
+  "description": "Increased damage against Scavenger"
+ },
+ {
+  "name": "Sneaky",
+  "description": "Increased Sneak Attack Damage"
+ },
+ {
+  "name": "Stalking",
+  "description": "Increased damage against Wildlife and Wildbeasts"
+ },
+ {
+  "name": "Stamina Leech",
+  "description": "Hits restore Stamina; the amount is fixed or a percentage of damage dealt, depending on the weapon variant"
+ },
+ {
+  "name": "Thundery",
+  "description": "Increases all Magic Shock Damage"
+ },
+ {
+  "name": "Venomous Blades",
+  "description": "5% chance to poison enemies on hit"
+ },
+ {
+  "name": "Vicious",
+  "description": "Increased Backstab Damage"
+ }
+]

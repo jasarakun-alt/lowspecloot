@@ -1,0 +1,920 @@
+[
+ {
+  "name": "Apple",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Apple Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "An apple tree sapling. This tree can be planted any time of year, but will only fruit in the fall."
+ },
+ {
+  "name": "Basil",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Basil Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular herb grown in summer. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Beet",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Beet Seed",
+  "seedPrice": 25,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fast growing winter crop. Has a strong earthy flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Broccoli",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 75,
+  "seed": "Broccoli Seed",
+  "seedPrice": 40,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fall crop. Crunchy with a mild, grassy flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Burdock Root",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Burdock Root Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A wild plant foraged in winter. Has a nutty, earthy flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Cabbage",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 9,
+  "regrowDays": null,
+  "sellPrice": 180,
+  "seed": "Cabbage Seed",
+  "seedPrice": 70,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A slow growing spring crop. Crunchy with a mild taste, this leafy vegetable can be used in a variety of cooking recipes."
+ },
+ {
+  "name": "Carrot",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 80,
+  "seed": "Carrot Seed",
+  "seedPrice": 40,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A spring crop. Crunchy when raw, they become soft and sweet when cooked."
+ },
+ {
+  "name": "Catmint",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Catmint Seed",
+  "seedPrice": 20,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A cute purple flower grown in the summer. Can be given as a gift or used in various crafting recipes."
+ },
+ {
+  "name": "Cauliflower",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 75,
+  "seed": "Cauliflower Seed",
+  "seedPrice": 40,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A winter crop. Has a subtle nutty flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Celosia",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 25,
+  "seed": "Celosia Seed",
+  "seedPrice": 15,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fast growing pink fall flower. Can be used in crafting recipes."
+ },
+ {
+  "name": "Cherry",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Cherry Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A cherry tree sapling. This tree can be planted any time of year, but will only fruit in the spring."
+ },
+ {
+  "name": "Chickpea",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Chickpea Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A wild vegetable grown in spring. Commonly used as an ingredient in cooking recipes."
+ },
+ {
+  "name": "Chili Pepper",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 75,
+  "seed": "Chili Pepper Seed",
+  "seedPrice": 40,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A spicy summer crop and popular seasoning. Used to add a kick to many cooking recipes."
+ },
+ {
+  "name": "Chrysanthemum",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Chrysanthemum Seed",
+  "seedPrice": 20,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular dark red fall flower. Can be used in crafting recipes."
+ },
+ {
+  "name": "Corn",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 125,
+  "seed": "Corn Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular summer crop and staple food. Used as a key ingredient in many cooking recipes."
+ },
+ {
+  "name": "Cosmos",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Cosmos Seed",
+  "seedPrice": 20,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A deep red flower grown in the summer. Can be given as a gift or used in various crafting recipes."
+ },
+ {
+  "name": "Cranberry",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 125,
+  "seed": "Cranberry Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fall crop that regrows. Has a tart, fruity flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Cucumber",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Cucumber Seed",
+  "seedPrice": 25,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular summer crop. Delicious when eaten fresh or pickled."
+ },
+ {
+  "name": "Daffodil",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 25,
+  "seed": "Daffodil Seed",
+  "seedPrice": 15,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A lovely yellow flower that grows in the spring. Can be given as a gift or used in various crafting recipes."
+ },
+ {
+  "name": "Daikon Radish",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 9,
+  "regrowDays": null,
+  "sellPrice": 180,
+  "seed": "Daikon Radish Seed",
+  "seedPrice": 70,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A slow growing winter crop. Has a subtly sweet, peppery flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Daisy",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 15,
+  "seed": "Daisy Seed",
+  "seedPrice": 10,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A pretty white flower grown in the summer. Can be given as a gift or used in various crafting recipes."
+ },
+ {
+  "name": "Dill",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Dill Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular herb grown in summer. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Frost Lily",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 25,
+  "seed": "Frost Lily Seed",
+  "seedPrice": 15,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "An enchanting fast growing winter flower. Can be used in crafting recipes."
+ },
+ {
+  "name": "Garlic",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Garlic Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fall crop that regrows. Has a strong taste and odor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Heather",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 9,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Heather Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A charming pink flower foraged in fall. Can be used in crafting recipes."
+ },
+ {
+  "name": "Iris",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Iris Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A lovely blue flower grown in the summer. Makes a good gift."
+ },
+ {
+  "name": "Jasmine",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 9,
+  "regrowDays": 3,
+  "sellPrice": 35,
+  "seed": "Jasmine Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A delightful white flower foraged in winter. Can be used in crafting and cooking recipes."
+ },
+ {
+  "name": "Lemon",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Lemon Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A lemon tree sapling. This tree can be planted any time of year, but will only fruit in the spring."
+ },
+ {
+  "name": "Lilac",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 9,
+  "regrowDays": 3,
+  "sellPrice": 35,
+  "seed": "Lilac Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A wild purple flower that grows in the spring. Can be sold, gifted, or used in certain crafting recipes."
+ },
+ {
+  "name": "Marigold",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 9,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Marigold Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A vibrant golden flower usually grown in the summer. Can be given as a gift or used in various crafting recipes."
+ },
+ {
+  "name": "Moon Fruit",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 35,
+  "seed": "Moon Fruit Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fall crop that regrows. Has a sweet flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Night Queen",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 35,
+  "seed": "Night Queen Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A beautiful flower that grows in summer. Makes a nice gift."
+ },
+ {
+  "name": "Onion",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 135,
+  "seed": "Onion Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fall crop that regrows. Pungent, with a strong, sharp flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Orange",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Orange Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "An orange tree sapling. This tree can be planted any time of year, but will only fruit in the fall."
+ },
+ {
+  "name": "Oregano",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Oregano Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular herb grown in summer. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Peach",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Peach Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A peach tree sapling. This tree can be planted any time of year, but will only fruit in the summer."
+ },
+ {
+  "name": "Pear",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Pear Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A pear tree sapling. This tree can be planted any time of year, but will only fruit in the summer."
+ },
+ {
+  "name": "Peas",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 135,
+  "seed": "Pea Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A spring crop that regrows. They have an earthy flavor."
+ },
+ {
+  "name": "Poinsettia",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Poinsettia Seed",
+  "seedPrice": 20,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A lovely red winter flower. Can be used in crafting recipes."
+ },
+ {
+  "name": "Pomegranate",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 14,
+  "regrowDays": null,
+  "sellPrice": null,
+  "seed": "Pomegranate Sapling",
+  "seedPrice": 400,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A pomegranate tree sapling. This tree can be planted any time of year, but will only fruit in the winter."
+ },
+ {
+  "name": "Potato",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 75,
+  "seed": "Potato Seed",
+  "seedPrice": 40,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular spring crop and staple food. Especially delicious when freshly baked or fried until crispy."
+ },
+ {
+  "name": "Pumpkin",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 9,
+  "regrowDays": null,
+  "sellPrice": 180,
+  "seed": "Pumpkin Seed",
+  "seedPrice": 70,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A slow growing fall crop. Has an earthy, slightly sweet taste. Commonly used as a cooking and crafting ingredient."
+ },
+ {
+  "name": "Rice Stalk",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 9,
+  "regrowDays": 3,
+  "sellPrice": 150,
+  "seed": "Rice Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fall crop that regrows. Can be refined into rice, which is used in many recipes."
+ },
+ {
+  "name": "Rosemary",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Rosemary Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fragrant herb grown in fall. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Sage",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Sage Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular herb grown in summer. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Snapdragon",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Snapdragon Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A darling pink flower foraged in winter. Can be used in crafting recipes."
+ },
+ {
+  "name": "Snow Peas",
+  "seasons": [
+   "Winter"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 125,
+  "seed": "Snow Pea Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A winter crop that regrows. Has a very sweet flavor. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Snowdrop Anemone",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Snowdrop Anemone Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A rare and beautiful flower that grows in spring. Can be sold, gifted, or used in certain crafting recipes."
+ },
+ {
+  "name": "Strawberry",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 125,
+  "seed": "Strawberry Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A spring fruit crop. Sweet and flavorful, these berries are frequently used in dessert recipes."
+ },
+ {
+  "name": "Sugar Cane",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 80,
+  "seed": "Sugar Cane Seed",
+  "seedPrice": 40,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular summer crop. Can be refined into sugar, which is used in many recipes."
+ },
+ {
+  "name": "Sunflower",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Sunflower Seed",
+  "seedPrice": 20,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A cheerful yellow flower that grows in the summer. Can be used in cooking or crafting recipes."
+ },
+ {
+  "name": "Sweet Potato",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Sweet Potato Seed",
+  "seedPrice": 25,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fast growing fall crop. True to its name, it has a sweet flavor when cooked."
+ },
+ {
+  "name": "Tea",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 135,
+  "seed": "Tea Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A summer crop that regrows. Can be steeped to make refreshing beverages."
+ },
+ {
+  "name": "Temple Flower",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "growthDays": 9,
+  "regrowDays": 3,
+  "sellPrice": 25,
+  "seed": "Temple Flower Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A wild flower foraged in all seasons. For some reason, it can only be found growing in the wild around Caldarus' Temple."
+ },
+ {
+  "name": "Thyme",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 30,
+  "seed": "Thyme Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular herb grown in summer. Commonly used as a cooking ingredient."
+ },
+ {
+  "name": "Tomato",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 5,
+  "regrowDays": 3,
+  "sellPrice": 125,
+  "seed": "Tomato Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "An essential summer crop. Used as an ingredient in many cooking recipes."
+ },
+ {
+  "name": "Tulip",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 30,
+  "seed": "Tulip Seed",
+  "seedPrice": 20,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A pretty pink flower grown in the spring. Can be given as a gift or used in various crafting recipes."
+ },
+ {
+  "name": "Turnip",
+  "seasons": [
+   "Spring"
+  ],
+  "growthDays": 4,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Turnip Seed",
+  "seedPrice": 25,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A fast growing spring crop. Has a spicy taste when raw, and a sweet taste when cooked."
+ },
+ {
+  "name": "Viola",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 6,
+  "regrowDays": null,
+  "sellPrice": 40,
+  "seed": "Viola Seed",
+  "seedPrice": null,
+  "seedShop": "",
+  "museumSet": "",
+  "tags": [],
+  "description": "A cute yellow and purple flower foraged in fall. Can be used in crafting recipes."
+ },
+ {
+  "name": "Watermelon",
+  "seasons": [
+   "Summer"
+  ],
+  "growthDays": 9,
+  "regrowDays": null,
+  "sellPrice": 180,
+  "seed": "Watermelon Seed",
+  "seedPrice": 70,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A classic summer crop. Super refreshing on a hot summer day."
+ },
+ {
+  "name": "Wheat",
+  "seasons": [
+   "Fall"
+  ],
+  "growthDays": 9,
+  "regrowDays": 3,
+  "sellPrice": 150,
+  "seed": "Wheat Seed",
+  "seedPrice": 300,
+  "seedShop": "General Store",
+  "museumSet": "",
+  "tags": [],
+  "description": "A popular fall crop that regrows. Can be refined into flour, which is used in many recipes."
+ }
+]

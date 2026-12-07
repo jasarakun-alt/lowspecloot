@@ -8,9 +8,9 @@
    "Neutral"
   ],
   "work": {
-   "Farming": 1,
    "Handiwork": 1,
-   "Transporting": 1
+   "Transporting": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Fluffy Shield",
@@ -36,8 +36,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 1,
    "Handiwork": 1,
+   "Gathering": 1,
    "Mining": 1,
    "Transporting": 1
   },
@@ -65,8 +65,8 @@
    "Neutral"
   ],
   "work": {
-   "Farming": 1,
-   "Gathering": 1
+   "Gathering": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Egg Layer",
@@ -92,11 +92,11 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 1,
+   "Planting": 1,
    "Handiwork": 1,
+   "Gathering": 1,
    "Lumbering": 1,
-   "Medicine Production": 1,
-   "Planting": 1
+   "Medicine Production": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Lifmunk Recoil",
@@ -122,9 +122,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 1,
    "Handiwork": 1,
-   "Transporting": 1,
-   "Watering": 1
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Surfing Slam",
@@ -151,10 +151,10 @@
    "Water"
   ],
   "work": {
-   "Handiwork": 1,
    "Kindling": 2,
-   "Transporting": 1,
-   "Watering": 2
+   "Watering": 2,
+   "Handiwork": 1,
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Fire Tackle",
@@ -180,8 +180,8 @@
    "Neutral"
   ],
   "work": {
-   "Farming": 1,
-   "Gathering": 1
+   "Gathering": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Dig Here!",
@@ -207,8 +207,8 @@
    "Water"
   ],
   "work": {
-   "Transporting": 1,
-   "Watering": 1
+   "Watering": 1,
+   "Transporting": 1
   },
   "size": "Medium",
   "partnerSkill": "Zephyr Glider",
@@ -235,9 +235,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 1,
    "Generating Electricity": 2,
-   "Transporting": 1,
-   "Watering": 1
+   "Transporting": 1
   },
   "size": "Medium",
   "partnerSkill": "Jolt Glider",
@@ -263,8 +263,8 @@
    "Neutral"
   ],
   "work": {
-   "Farming": 2,
-   "Gathering": 1
+   "Gathering": 1,
+   "Farming": 2
   },
   "size": "Extra Small",
   "partnerSkill": "Fluffy Wool",
@@ -290,10 +290,10 @@
    "Water"
   ],
   "work": {
-   "Gathering": 1,
+   "Watering": 1,
    "Handiwork": 1,
-   "Transporting": 1,
-   "Watering": 1
+   "Gathering": 1,
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Leap Stance",
@@ -320,10 +320,10 @@
    "Water"
   ],
   "work": {
-   "Gathering": 1,
+   "Watering": 1,
    "Handiwork": 2,
-   "Transporting": 1,
-   "Watering": 1
+   "Gathering": 1,
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Shadow Stance",
@@ -350,8 +350,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 1,
    "Planting": 1,
+   "Gathering": 1,
    "Transporting": 1
   },
   "size": "Extra Small",
@@ -460,8 +460,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 1,
-   "Planting": 1
+   "Planting": 1,
+   "Gathering": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Happy Clover",
@@ -539,10 +539,10 @@
    "Dark"
   ],
   "work": {
-   "Farming": 1,
    "Handiwork": 1,
    "Mining": 1,
-   "Transporting": 1
+   "Transporting": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Caffeine Inoculation",
@@ -569,10 +569,10 @@
    "Water"
   ],
   "work": {
-   "Cooling": 1,
+   "Watering": 1,
    "Handiwork": 1,
-   "Transporting": 1,
-   "Watering": 1
+   "Cooling": 1,
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Pengullet Launcher",
@@ -599,10 +599,10 @@
    "Water"
   ],
   "work": {
+   "Watering": 1,
    "Generating Electricity": 2,
    "Handiwork": 1,
-   "Transporting": 1,
-   "Watering": 1
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Pengullet Lux Launcher",
@@ -629,11 +629,11 @@
    "Water"
   ],
   "work": {
-   "Cooling": 2,
+   "Watering": 2,
    "Handiwork": 2,
    "Mining": 3,
-   "Transporting": 3,
-   "Watering": 2
+   "Cooling": 2,
+   "Transporting": 3
   },
   "size": "Large",
   "partnerSkill": "Brave Sailor",
@@ -660,11 +660,11 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Generating Electricity": 3,
    "Handiwork": 2,
    "Mining": 3,
-   "Transporting": 3,
-   "Watering": 2
+   "Transporting": 3
   },
   "size": "Large",
   "partnerSkill": "Unyielding Storm Commander",
@@ -768,8 +768,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 4,
-   "Gathering": 2
+   "Gathering": 2,
+   "Cooling": 4
   },
   "size": "Extra Large",
   "partnerSkill": "King of Muscles",
@@ -795,8 +795,8 @@
    "Dark"
   ],
   "work": {
-   "Gathering": 1,
    "Handiwork": 1,
+   "Gathering": 1,
    "Transporting": 1
   },
   "size": "Extra Small",
@@ -823,10 +823,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 1,
-   "Handiwork": 1,
-   "Lumbering": 1,
    "Planting": 1,
+   "Handiwork": 1,
+   "Gathering": 1,
+   "Lumbering": 1,
    "Transporting": 1
   },
   "size": "Extra Small",
@@ -853,8 +853,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 1,
    "Kindling": 1,
+   "Handiwork": 1,
    "Lumbering": 1,
    "Transporting": 1
   },
@@ -908,10 +908,10 @@
    "Fire"
   ],
   "work": {
-   "Farming": 1,
-   "Handiwork": 1,
    "Kindling": 1,
-   "Transporting": 1
+   "Handiwork": 1,
+   "Transporting": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Magma Tears",
@@ -937,8 +937,8 @@
    "Fire"
   ],
   "work": {
-   "Farming": 1,
-   "Kindling": 1
+   "Kindling": 1,
+   "Farming": 1
   },
   "size": "Small",
   "partnerSkill": "Tiny Spark",
@@ -964,8 +964,8 @@
    "Dark"
   ],
   "work": {
-   "Farming": 1,
-   "Gathering": 1
+   "Gathering": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Gold Digger",
@@ -1097,9 +1097,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 1,
    "Gathering": 1,
-   "Transporting": 2,
-   "Watering": 1
+   "Transporting": 2
   },
   "size": "Extra Small",
   "partnerSkill": "Fried Squid",
@@ -1126,9 +1126,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 1,
    "Gathering": 1,
-   "Transporting": 2,
-   "Watering": 1
+   "Transporting": 2
   },
   "size": "Extra Small",
   "partnerSkill": "Fried Killamari",
@@ -1260,8 +1260,8 @@
    "Grass"
   ],
   "work": {
-   "Farming": 1,
-   "Planting": 2
+   "Planting": 2,
+   "Farming": 1
   },
   "size": "Medium",
   "partnerSkill": "Berry Picker",
@@ -1287,8 +1287,8 @@
    "Dark"
   ],
   "work": {
-   "Farming": 1,
-   "Planting": 2
+   "Planting": 2,
+   "Farming": 1
   },
   "size": "Small",
   "partnerSkill": "Venom Picker",
@@ -1314,8 +1314,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 1,
-   "Gathering": 1
+   "Gathering": 1,
+   "Cooling": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Fluffy",
@@ -1341,8 +1341,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 3,
-   "Gathering": 2
+   "Gathering": 2,
+   "Cooling": 3
   },
   "size": "Large",
   "partnerSkill": "King of Fluff",
@@ -1368,9 +1368,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Mining": 1,
-   "Transporting": 1,
-   "Watering": 2
+   "Transporting": 1
   },
   "size": "Medium",
   "partnerSkill": "Spikey Carrier",
@@ -1397,9 +1397,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Mining": 3,
-   "Transporting": 1,
-   "Watering": 2
+   "Transporting": 1
   },
   "size": "Medium",
   "partnerSkill": "Shiny Hauler",
@@ -1425,8 +1425,8 @@
    "Ground"
   ],
   "work": {
-   "Gathering": 1,
    "Handiwork": 1,
+   "Gathering": 1,
    "Transporting": 2
   },
   "size": "Extra Small",
@@ -1453,9 +1453,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 2,
-   "Gathering": 2,
    "Handiwork": 3,
+   "Gathering": 2,
+   "Cooling": 2,
    "Transporting": 3
   },
   "size": "Extra Small",
@@ -1614,10 +1614,10 @@
    "Electric"
   ],
   "work": {
-   "Farming": 1,
    "Generating Electricity": 1,
    "Handiwork": 1,
-   "Transporting": 1
+   "Transporting": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Static Electricity",
@@ -1643,8 +1643,8 @@
    "Water"
   ],
   "work": {
-   "Farming": 1,
-   "Watering": 1
+   "Watering": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Aqua Spout",
@@ -1670,8 +1670,8 @@
    "Fire"
   ],
   "work": {
-   "Farming": 1,
-   "Kindling": 1
+   "Kindling": 1,
+   "Farming": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Lava Spout",
@@ -1697,8 +1697,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 1,
    "Handiwork": 1,
+   "Gathering": 1,
    "Transporting": 1
   },
   "size": "Extra Small",
@@ -1725,9 +1725,9 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 2,
-   "Handiwork": 2,
    "Planting": 2,
+   "Handiwork": 2,
+   "Gathering": 2,
    "Transporting": 1
   },
   "size": "Extra Small",
@@ -1754,9 +1754,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Handiwork": 1,
-   "Transporting": 1,
-   "Watering": 2
+   "Transporting": 1
   },
   "size": "Small",
   "partnerSkill": "Jelliette Drop",
@@ -1783,10 +1783,10 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Handiwork": 1,
    "Medicine Production": 1,
-   "Transporting": 1,
-   "Watering": 2
+   "Transporting": 1
   },
   "size": "Small",
   "partnerSkill": "Jellroy Drop",
@@ -1812,9 +1812,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 1,
    "Handiwork": 2,
-   "Transporting": 1,
-   "Watering": 1
+   "Transporting": 1
   },
   "size": "Extra Small",
   "partnerSkill": "Magical Twin Powers",
@@ -1841,9 +1841,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Handiwork": 2,
-   "Transporting": 2,
-   "Watering": 2
+   "Transporting": 2
   },
   "size": "Small",
   "partnerSkill": "Sticky Princess",
@@ -1870,9 +1870,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Handiwork": 2,
-   "Transporting": 2,
-   "Watering": 2
+   "Transporting": 2
   },
   "size": "Small",
   "partnerSkill": "Cephalo-Princess",
@@ -2060,8 +2060,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 6,
-   "Lumbering": 3
+   "Lumbering": 3,
+   "Cooling": 6
   },
   "size": "Medium",
   "partnerSkill": "Frigid Deity",
@@ -2087,9 +2087,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Handiwork": 2,
-   "Transporting": 1,
-   "Watering": 2
+   "Transporting": 1
   },
   "size": "Small",
   "partnerSkill": "Angry Shark",
@@ -2115,8 +2115,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 2,
    "Kindling": 2,
+   "Handiwork": 2,
    "Transporting": 1
   },
   "size": "Small",
@@ -2169,8 +2169,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 4,
-   "Handiwork": 4
+   "Handiwork": 4,
+   "Cooling": 4
   },
   "size": "Medium",
   "partnerSkill": "Frozen Gleam Strike",
@@ -2196,8 +2196,8 @@
    "Dark"
   ],
   "work": {
-   "Farming": 1,
-   "Lumbering": 2
+   "Lumbering": 2,
+   "Farming": 1
   },
   "size": "Medium",
   "partnerSkill": "Eerie Nightstreaker",
@@ -2277,10 +2277,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 2,
-   "Handiwork": 2,
-   "Medicine Production": 2,
    "Planting": 2,
+   "Handiwork": 2,
+   "Gathering": 2,
+   "Medicine Production": 2,
    "Transporting": 1
   },
   "size": "Small",
@@ -2307,9 +2307,9 @@
    "Grass"
   ],
   "work": {
+   "Planting": 2,
    "Gathering": 2,
-   "Medicine Production": 2,
-   "Planting": 2
+   "Medicine Production": 2
   },
   "size": "Medium",
   "partnerSkill": "Mysterious Scales",
@@ -2389,8 +2389,8 @@
    "Water"
   ],
   "work": {
-   "Lumbering": 3,
-   "Watering": 4
+   "Watering": 4,
+   "Lumbering": 3
   },
   "size": "Large",
   "partnerSkill": "Amicable Water Dragon",
@@ -2498,12 +2498,12 @@
    "Grass"
   ],
   "work": {
-   "Farming": 2,
-   "Gathering": 3,
-   "Handiwork": 3,
-   "Medicine Production": 3,
    "Planting": 3,
-   "Transporting": 2
+   "Handiwork": 3,
+   "Gathering": 3,
+   "Medicine Production": 3,
+   "Transporting": 2,
+   "Farming": 2
   },
   "size": "Medium",
   "partnerSkill": "Purification of Gaia",
@@ -2529,13 +2529,13 @@
    "Grass"
   ],
   "work": {
-   "Farming": 3,
-   "Gathering": 3,
+   "Planting": 2,
    "Handiwork": 2,
+   "Gathering": 3,
    "Lumbering": 2,
    "Medicine Production": 2,
-   "Planting": 2,
-   "Transporting": 2
+   "Transporting": 2,
+   "Farming": 3
   },
   "size": "Medium",
   "partnerSkill": "Worker Bee",
@@ -2561,11 +2561,11 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 4,
+   "Planting": 4,
    "Handiwork": 4,
+   "Gathering": 4,
    "Lumbering": 3,
-   "Medicine Production": 4,
-   "Planting": 4
+   "Medicine Production": 4
   },
   "size": "Large",
   "partnerSkill": "Queen Bee Command",
@@ -2592,8 +2592,8 @@
   ],
   "work": {
    "Handiwork": 3,
-   "Medicine Production": 3,
    "Mining": 2,
+   "Medicine Production": 3,
    "Transporting": 2
   },
   "size": "Large",
@@ -2646,8 +2646,8 @@
    "Dark"
   ],
   "work": {
-   "Gathering": 3,
    "Handiwork": 3,
+   "Gathering": 3,
    "Medicine Production": 2,
    "Transporting": 2
   },
@@ -2676,8 +2676,8 @@
    "Water"
   ],
   "work": {
-   "Cooling": 4,
-   "Watering": 3
+   "Watering": 3,
+   "Cooling": 4
   },
   "size": "Small",
   "partnerSkill": "Rider of the Snowy Mountain",
@@ -2704,8 +2704,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 4,
-   "Mining": 4
+   "Mining": 4,
+   "Cooling": 4
   },
   "size": "Small",
   "partnerSkill": "Snowy Mountain Slider",
@@ -2731,8 +2731,8 @@
    "Dark"
   ],
   "work": {
-   "Gathering": 1,
    "Handiwork": 2,
+   "Gathering": 1,
    "Transporting": 1
   },
   "size": "Small",
@@ -2759,9 +2759,9 @@
    "Fire"
   ],
   "work": {
-   "Gathering": 1,
-   "Handiwork": 2,
    "Kindling": 2,
+   "Handiwork": 2,
+   "Gathering": 1,
    "Transporting": 1
   },
   "size": "Small",
@@ -2844,8 +2844,8 @@
    "Water"
   ],
   "work": {
-   "Farming": 2,
-   "Watering": 3
+   "Watering": 3,
+   "Farming": 2
   },
   "size": "Medium",
   "partnerSkill": "Swift Swimmer",
@@ -2897,11 +2897,11 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
+   "Planting": 2,
    "Handiwork": 3,
+   "Gathering": 3,
    "Lumbering": 2,
    "Medicine Production": 1,
-   "Planting": 2,
    "Transporting": 2
   },
   "size": "Medium",
@@ -2929,8 +2929,8 @@
    "Ground"
   ],
   "work": {
-   "Gathering": 3,
    "Handiwork": 3,
+   "Gathering": 3,
    "Lumbering": 2,
    "Medicine Production": 2,
    "Transporting": 2
@@ -2959,10 +2959,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 2,
-   "Handiwork": 2,
-   "Medicine Production": 1,
    "Planting": 2,
+   "Handiwork": 2,
+   "Gathering": 2,
+   "Medicine Production": 1,
    "Transporting": 1
   },
   "size": "Extra Small",
@@ -2989,8 +2989,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 3,
    "Kindling": 3,
+   "Handiwork": 3,
    "Transporting": 2
   },
   "size": "Medium",
@@ -3018,8 +3018,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 4,
    "Kindling": 4,
+   "Handiwork": 4,
    "Transporting": 2
   },
   "size": "Medium",
@@ -3075,8 +3075,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 3,
    "Kindling": 3,
+   "Handiwork": 3,
    "Medicine Production": 3,
    "Transporting": 2
   },
@@ -3158,10 +3158,10 @@
    "Grass"
   ],
   "work": {
+   "Planting": 3,
    "Gathering": 2,
    "Lumbering": 3,
    "Mining": 2,
-   "Planting": 3,
    "Transporting": 3
   },
   "size": "Large",
@@ -3188,9 +3188,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
    "Lumbering": 3,
    "Mining": 3,
+   "Cooling": 5,
    "Transporting": 3
   },
   "size": "Large",
@@ -3217,8 +3217,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 2,
    "Handiwork": 4,
+   "Gathering": 2,
    "Transporting": 2
   },
   "size": "Medium",
@@ -3299,8 +3299,8 @@
    "Grass"
   ],
   "work": {
-   "Lumbering": 3,
-   "Planting": 3
+   "Planting": 3,
+   "Lumbering": 3
   },
   "size": "Large",
   "partnerSkill": "Fragrant Dragon",
@@ -3354,9 +3354,9 @@
    "Fire"
   ],
   "work": {
-   "Gathering": 1,
-   "Handiwork": 2,
    "Kindling": 2,
+   "Handiwork": 2,
+   "Gathering": 1,
    "Lumbering": 3,
    "Transporting": 2
   },
@@ -3385,9 +3385,9 @@
    "Fire"
   ],
   "work": {
-   "Gathering": 1,
-   "Handiwork": 2,
    "Kindling": 2,
+   "Handiwork": 2,
+   "Gathering": 1,
    "Lumbering": 5,
    "Transporting": 2
   },
@@ -3416,9 +3416,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 2,
    "Cooling": 3,
-   "Transporting": 1,
-   "Watering": 2
+   "Transporting": 1
   },
   "size": "Small",
   "partnerSkill": "Icy Maw",
@@ -3445,9 +3445,9 @@
    "Ground"
   ],
   "work": {
+   "Planting": 4,
    "Lumbering": 4,
-   "Mining": 4,
-   "Planting": 4
+   "Mining": 4
   },
   "size": "Extra Large",
   "partnerSkill": "Gaia Crusher",
@@ -3474,9 +3474,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
    "Lumbering": 5,
-   "Mining": 4
+   "Mining": 4,
+   "Cooling": 5
   },
   "size": "Extra Large",
   "partnerSkill": "Ice Crusher",
@@ -3502,8 +3502,8 @@
    "Water"
   ],
   "work": {
-   "Transporting": 1,
-   "Watering": 2
+   "Watering": 2,
+   "Transporting": 1
   },
   "size": "Small",
   "partnerSkill": "Echo Chamber",
@@ -3531,8 +3531,8 @@
   ],
   "work": {
    "Kindling": 2,
-   "Transporting": 1,
-   "Watering": 2
+   "Watering": 2,
+   "Transporting": 1
   },
   "size": "Small",
   "partnerSkill": "Ember Chamber",
@@ -3558,10 +3558,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
-   "Handiwork": 3,
-   "Medicine Production": 4,
    "Planting": 4,
+   "Handiwork": 3,
+   "Gathering": 3,
+   "Medicine Production": 4,
    "Transporting": 2
   },
   "size": "Medium",
@@ -3589,9 +3589,9 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
-   "Handiwork": 3,
    "Kindling": 4,
+   "Handiwork": 3,
+   "Gathering": 3,
    "Medicine Production": 4,
    "Transporting": 2
   },
@@ -3619,9 +3619,9 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
-   "Handiwork": 3,
    "Planting": 3,
+   "Handiwork": 3,
+   "Gathering": 3,
    "Transporting": 2
   },
   "size": "Medium",
@@ -3649,8 +3649,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 2,
    "Kindling": 3,
+   "Handiwork": 2,
    "Mining": 3,
    "Transporting": 2
   },
@@ -3820,8 +3820,8 @@
    "Water"
   ],
   "work": {
-   "Transporting": 3,
-   "Watering": 3
+   "Watering": 3,
+   "Transporting": 3
   },
   "size": "Extra Large",
   "partnerSkill": "Hungry Missile",
@@ -3902,8 +3902,8 @@
    "Electric"
   ],
   "work": {
-   "Gathering": 2,
    "Generating Electricity": 4,
+   "Gathering": 2,
    "Transporting": 5
   },
   "size": "Large",
@@ -3930,8 +3930,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
    "Gathering": 2,
+   "Cooling": 5,
    "Transporting": 5
   },
   "size": "Large",
@@ -3959,8 +3959,8 @@
    "Water"
   ],
   "work": {
-   "Transporting": 2,
-   "Watering": 5
+   "Watering": 5,
+   "Transporting": 2
   },
   "size": "Medium",
   "partnerSkill": "Master Night Angler",
@@ -3988,8 +3988,8 @@
   ],
   "work": {
    "Kindling": 5,
-   "Transporting": 2,
-   "Watering": 5
+   "Watering": 5,
+   "Transporting": 2
   },
   "size": "Medium",
   "partnerSkill": "Flame Lantern",
@@ -4122,8 +4122,8 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
    "Planting": 3,
+   "Gathering": 3,
    "Transporting": 1
   },
   "size": "Small",
@@ -4151,8 +4151,8 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
    "Planting": 3,
+   "Gathering": 3,
    "Transporting": 1
   },
   "size": "Small",
@@ -4179,8 +4179,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 3,
-   "Lumbering": 3
+   "Lumbering": 3,
+   "Cooling": 3
   },
   "size": "Medium",
   "partnerSkill": "Cool Body",
@@ -4206,9 +4206,9 @@
    "Grass"
   ],
   "work": {
+   "Planting": 3,
    "Handiwork": 2,
    "Lumbering": 4,
-   "Planting": 3,
    "Transporting": 4
   },
   "size": "Large",
@@ -4265,8 +4265,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 2,
-   "Gathering": 1
+   "Gathering": 1,
+   "Cooling": 2
   },
   "size": "Medium",
   "partnerSkill": "Wriggling Weasel",
@@ -4293,8 +4293,8 @@
    "Fire"
   ],
   "work": {
-   "Gathering": 3,
-   "Kindling": 4
+   "Kindling": 4,
+   "Gathering": 3
   },
   "size": "Medium",
   "partnerSkill": "Sparkling Weasel",
@@ -4376,8 +4376,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
-   "Mining": 5
+   "Mining": 5,
+   "Cooling": 5
   },
   "size": "Large",
   "partnerSkill": "Ice Overload",
@@ -4403,9 +4403,9 @@
    "Grass"
   ],
   "work": {
+   "Planting": 4,
    "Gathering": 4,
-   "Mining": 5,
-   "Planting": 4
+   "Mining": 5
   },
   "size": "Medium",
   "partnerSkill": "Samba Step",
@@ -4511,10 +4511,10 @@
    "Water"
   ],
   "work": {
-   "Farming": 1,
+   "Watering": 2,
    "Mining": 2,
    "Transporting": 1,
-   "Watering": 2
+   "Farming": 1
   },
   "size": "Medium",
   "partnerSkill": "Soil Improver",
@@ -4541,10 +4541,10 @@
    "Water"
   ],
   "work": {
-   "Farming": 4,
+   "Watering": 2,
    "Mining": 2,
    "Transporting": 1,
-   "Watering": 2
+   "Farming": 4
   },
   "size": "Medium",
   "partnerSkill": "Golden Harvest",
@@ -4571,9 +4571,9 @@
    "Ground"
   ],
   "work": {
+   "Planting": 5,
    "Gathering": 5,
-   "Mining": 3,
-   "Planting": 5
+   "Mining": 3
   },
   "size": "Extra Large",
   "partnerSkill": "Balmy Weather",
@@ -4707,9 +4707,9 @@
    "Ground"
   ],
   "work": {
+   "Planting": 3,
    "Handiwork": 3,
    "Lumbering": 4,
-   "Planting": 3,
    "Transporting": 5
   },
   "size": "Large",
@@ -4764,8 +4764,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 4,
-   "Gathering": 2
+   "Gathering": 2,
+   "Cooling": 4
   },
   "size": "Medium",
   "partnerSkill": "Peacock Pounce",
@@ -4792,8 +4792,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 5,
    "Kindling": 4,
+   "Handiwork": 5,
    "Medicine Production": 3,
    "Transporting": 2
   },
@@ -4821,9 +4821,9 @@
    "Ice"
   ],
   "work": {
+   "Medicine Production": 3,
    "Cooling": 3,
-   "Farming": 3,
-   "Medicine Production": 3
+   "Farming": 3
   },
   "size": "Large",
   "partnerSkill": "Silk Maker",
@@ -4849,8 +4849,8 @@
    "Neutral"
   ],
   "work": {
-   "Farming": 4,
-   "Medicine Production": 3
+   "Medicine Production": 3,
+   "Farming": 4
   },
   "size": "Large",
   "partnerSkill": "Gilded Shroud",
@@ -4903,11 +4903,11 @@
    "Grass"
   ],
   "work": {
-   "Farming": 3,
-   "Gathering": 3,
+   "Planting": 3,
    "Handiwork": 2,
+   "Gathering": 3,
    "Lumbering": 2,
-   "Planting": 3
+   "Farming": 3
   },
   "size": "Small",
   "partnerSkill": "Rampant Spores",
@@ -4934,10 +4934,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 3,
+   "Planting": 3,
    "Handiwork": 3,
-   "Lumbering": 2,
-   "Planting": 3
+   "Gathering": 3,
+   "Lumbering": 2
   },
   "size": "Small",
   "partnerSkill": "Roiling Spores",
@@ -4963,9 +4963,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
    "Handiwork": 5,
    "Medicine Production": 4,
+   "Cooling": 5,
    "Transporting": 2
   },
   "size": "Small",
@@ -5153,8 +5153,8 @@
    "Dragon"
   ],
   "work": {
-   "Gathering": 3,
    "Handiwork": 2,
+   "Gathering": 3,
    "Mining": 4,
    "Transporting": 5
   },
@@ -5183,10 +5183,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 4,
-   "Handiwork": 2,
-   "Mining": 3,
    "Planting": 5,
+   "Handiwork": 2,
+   "Gathering": 4,
+   "Mining": 3,
    "Transporting": 4
   },
   "size": "Large",
@@ -5213,10 +5213,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 2,
+   "Planting": 3,
    "Handiwork": 3,
-   "Medicine Production": 3,
-   "Planting": 3
+   "Gathering": 2,
+   "Medicine Production": 3
   },
   "size": "Small",
   "partnerSkill": "Floral Boost",
@@ -5294,9 +5294,9 @@
    "Water"
   ],
   "work": {
+   "Watering": 4,
    "Gathering": 1,
-   "Lumbering": 4,
-   "Watering": 4
+   "Lumbering": 4
   },
   "size": "",
   "partnerSkill": "Fish Fillet",
@@ -5323,10 +5323,10 @@
    "Water"
   ],
   "work": {
-   "Gathering": 2,
    "Kindling": 3,
-   "Lumbering": 3,
-   "Watering": 2
+   "Watering": 2,
+   "Gathering": 2,
+   "Lumbering": 3
   },
   "size": "",
   "partnerSkill": "Seared Fish Fillet",
@@ -5381,8 +5381,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
-   "Mining": 5
+   "Mining": 5,
+   "Cooling": 5
   },
   "size": "Large",
   "partnerSkill": "Ice-Loving Beast",
@@ -5486,8 +5486,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 6,
-   "Mining": 5
+   "Mining": 5,
+   "Cooling": 6
   },
   "size": "Medium",
   "partnerSkill": "Power Crystal",
@@ -5513,9 +5513,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 4,
    "Handiwork": 3,
    "Lumbering": 4,
+   "Cooling": 4,
    "Transporting": 4
   },
   "size": "Large",
@@ -5571,9 +5571,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 3,
    "Handiwork": 2,
    "Mining": 3,
+   "Cooling": 3,
    "Transporting": 2
   },
   "size": "Small",
@@ -5600,9 +5600,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 5,
    "Handiwork": 3,
    "Lumbering": 5,
+   "Cooling": 5,
    "Transporting": 6
   },
   "size": "Large",
@@ -5629,9 +5629,9 @@
    "Grass"
   ],
   "work": {
+   "Planting": 3,
    "Handiwork": 3,
    "Lumbering": 5,
-   "Planting": 3,
    "Transporting": 6
   },
   "size": "Large",
@@ -5659,11 +5659,11 @@
    "Fire"
   ],
   "work": {
-   "Farming": 2,
-   "Gathering": 2,
-   "Handiwork": 3,
    "Kindling": 3,
-   "Mining": 3
+   "Handiwork": 3,
+   "Gathering": 2,
+   "Mining": 3,
+   "Farming": 2
   },
   "size": "Medium",
   "partnerSkill": "Grave Robber",
@@ -5689,9 +5689,9 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 4,
-   "Handiwork": 4,
    "Planting": 6,
+   "Handiwork": 4,
+   "Gathering": 4,
    "Transporting": 2
   },
   "size": "Medium",
@@ -5774,10 +5774,10 @@
    "Ground"
   ],
   "work": {
+   "Planting": 3,
    "Gathering": 3,
    "Lumbering": 5,
    "Mining": 6,
-   "Planting": 3,
    "Transporting": 6
   },
   "size": "Extra Large",
@@ -5805,10 +5805,10 @@
    "Ground"
   ],
   "work": {
+   "Planting": 3,
    "Gathering": 3,
    "Lumbering": 5,
    "Mining": 6,
-   "Planting": 3,
    "Transporting": 6
   },
   "size": "Extra Large",
@@ -5921,8 +5921,8 @@
    "Ground"
   ],
   "work": {
-   "Gathering": 3,
    "Generating Electricity": 3,
+   "Gathering": 3,
    "Lumbering": 4,
    "Medicine Production": 2
   },
@@ -6002,8 +6002,8 @@
    "Dark"
   ],
   "work": {
-   "Gathering": 4,
    "Handiwork": 4,
+   "Gathering": 4,
    "Lumbering": 2,
    "Transporting": 3
   },
@@ -6112,10 +6112,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 2,
-   "Handiwork": 1,
-   "Medicine Production": 3,
    "Planting": 3,
+   "Handiwork": 1,
+   "Gathering": 2,
+   "Medicine Production": 3,
    "Transporting": 1
   },
   "size": "Small",
@@ -6169,8 +6169,8 @@
    "Grass"
   ],
   "work": {
-   "Handiwork": 4,
    "Planting": 3,
+   "Handiwork": 4,
    "Transporting": 2
   },
   "size": "Small",
@@ -6224,8 +6224,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 2,
-   "Gathering": 2
+   "Gathering": 2,
+   "Cooling": 2
   },
   "size": "Small",
   "partnerSkill": "Cryo Instincts",
@@ -6278,8 +6278,8 @@
    "Water"
   ],
   "work": {
-   "Cooling": 6,
-   "Watering": 5
+   "Watering": 5,
+   "Cooling": 6
   },
   "size": "Extra Large",
   "partnerSkill": "Chilled Whale Cruiser",
@@ -6306,8 +6306,8 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 6,
-   "Kindling": 5
+   "Kindling": 5,
+   "Cooling": 6
   },
   "size": "Extra Large",
   "partnerSkill": "Cozy Whale Cruiser",
@@ -6333,10 +6333,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 5,
-   "Handiwork": 5,
-   "Lumbering": 3,
    "Planting": 4,
+   "Handiwork": 5,
+   "Gathering": 5,
+   "Lumbering": 3,
    "Transporting": 3
   },
   "size": "Medium",
@@ -6418,8 +6418,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 3,
    "Handiwork": 4,
+   "Gathering": 3,
    "Lumbering": 3,
    "Medicine Production": 2,
    "Transporting": 3
@@ -6771,8 +6771,8 @@
    "Ground"
   ],
   "work": {
-   "Gathering": 4,
    "Handiwork": 3,
+   "Gathering": 4,
    "Mining": 2,
    "Transporting": 1
   },
@@ -6908,8 +6908,8 @@
    "Water"
   ],
   "work": {
-   "Generating Electricity": 6,
-   "Watering": 4
+   "Watering": 4,
+   "Generating Electricity": 6
   },
   "size": "Medium",
   "partnerSkill": "Shocking Fish",
@@ -6935,8 +6935,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 5,
-   "Handiwork": 6
+   "Handiwork": 6,
+   "Gathering": 5
   },
   "size": "Medium",
   "partnerSkill": "Long-Sleeved Hurray",
@@ -7017,8 +7017,8 @@
    "Electric"
   ],
   "work": {
-   "Gathering": 3,
    "Generating Electricity": 6,
+   "Gathering": 3,
    "Transporting": 3
   },
   "size": "Medium",
@@ -7045,8 +7045,8 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 5,
-   "Planting": 5
+   "Planting": 5,
+   "Gathering": 5
   },
   "size": "Medium",
   "partnerSkill": "Flower Dance",
@@ -7072,8 +7072,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 6,
    "Kindling": 7,
+   "Handiwork": 6,
    "Transporting": 2
   },
   "size": "Medium",
@@ -7101,8 +7101,8 @@
    "Water"
   ],
   "work": {
-   "Planting": 7,
-   "Watering": 5
+   "Watering": 5,
+   "Planting": 7
   },
   "size": "Large",
   "partnerSkill": "Glorious Mist",
@@ -7128,8 +7128,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 5,
    "Kindling": 7,
+   "Handiwork": 5,
    "Medicine Production": 4,
    "Transporting": 2
   },
@@ -7184,8 +7184,8 @@
    "Dark"
   ],
   "work": {
-   "Gathering": 6,
    "Handiwork": 6,
+   "Gathering": 6,
    "Medicine Production": 5,
    "Transporting": 2
   },
@@ -7213,10 +7213,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 4,
+   "Planting": 6,
    "Handiwork": 4,
-   "Medicine Production": 6,
-   "Planting": 6
+   "Gathering": 4,
+   "Medicine Production": 6
   },
   "size": "Medium",
   "partnerSkill": "Charming Spore",
@@ -7243,8 +7243,8 @@
    "Fire"
   ],
   "work": {
-   "Handiwork": 4,
    "Kindling": 4,
+   "Handiwork": 4,
    "Medicine Production": 4
   },
   "size": "Medium",
@@ -7300,8 +7300,8 @@
    "Neutral"
   ],
   "work": {
-   "Gathering": 4,
    "Handiwork": 8,
+   "Gathering": 4,
    "Transporting": 2
   },
   "size": "Medium",
@@ -7328,9 +7328,9 @@
    "Fire"
   ],
   "work": {
-   "Gathering": 5,
-   "Handiwork": 6,
    "Kindling": 8,
+   "Handiwork": 6,
+   "Gathering": 5,
    "Transporting": 5
   },
   "size": "Large",
@@ -7413,10 +7413,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 6,
+   "Planting": 7,
    "Handiwork": 5,
-   "Medicine Production": 5,
-   "Planting": 7
+   "Gathering": 6,
+   "Medicine Production": 5
   },
   "size": "Large",
   "partnerSkill": "Harvest Goddess",
@@ -7442,8 +7442,8 @@
    "Dark"
   ],
   "work": {
-   "Gathering": 6,
    "Handiwork": 5,
+   "Gathering": 6,
    "Medicine Production": 7
   },
   "size": "Large",
@@ -7526,8 +7526,8 @@
    "Water"
   ],
   "work": {
-   "Transporting": 5,
-   "Watering": 6
+   "Watering": 6,
+   "Transporting": 5
   },
   "size": "Large",
   "partnerSkill": "Tidal Predator",
@@ -7608,9 +7608,9 @@
    "Ice"
   ],
   "work": {
-   "Cooling": 8,
    "Lumbering": 6,
-   "Mining": 5
+   "Mining": 5,
+   "Cooling": 8
   },
   "size": "Medium",
   "partnerSkill": "Blizzard Crash",
@@ -7637,8 +7637,8 @@
    "Water"
   ],
   "work": {
-   "Gathering": 5,
-   "Watering": 8
+   "Watering": 8,
+   "Gathering": 5
   },
   "size": "",
   "partnerSkill": "Azure Sovreign",
@@ -7664,10 +7664,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 4,
-   "Handiwork": 6,
-   "Medicine Production": 8,
    "Planting": 6,
+   "Handiwork": 6,
+   "Gathering": 4,
+   "Medicine Production": 8,
    "Transporting": 2
   },
   "size": "Large",
@@ -7695,10 +7695,10 @@
    "Grass"
   ],
   "work": {
-   "Gathering": 5,
-   "Handiwork": 6,
-   "Medicine Production": 6,
    "Planting": 8,
+   "Handiwork": 6,
+   "Gathering": 5,
+   "Medicine Production": 6,
    "Transporting": 3
   },
   "size": "Medium",

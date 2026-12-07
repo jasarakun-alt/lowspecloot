@@ -1,0 +1,5212 @@
+[
+ {
+  "name": "Alligator",
+  "page": "Alligator",
+  "description": "A large semi-aquatic reptile with a powerful bite. Alligators are slow on land, but deadly in the water.",
+  "wildness": 0.9,
+  "intelligence": "None",
+  "minHandling": 9,
+  "combatPower": 120,
+  "moveSpeed": 2.8,
+  "bodySize": 1.5,
+  "healthScale": 1.2,
+  "marketValue": 350,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.48,
+  "predator": true,
+  "meat": 210,
+  "leather": {
+   "name": "Lizardskin",
+   "amount": 60
+  },
+  "carrying": 112,
+  "minTemp": -10,
+  "maxTemp": 60,
+  "lifespan": 40,
+  "maturityAge": 0.2222,
+  "dps": 4.9352,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Temperate Swamp",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Alpaca",
+  "page": "Alpaca",
+  "description": "A medium-sized ungulate closely related to the llama, the alpaca is usually raised for its remarkably soft and insulating wool. Alpacas have also been used as pack animals since they hauled cargo on the rugged mountain trails of ancient South America.",
+  "wildness": 0.25,
+  "intelligence": "None",
+  "minHandling": 2,
+  "combatPower": 65,
+  "moveSpeed": 4.1,
+  "bodySize": 1,
+  "healthScale": 1,
+  "marketValue": 350,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.44,
+  "predator": false,
+  "meat": 140,
+  "leather": {
+   "name": "Camelhide",
+   "amount": 40
+  },
+  "wool": {
+   "name": "Alpaca wool",
+   "amount": 45,
+   "days": 10
+  },
+  "carrying": 75,
+  "packCapacity": 35,
+  "minTemp": -20,
+  "maxTemp": 45,
+  "lifespan": 15,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.3188,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Alpha thrumbo",
+  "page": "Alpha thrumbo",
+  "description": "A gigantic, graceful creature of unknown origin. Alpha thrumbos are even rarer and more dangerous than the typical thrumbo. Their hide is nearly impossible to pierce and their razor-sharp horn is worth more than its weight in gold.   Alpha thrumbos are some of the longest-lived moving creatures in the known universe. Some tribes believe they remember and psychically pass on everything they ever ex",
+  "wildness": 0.99,
+  "intelligence": "Advanced",
+  "minHandling": 14,
+  "combatPower": 800,
+  "moveSpeed": 6,
+  "bodySize": 5,
+  "healthScale": 12,
+  "marketValue": 7000,
+  "diet": [
+   "Dendrovorous",
+   "Herbivorous"
+  ],
+  "hunger": 2.8,
+  "predator": false,
+  "meat": 700,
+  "leather": {
+   "name": "Thrumbomane",
+   "amount": 200
+  },
+  "carrying": 375,
+  "ridingSpeed": 2,
+  "minTemp": -65,
+  "maxTemp": 50,
+  "lifespan": 500,
+  "gestationDays": 20,
+  "maturityAge": 1.332,
+  "dps": 9.7092,
+  "armorSharp": 80,
+  "armorBlunt": 60,
+  "armorHeat": 30,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.1,
+  "tradeTags": [
+   "AnimalExotic"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Alphabeaver",
+  "page": "Alphabeaver",
+  "description": "A large beaver-like creature genetically engineered to harvest wood with machine-like efficiency. In the absence of specialized feed, these animals will enter a manic state that compels them to eat trees whole, and are likely to attack if disturbed.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 40,
+  "moveSpeed": 3.7,
+  "bodySize": 0.45,
+  "healthScale": 0.7,
+  "marketValue": 250,
+  "diet": [
+   "Dendrovorous"
+  ],
+  "hunger": 4.8,
+  "predator": false,
+  "meat": 63,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 24
+  },
+  "carrying": 34,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 8.5,
+  "maturityAge": 0.3333,
+  "dps": 2.3312,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.1,
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Arctic fox",
+  "page": "Arctic fox",
+  "description": "A small predator adapted for cold climates. It usually hunts small game like mice and voles, sometimes burrowing through a meter of snow to reach its prey.",
+  "wildness": 0.75,
+  "intelligence": "Intermediate",
+  "minHandling": 8,
+  "combatPower": 45,
+  "moveSpeed": 4.6,
+  "bodySize": 0.55,
+  "healthScale": 0.7,
+  "marketValue": 200,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.16,
+  "predator": true,
+  "meat": 77,
+  "leather": {
+   "name": "Foxfur",
+   "amount": 27
+  },
+  "carrying": 41,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "gestationDays": 10,
+  "maturityAge": 0.3333,
+  "dps": 2.5854,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Ice Sheet",
+   "Sea Ice",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Arctic wolf",
+  "page": "Arctic wolf",
+  "description": "An arctic variant of the old Earth wolf. As pack hunters, wolves have a complex social life and are fiercely intelligent.",
+  "wildness": 0.85,
+  "intelligence": "Advanced",
+  "minHandling": 9,
+  "combatPower": 75,
+  "moveSpeed": 5,
+  "bodySize": 0.85,
+  "healthScale": 0.99,
+  "marketValue": 350,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.29,
+  "predator": true,
+  "meat": 119,
+  "leather": {
+   "name": "Wolfskin",
+   "amount": 36
+  },
+  "carrying": 64,
+  "minTemp": -55,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.6332,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Ice Sheet",
+   "Sea Ice",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Armadillo",
+  "page": "Armadillo",
+  "description": "A small mammal with leathery armor all over its body. It is surprisingly quick for a creature with such stubby legs.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 50,
+  "moveSpeed": 4,
+  "bodySize": 0.4,
+  "healthScale": 0.5,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 56,
+  "leather": {
+   "name": "Armadillo leather",
+   "amount": 22
+  },
+  "carrying": 30,
+  "minTemp": -10,
+  "maxTemp": 55,
+  "lifespan": 14,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.86,
+  "armorSharp": 35,
+  "armorBlunt": 15,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Badger",
+  "page": "Badger",
+  "description": "A stocky omnivorous mammal. Badgers are surprisingly tough for their size.",
+  "wildness": 0.8,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 50,
+  "moveSpeed": 3.8,
+  "bodySize": 0.6,
+  "healthScale": 0.7,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": -35,
+  "maxTemp": 40,
+  "lifespan": 20,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.86,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.5,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Bison",
+  "page": "Bison",
+  "description": "A large plant eating mammal appearing in the savannah wilderness. Tamed are quite docile, but enraged are fast and dangerous.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 100,
+  "moveSpeed": 4.7,
+  "bodySize": 2.4,
+  "healthScale": 1.75,
+  "marketValue": 350,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 336,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 96
+  },
+  "wool": {
+   "name": "Bison wool",
+   "amount": 120,
+   "days": 15
+  },
+  "carrying": 180,
+  "packCapacity": 84,
+  "minTemp": -55,
+  "maxTemp": 45,
+  "lifespan": 15,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 3.1868,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Grassland",
+   "Temperate Forest"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Bluebird",
+  "page": "Bluebird",
+  "description": "A small songbird with vibrant blue plumage.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 25,
+  "moveSpeed": 3.1,
+  "bodySize": 0.15,
+  "healthScale": 0.1,
+  "marketValue": 30,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.13,
+  "predator": false,
+  "meat": 26,
+  "carrying": 11,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 4,
+  "maturityAge": 0.2,
+  "dps": 0.7998,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glacial Plain",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Bog hound",
+  "page": "Bog hound",
+  "description": "Descended from domesticated dogs, these canines have grown unaccustomed to human company. They're skilled scavengers, able to survive in extremely toxic environments. Bog hounds are harder to tame than their domesticated cousins, and much more dangerous.",
+  "wildness": 0.5,
+  "intelligence": "Intermediate",
+  "minHandling": 5,
+  "combatPower": 70,
+  "moveSpeed": 5,
+  "bodySize": 0.85,
+  "healthScale": 1,
+  "marketValue": 220,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.29,
+  "predator": true,
+  "meat": 119,
+  "leather": {
+   "name": "Dog leather",
+   "amount": 36
+  },
+  "carrying": 64,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.4968,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Scarlands"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Boomalope",
+  "page": "Boomalope",
+  "description": "Engineered for chemicals production, the boomalope grows a large sac of volatile chemicals on its back. Though it is weak and fragile for its size, other animals have learned to avoid it because of the huge explosion it produces when it dies. It can be milked to produce chemfuel - very carefully.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 80,
+  "moveSpeed": 3.4,
+  "bodySize": 2,
+  "healthScale": 0.65,
+  "marketValue": 350,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 280,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 80
+  },
+  "milk": {
+   "name": "Chemfuel",
+   "amount": 11,
+   "days": 1
+  },
+  "carrying": 150,
+  "minTemp": -15,
+  "maxTemp": 40,
+  "lifespan": 15,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.8706,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Glowforest",
+   "Grassland",
+   "Lava Field",
+   "Scarlands",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Boomrat",
+  "page": "Boomrat",
+  "description": "Either by deliberate genetic weaponization, or as an unusual defense mechanism, these rodent-like creatures create a powerful fire-starting explosion when killed.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 55,
+  "moveSpeed": 4.6,
+  "bodySize": 0.2,
+  "healthScale": 0.4,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.22,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -15,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 2.015,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Lava Field",
+   "Scarlands",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ]
+ },
+ {
+  "name": "Bullfrog",
+  "page": "Bullfrog",
+  "description": "A large frog known for its loud croak. Bullfrog legs are a delicacy on some planets.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 30,
+  "moveSpeed": 2.8,
+  "bodySize": 0.2,
+  "healthScale": 0.29,
+  "marketValue": 60,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.55,
+  "toxicResistance": 0,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Cold Bog",
+   "Glowforest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Capybara",
+  "page": "Capybara",
+  "description": "The largest natural rodent, the capybara is well-adapted for steaming jungle environments.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 45,
+  "moveSpeed": 3.9,
+  "bodySize": 0.75,
+  "healthScale": 0.7,
+  "marketValue": 150,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.36,
+  "predator": false,
+  "meat": 105,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 33
+  },
+  "carrying": 56,
+  "minTemp": -10,
+  "maxTemp": 50,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.6102,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glowforest",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ]
+ },
+ {
+  "name": "Caribou",
+  "page": "Caribou",
+  "description": "A large member of the deer family, well-adapted to life in cold climates. Caribou can be milked, but refuse to carry packs.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 110,
+  "moveSpeed": 5,
+  "bodySize": 1,
+  "healthScale": 2,
+  "marketValue": 300,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.44,
+  "predator": false,
+  "meat": 140,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 40
+  },
+  "milk": {
+   "name": "Milk",
+   "amount": 10,
+   "days": 2
+  },
+  "carrying": 75,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 18,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3,
+  "dps": 3.1,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Cassowary",
+  "page": "Cassowary",
+  "description": "A large flightless bird with brightly-colored feathers. While it looks beautiful, its kick is vicious. It's known for being quick to aggression when harmed by violence or confronted by incompetent animal tamers.",
+  "wildness": 0.8,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 60,
+  "moveSpeed": 4.6,
+  "bodySize": 0.6,
+  "healthScale": 0.8,
+  "marketValue": 200,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": -8,
+  "maxTemp": 50,
+  "lifespan": 45,
+  "maturityAge": 0.2222,
+  "dps": 2.7652,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Glowforest",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Cat",
+  "page": "Cat",
+  "description": "One of mankind's first pets, the cat is a small mammal which hunts vermin. Known for their aloofness, cats are nevertheless popular companions because of their independence, calm disposition, and fine, pettable fur.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 35,
+  "moveSpeed": 4.4,
+  "bodySize": 0.32,
+  "healthScale": 0.42,
+  "marketValue": 100,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.24,
+  "predator": true,
+  "meat": 45,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 20
+  },
+  "carrying": 24,
+  "minTemp": -25,
+  "maxTemp": 40,
+  "lifespan": 10,
+  "gestationDays": 10,
+  "maturityAge": 0.4,
+  "dps": 2.387,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalCommon",
+   "AnimalPet"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Chicken",
+  "page": "Chicken",
+  "description": "The most traditional farm bird, the chicken is raised for its eggs and meat. It grows very quickly and lays eggs very often.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 30,
+  "moveSpeed": 2.1,
+  "bodySize": 0.3,
+  "healthScale": 0.35,
+  "marketValue": 50,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.22,
+  "predator": false,
+  "meat": 42,
+  "carrying": 22,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 6,
+  "maturityAge": 0.2,
+  "dps": 0.9114,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Chinchilla",
+  "page": "Chinchilla",
+  "description": "A small, nimble rodent. Its fur is softer than just about anything in the universe, making it very valuable as a trade good.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 33,
+  "moveSpeed": 5,
+  "bodySize": 0.35,
+  "healthScale": 0.4,
+  "marketValue": 150,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.2,
+  "predator": false,
+  "meat": 49,
+  "leather": {
+   "name": "Chinchilla fur",
+   "amount": 21
+  },
+  "carrying": 26,
+  "minTemp": -15,
+  "maxTemp": 55,
+  "lifespan": 9,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.581,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glowforest",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Cobra",
+  "page": "Cobra",
+  "description": "A large predatory snake. Cobras can be highly aggressive if provoked, and their bite injects toxic venom into the victim.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 65,
+  "moveSpeed": 3.5,
+  "bodySize": 0.25,
+  "healthScale": 0.5,
+  "marketValue": 150,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.11,
+  "predator": true,
+  "meat": 36,
+  "leather": {
+   "name": "Lizardskin",
+   "amount": 18
+  },
+  "carrying": 19,
+  "minTemp": 0,
+  "maxTemp": 60,
+  "lifespan": 20,
+  "maturityAge": 0.5,
+  "dps": 3.72,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Glowforest",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "1.5.4104"
+ },
+ {
+  "name": "Colossus toad",
+  "page": "Colossus toad",
+  "description": "A massive frog bioengineered for industrial farms. While safe to eat, its thick skin secretes an unpleasant slime.",
+  "wildness": 0.25,
+  "intelligence": "Intermediate",
+  "minHandling": 2,
+  "combatPower": 60,
+  "moveSpeed": 3.2,
+  "bodySize": 0.8,
+  "healthScale": 0.8,
+  "marketValue": 220,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 112,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 34
+  },
+  "carrying": 60,
+  "minTemp": -10,
+  "maxTemp": 50,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 3.1,
+  "toxicResistance": 0,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glowforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Cougar",
+  "page": "Cougar",
+  "description": "One of the most dangerous big cats, cougars are solitary hunters with long, sharp teeth and claws. They stalk prey from hidden positions before pouncing. While humans are not their normal diet, they won't turn down a meal of vulnerable human meat.",
+  "wildness": 0.8,
+  "intelligence": "Advanced",
+  "minHandling": 8,
+  "combatPower": 120,
+  "moveSpeed": 5,
+  "bodySize": 1,
+  "healthScale": 1.3,
+  "marketValue": 400,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.32,
+  "predator": true,
+  "meat": 140,
+  "leather": {
+   "name": "Panthera fur",
+   "amount": 40
+  },
+  "carrying": 75,
+  "minTemp": -25,
+  "maxTemp": 40,
+  "lifespan": 13,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 4.6748,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Arid Shrubland",
+   "Boreal Forest",
+   "Cold Bog",
+   "Desert",
+   "Glacial Plain",
+   "Grassland",
+   "Lava Field",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Cow",
+  "page": "Cow",
+  "description": "A large domesticated ungulate, cows have been bred for millennia to produce huge amounts of milk, meat, and leather. They are exceptionally gentle creatures and will never seek revenge, no matter how many times they are harmed. Most of them are so adapted to farm life that they cannot survive in the wild.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 75,
+  "moveSpeed": 3.2,
+  "bodySize": 2.4,
+  "healthScale": 1.5,
+  "marketValue": 300,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 336,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 96
+  },
+  "milk": {
+   "name": "Milk",
+   "amount": 14,
+   "days": 1
+  },
+  "carrying": 180,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 22,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.3622,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Crow",
+  "page": "Crow",
+  "description": "Intelligent black birds with complex social structures. With a little patience, crows can be tamed to perform a number of fairly complex tasks.",
+  "wildness": 0.25,
+  "intelligence": "Intermediate",
+  "minHandling": 2,
+  "combatPower": 25,
+  "moveSpeed": 3.1,
+  "bodySize": 0.15,
+  "healthScale": 0.1,
+  "marketValue": 30,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.13,
+  "predator": false,
+  "meat": 26,
+  "carrying": 11,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 4,
+  "maturityAge": 0.2,
+  "dps": 0.8184,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Grassland",
+   "Scarlands",
+   "Temperate Forest"
+  ],
+  "tradeTags": [
+   "AnimalPet",
+   "AnimalCommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Deer",
+  "page": "Deer",
+  "description": "A medium-sized herding herbivore which prefers to live in mixed forests and plains. Deer are very quick.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 50,
+  "moveSpeed": 5.5,
+  "bodySize": 1.2,
+  "healthScale": 0.9,
+  "marketValue": 250,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 168,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 48
+  },
+  "carrying": 90,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 15,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.2506,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Donkey",
+  "page": "Donkey",
+  "description": "A small relative of the horse, domesticated in ancient times for farm work. Its goofy call is simultaneously annoying and endearing. When in a caravan, people can ride donkeys to increase the caravan's speed.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 80,
+  "moveSpeed": 5,
+  "bodySize": 1.4,
+  "healthScale": 1.45,
+  "marketValue": 320,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.52,
+  "predator": false,
+  "meat": 196,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 56
+  },
+  "carrying": 105,
+  "packCapacity": 49,
+  "ridingSpeed": 1.3,
+  "minTemp": -25,
+  "maxTemp": 45,
+  "lifespan": 24,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.5234,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Extreme Desert",
+   "Grassland",
+   "Lava Field",
+   "Temperate Forest"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFarm"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Dromedary",
+  "page": "Dromedary",
+  "description": "A large land mammal adapted to arid environments. Domesticated since ancient times, its wool and leather are both exceptionally good at insulating against the desert heat, and its milk is quite nourishing. It can be used as a pack animal and mount, but its bouncing gait makes it slower to ride than a horse. By storing water in its large humps and reclaiming moisture from its breath as it exhales, ",
+  "wildness": 0.25,
+  "intelligence": "None",
+  "minHandling": 2,
+  "combatPower": 90,
+  "moveSpeed": 4.3,
+  "bodySize": 2.1,
+  "healthScale": 1.6,
+  "marketValue": 300,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 294,
+  "leather": {
+   "name": "Camelhide",
+   "amount": 84
+  },
+  "milk": {
+   "name": "Milk",
+   "amount": 18,
+   "days": 2
+  },
+  "carrying": 157,
+  "packCapacity": 73.5,
+  "ridingSpeed": 1.3,
+  "minTemp": -22,
+  "maxTemp": 60,
+  "lifespan": 45,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.8706,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Extreme Desert"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Duck",
+  "page": "Duck",
+  "description": "A very common type of farm bird, also appearing in the wild, the duck is raised for its delicious meat. It grows quick but lays eggs quite rarely.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 30,
+  "moveSpeed": 2.1,
+  "bodySize": 0.3,
+  "healthScale": 0.35,
+  "marketValue": 60,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.28,
+  "predator": false,
+  "meat": 42,
+  "carrying": 22,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 6,
+  "maturityAge": 0.2,
+  "dps": 1.24,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Cold Bog",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Elephant",
+  "page": "Elephant",
+  "description": "The largest unmodified land animal. Elephants have a long trunk they use to manipulate objects, and sharp tusks they use to gore attackers. A dead elephant's valuable tusks can be recovered by butchering it. Intelligent creatures with complex social relationships, elephants can be used as pack animals or trained to carry out the most complex of tasks. They live a long time, and are known to rememb",
+  "wildness": 0.75,
+  "intelligence": "Advanced",
+  "minHandling": 8,
+  "combatPower": 260,
+  "moveSpeed": 4.8,
+  "bodySize": 4,
+  "healthScale": 3.6,
+  "marketValue": 600,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 2.57,
+  "predator": false,
+  "meat": 560,
+  "leather": {
+   "name": "Elephant leather",
+   "amount": 160
+  },
+  "carrying": 300,
+  "packCapacity": 140,
+  "ridingSpeed": 1.3,
+  "minTemp": -12,
+  "maxTemp": 50,
+  "lifespan": 50,
+  "gestationDays": 13.32,
+  "maturityAge": 0.666,
+  "dps": 5.8156,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Elk",
+  "page": "Elk",
+  "description": "A large member of the deer family, well-adapted to life in cold climates. Domesticated elk can be milked, but refuse to carry packs.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 110,
+  "moveSpeed": 5,
+  "bodySize": 2.1,
+  "healthScale": 1.9,
+  "marketValue": 300,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 294,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 84
+  },
+  "milk": {
+   "name": "Milk",
+   "amount": 11,
+   "days": 1
+  },
+  "carrying": 157,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 18,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 3.1,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Emu",
+  "page": "Emu",
+  "description": "A large flightless bird with beady eyes on its ugly face. With its bad attitude, it is the jerk of the natural world. Bother it, and it is guaranteed to seek revenge.",
+  "wildness": 0.95,
+  "intelligence": "None",
+  "minHandling": 10,
+  "combatPower": 70,
+  "moveSpeed": 5.5,
+  "bodySize": 0.6,
+  "healthScale": 0.9,
+  "marketValue": 200,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": -8,
+  "maxTemp": 50,
+  "lifespan": 45,
+  "maturityAge": 0.2222,
+  "dps": 3.1496,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 1,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Lava Field"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.3.3101"
+ },
+ {
+  "name": "Fennec fox",
+  "page": "Fennec fox",
+  "description": "A small fox originally from the northern part of Earth's Africa continent. It hunts small creatures and has very large ears for cooling itself in the heat.",
+  "wildness": 0.75,
+  "intelligence": "Intermediate",
+  "minHandling": 8,
+  "combatPower": 45,
+  "moveSpeed": 4.6,
+  "bodySize": 0.55,
+  "healthScale": 0.7,
+  "marketValue": 200,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.16,
+  "predator": true,
+  "meat": 77,
+  "leather": {
+   "name": "Foxfur",
+   "amount": 27
+  },
+  "carrying": 41,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "gestationDays": 10,
+  "maturityAge": 0.3333,
+  "dps": 2.5854,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Extreme Desert",
+   "Glowforest",
+   "Lava Field"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Flamingo",
+  "page": "Flamingo",
+  "description": "A wading bird known for their vibrant pink plumage. Their long legs are well adapted to shallow waters.",
+  "wildness": 0.45,
+  "intelligence": "None",
+  "minHandling": 4,
+  "combatPower": 40,
+  "moveSpeed": 3.4,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 120,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": 0,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "maturityAge": 0.2,
+  "dps": 2.0026,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Gazelle",
+  "page": "Gazelle",
+  "description": "A small, extremely quick antelope known for its amazingly long leap.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 40,
+  "moveSpeed": 6,
+  "bodySize": 0.7,
+  "healthScale": 0.7,
+  "marketValue": 150,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.24,
+  "predator": false,
+  "meat": 98,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 31
+  },
+  "carrying": 52,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 2.2444,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Lava Field",
+   "Temperate Forest"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Goat",
+  "page": "Goat",
+  "description": "Naturally curious about the world, goats are among the friendliest domesticated creature bred by mankind.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 45,
+  "moveSpeed": 3.9,
+  "bodySize": 0.75,
+  "healthScale": 0.7,
+  "marketValue": 200,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.36,
+  "predator": false,
+  "meat": 105,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 33
+  },
+  "milk": {
+   "name": "Milk",
+   "amount": 12,
+   "days": 3
+  },
+  "carrying": 56,
+  "minTemp": -20,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 5.61,
+  "maturityAge": 0.266,
+  "dps": 2.1638,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ]
+ },
+ {
+  "name": "Goose",
+  "page": "Goose",
+  "description": "A domesticated bird kept by humans as poultry for it's eggs and meat. Lays eggs very often, however they take a long time to hatch.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 35,
+  "moveSpeed": 2.3,
+  "bodySize": 0.6,
+  "healthScale": 0.4,
+  "marketValue": 90,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 26
+  },
+  "carrying": 45,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "maturityAge": 0.2,
+  "dps": 1.6368,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ]
+ },
+ {
+  "name": "Gorilla",
+  "page": "Gorilla",
+  "description": "A massive and intelligent great ape. While generally peaceful, gorillas are terrifying when enraged.",
+  "wildness": 0.6,
+  "intelligence": "Advanced",
+  "minHandling": 6,
+  "combatPower": 160,
+  "moveSpeed": 4.7,
+  "bodySize": 2,
+  "healthScale": 2,
+  "marketValue": 600,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 280,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 80
+  },
+  "carrying": 150,
+  "minTemp": -10,
+  "maxTemp": 50,
+  "lifespan": 40,
+  "gestationDays": 6.66,
+  "maturityAge": 0.266,
+  "dps": 4.96,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Greatwolf",
+  "page": "Greatwolf",
+  "description": "A genetically engineered canine modeled on long-extinct dire wolves. These fearsome predators were created as pets for the glitterworld elite. Wild greatwolves now populate many planets, due to their tendency to escape confinement.",
+  "wildness": 0.95,
+  "intelligence": "Advanced",
+  "minHandling": 10,
+  "combatPower": 95,
+  "moveSpeed": 5.5,
+  "bodySize": 1.5,
+  "healthScale": 1.5,
+  "marketValue": 500,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.64,
+  "predator": true,
+  "meat": 210,
+  "leather": {
+   "name": "Wolfskin",
+   "amount": 60
+  },
+  "carrying": 112,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 18,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.6332,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Grizzly bear",
+  "page": "Grizzly bear",
+  "description": "A huge omnivorous mammal adapted for cold climates. Bears' thick blubber and fur keeps them warm in winter. While their usual diet consists of fish, berries, honey, and scavenged meat, the grizzly is capable of using its massive strength and deadly claws to kill live prey. They are startlingly quick for such lumbering creatures.",
+  "wildness": 0.8,
+  "intelligence": "Advanced",
+  "minHandling": 8,
+  "combatPower": 200,
+  "moveSpeed": 4.6,
+  "bodySize": 2.15,
+  "healthScale": 2.5,
+  "marketValue": 700,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.56,
+  "predator": true,
+  "meat": 301,
+  "leather": {
+   "name": "Bearskin",
+   "amount": 86
+  },
+  "carrying": 161,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 22,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 5.3754,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Guinea pig",
+  "page": "Guinea pig",
+  "description": "Neither a pig or a creature from Guinea, these little rodents are bred to be a household pet and a delicious dinner.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 33,
+  "moveSpeed": 5,
+  "bodySize": 0.2,
+  "healthScale": 0.4,
+  "marketValue": 150,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Guinea pig fur",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -15,
+  "maxTemp": 55,
+  "lifespan": 4,
+  "gestationDays": 6.66,
+  "maturityAge": 0.2,
+  "dps": 1.581,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Cold Bog",
+   "Desert",
+   "Extreme Desert",
+   "Lava Field",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalPet"
+  ]
+ },
+ {
+  "name": "Hare",
+  "page": "Hare",
+  "description": "This small, solitary herbivore can swiftly hop away from danger.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 33,
+  "moveSpeed": 6,
+  "bodySize": 0.2,
+  "healthScale": 0.4,
+  "marketValue": 50,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.18,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.054,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Lava Field",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Hermit crab",
+  "page": "Hermit crab",
+  "description": "A small crustacean found along coastlines. Hermit crabs scavenge various shells to protect themselves.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 50,
+  "moveSpeed": 2,
+  "bodySize": 0.2,
+  "healthScale": 0.4,
+  "marketValue": 60,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.13,
+  "predator": false,
+  "meat": 31,
+  "carrying": 15,
+  "minTemp": 0,
+  "maxTemp": 60,
+  "lifespan": 60,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.984,
+  "armorSharp": 60,
+  "armorBlunt": 20,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Extreme Desert",
+   "Glowforest",
+   "Lava Field",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Heron",
+  "page": "Heron",
+  "description": "Long-legged and long-necked birds. They tend to live in marshy habitats.",
+  "wildness": 0.45,
+  "intelligence": "None",
+  "minHandling": 4,
+  "combatPower": 40,
+  "moveSpeed": 3.4,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 120,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": 0,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "maturityAge": 0.2,
+  "dps": 1.9096,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Hippo",
+  "page": "Hippo",
+  "description": "An enormous semi-aquatic mammal with short stocky legs. While it is a herbivore, it can attack with devastating force if provoked. Its powerful jaw can crush bone and armor.",
+  "wildness": 0.9,
+  "intelligence": "None",
+  "minHandling": 9,
+  "combatPower": 250,
+  "moveSpeed": 4.2,
+  "bodySize": 2.8,
+  "healthScale": 3.4,
+  "marketValue": 600,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 1.6,
+  "predator": false,
+  "meat": 392,
+  "leather": {
+   "name": "Hippo leather",
+   "amount": 112
+  },
+  "carrying": 210,
+  "minTemp": -8,
+  "maxTemp": 40,
+  "lifespan": 50,
+  "gestationDays": 13.32,
+  "maturityAge": 0.55,
+  "dps": 5.7226,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Arid Shrubland",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Hive queen",
+  "page": "Hive queen",
+  "description": "The birth mother of an insect megahive. Under suitable conditions, several distinct insect hives will merge together and produce a hive queen. The queen quickly grows in size, becoming trapped in her own burrow.",
+  "wildness": 0.99,
+  "intelligence": "Advanced",
+  "minHandling": 14,
+  "combatPower": 500,
+  "moveSpeed": 3.4,
+  "bodySize": 4.5,
+  "healthScale": 9.8,
+  "marketValue": 2000,
+  "diet": [
+   "Animal products",
+   "Omnivorous"
+  ],
+  "predator": false,
+  "meat": 630,
+  "carrying": 337,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 75,
+  "dps": 7.1548,
+  "armorSharp": 22,
+  "armorBlunt": 27,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 1,
+  "tradeTags": [
+   "AnimalInsect"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Horse",
+  "page": "Horse",
+  "description": "A large hoofed mammal with a short coat, a long mane, and a long tail. Horses have been domesticated since ancient times. When in a caravan, people can ride horses to increase the caravan's speed.",
+  "wildness": 0.35,
+  "intelligence": "None",
+  "minHandling": 3,
+  "combatPower": 100,
+  "moveSpeed": 5.8,
+  "bodySize": 2.4,
+  "healthScale": 1.75,
+  "marketValue": 550,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 336,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 96
+  },
+  "carrying": 180,
+  "packCapacity": 84,
+  "ridingSpeed": 1.6,
+  "minTemp": -35,
+  "maxTemp": 45,
+  "lifespan": 30,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.0212,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Boreal Forest",
+   "Grassland",
+   "Lava Field",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ]
+ },
+ {
+  "name": "Husky",
+  "page": "Husky",
+  "description": "A large, energetic dog with a thick fur coat for remaining comfortable in arctic environments.",
+  "wildness": 0,
+  "intelligence": "Advanced",
+  "minHandling": 0,
+  "combatPower": 75,
+  "moveSpeed": 5,
+  "bodySize": 0.86,
+  "healthScale": 1.05,
+  "marketValue": 250,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.8,
+  "predator": false,
+  "meat": 120,
+  "leather": {
+   "name": "Dog leather",
+   "amount": 36
+  },
+  "carrying": 64,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.1186,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalCommon",
+   "AnimalPet"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Ibex",
+  "page": "Ibex",
+  "description": "The wild ancestor of the domesticated goat. Ibexes live on marginal territory where most antelopes couldn't survive, eating lichens and sparse mountain plants. They're famous for dextrously hopping across bare cliff faces - and for their violent ramming attack.",
+  "wildness": 0.55,
+  "intelligence": "None",
+  "minHandling": 5,
+  "combatPower": 50,
+  "moveSpeed": 4.6,
+  "bodySize": 1,
+  "healthScale": 0.85,
+  "marketValue": 250,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 140,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 40
+  },
+  "carrying": 75,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 15,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 2.4614,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Iguana",
+  "page": "Iguana",
+  "description": "These large lizards normally feed on plant matter. However, when angered, their tough hide and sharp claws make them quite dangerous. Resting iguanas hold their heads high, giving them an amusing 'proud' look. But they're not proud; they're just trying to see predators so they don't get eaten.",
+  "wildness": 0.5,
+  "intelligence": "None",
+  "minHandling": 5,
+  "combatPower": 40,
+  "moveSpeed": 3,
+  "bodySize": 0.4,
+  "healthScale": 0.5,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 56,
+  "leather": {
+   "name": "Lizardskin",
+   "amount": 22
+  },
+  "carrying": 30,
+  "minTemp": 0,
+  "maxTemp": 60,
+  "lifespan": 12,
+  "maturityAge": 0.2222,
+  "dps": 2.449,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Extreme Desert",
+   "Glowforest",
+   "Lava Field"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Labrador retriever",
+  "page": "Labrador retriever",
+  "description": "A very versatile, medium-sized dog. Originally bred to retrieve birds shot on the hunt, the lab is also an excellent guard dog, play pal, and family friend.",
+  "wildness": 0,
+  "intelligence": "Advanced",
+  "minHandling": 0,
+  "combatPower": 70,
+  "moveSpeed": 5,
+  "bodySize": 0.75,
+  "healthScale": 1,
+  "marketValue": 250,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.64,
+  "predator": false,
+  "meat": 105,
+  "leather": {
+   "name": "Dog leather",
+   "amount": 33
+  },
+  "carrying": 56,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 2.9326,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalCommon",
+   "AnimalPet"
+  ]
+ },
+ {
+  "name": "Larva",
+  "page": "Larva",
+  "description": "The juvenile form of larger bioengineered insects. Larva maintain and expand hives using an acidic secretion. If provoked, they defend themselves by spewing sludge.",
+  "wildness": 0.2,
+  "intelligence": "Intermediate",
+  "minHandling": 2,
+  "combatPower": 25,
+  "moveSpeed": 2,
+  "bodySize": 0.2,
+  "healthScale": 0.25,
+  "marketValue": 35,
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "carrying": 15,
+  "minTemp": 0,
+  "maxTemp": 40,
+  "lifespan": 4,
+  "dps": 1.55,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalInsect"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Lava snail",
+  "page": "Lava snail",
+  "description": "A large slow-moving mollusk. Originating from the volcanic planet Nuchadus, lava snails were bred as farm animals. Their skin secretes a thick slime that protects them from extreme temperatures.",
+  "wildness": 0.25,
+  "intelligence": "None",
+  "minHandling": 2,
+  "combatPower": 55,
+  "moveSpeed": 0.85,
+  "bodySize": 0.9,
+  "healthScale": 0.8,
+  "marketValue": 180,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 126,
+  "carrying": 67,
+  "minTemp": 0,
+  "maxTemp": 70,
+  "lifespan": 22,
+  "gestationDays": 6.66,
+  "maturityAge": 0.2222,
+  "dps": 1.395,
+  "armorSharp": 55,
+  "armorBlunt": 25,
+  "armorHeat": 65,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Lava Field"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Locust",
+  "page": "Locust",
+  "description": "A bioengineered insect capable of flying short distances. Specialized chemical receptors allow locusts to effectively forage for food. While relatively weak on their own, swarms of locusts can be deadly.",
+  "wildness": 0.3,
+  "intelligence": "Intermediate",
+  "minHandling": 3,
+  "combatPower": 55,
+  "moveSpeed": 3,
+  "bodySize": 0.6,
+  "healthScale": 0.7,
+  "marketValue": 120,
+  "diet": [
+   "Animal products",
+   "Omnivorous"
+  ],
+  "hunger": 0.24,
+  "predator": false,
+  "meat": 84,
+  "carrying": 45,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 10,
+  "dps": 1.86,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalInsect"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Lynx",
+  "page": "Lynx",
+  "description": "A wildcat larger than a housecat, but smaller than a cougar. Lynxes survive on a diet of small birds and animals. Their very warm fur keeps them safe from the brutally cold temperatures of their frozen territories.",
+  "wildness": 0.8,
+  "intelligence": "Intermediate",
+  "minHandling": 8,
+  "combatPower": 80,
+  "moveSpeed": 5,
+  "bodySize": 0.6,
+  "healthScale": 0.8,
+  "marketValue": 250,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.19,
+  "predator": true,
+  "meat": 84,
+  "leather": {
+   "name": "Panthera fur",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.72,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.2,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Ice Sheet",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Macaw",
+  "page": "Macaw",
+  "description": "A parrot known for its intelligence and its brilliant plumage.",
+  "wildness": 0.25,
+  "intelligence": "Advanced",
+  "minHandling": 2,
+  "combatPower": 25,
+  "moveSpeed": 3.1,
+  "bodySize": 0.35,
+  "healthScale": 0.2,
+  "marketValue": 90,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.19,
+  "predator": false,
+  "meat": 49,
+  "carrying": 26,
+  "minTemp": -10,
+  "maxTemp": 50,
+  "lifespan": 50,
+  "maturityAge": 0.5,
+  "dps": 0.7998,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Mastodon",
+  "page": "Mastodon",
+  "description": "A massive elephant-like mammal. While briefly extinct, the mastodon now roams countless worlds due to its resilience to bitter cold. Its thick hide makes excellent cold-weather clothing. However, hunting the animal is a dangerous proposition even for skilled hunters.",
+  "wildness": 0.75,
+  "intelligence": "Advanced",
+  "minHandling": 8,
+  "combatPower": 330,
+  "moveSpeed": 4.7,
+  "bodySize": 4.5,
+  "healthScale": 4,
+  "marketValue": 740,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 2.88,
+  "predator": false,
+  "meat": 630,
+  "leather": {
+   "name": "Mastodon leather",
+   "amount": 180
+  },
+  "wool": {
+   "name": "Mastodon wool",
+   "amount": 200,
+   "days": 20
+  },
+  "carrying": 337,
+  "packCapacity": 157.5,
+  "ridingSpeed": 1.3,
+  "minTemp": -55,
+  "maxTemp": 40,
+  "lifespan": 50,
+  "gestationDays": 14,
+  "maturityAge": 0.666,
+  "dps": 6.3984,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Glacial Plain",
+   "Grassland"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Megascarab",
+  "page": "Megascarab",
+  "description": "A large, genetically-engineered beetle. Once the worker caste of an artificial ecosystem of insectoids designed to fight mechanoid invasions, it is now often seen without its deadlier insectoid cousins. Still, its size and hard shell make it dangerous when it attacks. A eusocial creature, it cannot reproduce individually.",
+  "wildness": 0.2,
+  "intelligence": "Intermediate",
+  "minHandling": 2,
+  "combatPower": 40,
+  "moveSpeed": 3.75,
+  "bodySize": 0.2,
+  "healthScale": 0.4,
+  "marketValue": 100,
+  "diet": [
+   "Animal products",
+   "Omnivorous"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "carrying": 15,
+  "minTemp": 0,
+  "maxTemp": 60,
+  "lifespan": 10,
+  "maturityAge": 0.4,
+  "dps": 1.55,
+  "armorSharp": 72,
+  "armorBlunt": 18,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalInsect"
+  ]
+ },
+ {
+  "name": "Megasloth",
+  "page": "Megasloth",
+  "description": "A giant, solitary herbivore with two giant claws for warding off threats. Long extinct after being wiped out by the natives of Earth's American continent, the megasloth was later brought back using advanced cloning and artificial gestators. Its thick hide is exceptionally strong and insulating, and makes a great leather for cold-weather clothing. It is peaceful if left alone, but will shred anyone",
+  "wildness": 0.97,
+  "intelligence": "Advanced",
+  "minHandling": 10,
+  "combatPower": 280,
+  "moveSpeed": 4.8,
+  "bodySize": 4,
+  "healthScale": 3.6,
+  "marketValue": 700,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 1.6,
+  "predator": false,
+  "meat": 560,
+  "leather": {
+   "name": "Heavy fur",
+   "amount": 160
+  },
+  "wool": {
+   "name": "Megasloth wool",
+   "amount": 200,
+   "days": 20
+  },
+  "carrying": 300,
+  "minTemp": -55,
+  "maxTemp": 40,
+  "lifespan": 20,
+  "gestationDays": 13.32,
+  "maturityAge": 0.6666,
+  "dps": 6.1256,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Arid Shrubland",
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Ice Sheet",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Megaspider",
+  "page": "Megaspider",
+  "description": "Not actually a spider, the megaspider is a genetically-engineered giant insectoid the size of a bear. Designed for heavy work and combat, its thick chitinous armor makes it hard to kill, while its long ripper-blades make it deadly at close quarters. It is, however, quite slow in open terrain.",
+  "wildness": 0.4,
+  "intelligence": "Advanced",
+  "minHandling": 4,
+  "combatPower": 150,
+  "moveSpeed": 3.6,
+  "bodySize": 1.2,
+  "healthScale": 2.5,
+  "marketValue": 500,
+  "diet": [
+   "Animal products",
+   "Omnivorous"
+  ],
+  "hunger": 0.56,
+  "predator": false,
+  "meat": 168,
+  "carrying": 90,
+  "minTemp": -40,
+  "maxTemp": 60,
+  "lifespan": 6,
+  "maturityAge": 0.2,
+  "dps": 2.8644,
+  "armorSharp": 27,
+  "armorBlunt": 18,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalInsect"
+  ]
+ },
+ {
+  "name": "Megavole",
+  "page": "Megavole",
+  "description": "A massive burrowing rodent, bred for its size and strength. It's almost completely blind but can be surprisingly aggressive when cornered. On some low-tech worlds, these creatures are trained to dig for valuable minerals.",
+  "wildness": 0.4,
+  "intelligence": "Intermediate",
+  "minHandling": 4,
+  "combatPower": 70,
+  "moveSpeed": 3.2,
+  "bodySize": 0.8,
+  "healthScale": 1,
+  "marketValue": 250,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.8,
+  "predator": false,
+  "meat": 112,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 34
+  },
+  "carrying": 60,
+  "minTemp": -15,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 2.821,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glowforest"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Mink",
+  "page": "Mink",
+  "description": "A small semi-aquatic mammal. The high value of its fur has resulted in mink being farmed on numerous planets.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 33,
+  "moveSpeed": 4.6,
+  "bodySize": 0.35,
+  "healthScale": 0.35,
+  "marketValue": 160,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 49,
+  "leather": {
+   "name": "Mink fur",
+   "amount": 21
+  },
+  "carrying": 26,
+  "minTemp": -45,
+  "maxTemp": 40,
+  "lifespan": 10,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.6306,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Monitor lizard",
+  "page": "Monitor lizard",
+  "description": "A large venomous lizard. They secrete toxins from venom glands in their lower jaw to neutralize their prey.",
+  "wildness": 0.5,
+  "intelligence": "None",
+  "minHandling": 5,
+  "combatPower": 60,
+  "moveSpeed": 3.6,
+  "bodySize": 0.6,
+  "healthScale": 1,
+  "marketValue": 175,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Lizardskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": 0,
+  "maxTemp": 60,
+  "lifespan": 12,
+  "maturityAge": 0.2222,
+  "dps": 2.5978,
+  "toxicResistance": 0.9,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Glowforest",
+   "Lava Field",
+   "Scarlands"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalPet"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Monkey",
+  "page": "Monkey",
+  "description": "A small primate, the monkey can use its curly tail to grab on to branches, leaving its hands free to do other things. Monkeys are selfish but clever, and can be trained to carry out fairly complex tasks.",
+  "wildness": 0.6,
+  "intelligence": "Intermediate",
+  "minHandling": 6,
+  "combatPower": 35,
+  "moveSpeed": 4.3,
+  "bodySize": 0.35,
+  "healthScale": 0.45,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.2,
+  "predator": false,
+  "meat": 49,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 21
+  },
+  "carrying": 26,
+  "minTemp": -5,
+  "maxTemp": 50,
+  "lifespan": 30,
+  "gestationDays": 6.66,
+  "maturityAge": 0.266,
+  "dps": 1.4136,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ]
+ },
+ {
+  "name": "Moose",
+  "page": "Moose",
+  "description": "One of the largest members of the deer family, adapted to extremely cold climates. Its long legs allow it to travel easily through deep snow.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 125,
+  "moveSpeed": 4.7,
+  "bodySize": 2.5,
+  "healthScale": 2.1,
+  "marketValue": 375,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 350,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 100
+  },
+  "carrying": 187,
+  "minTemp": -65,
+  "maxTemp": 40,
+  "lifespan": 18,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 3.7138,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.2,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Muffalo",
+  "page": "Muffalo",
+  "description": "A large herding herbivore descended from buffalo and adapted for both cold and warm environments. While enraged muffalo are deadly, tamed muffalo are quite docile and can be used as pack animals. Nobody is quite sure why they're blue - it might even be some early genetic modification test that just never got changed.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 100,
+  "moveSpeed": 4.5,
+  "bodySize": 2.4,
+  "healthScale": 1.75,
+  "marketValue": 300,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 336,
+  "leather": {
+   "name": "Bluefur",
+   "amount": 96
+  },
+  "wool": {
+   "name": "Muffalo wool",
+   "amount": 120,
+   "days": 15
+  },
+  "carrying": 180,
+  "packCapacity": 84,
+  "minTemp": -55,
+  "maxTemp": 45,
+  "lifespan": 15,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 3.1,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Grassland",
+   "Ice Sheet",
+   "Sea Ice",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ]
+ },
+ {
+  "name": "Muskox",
+  "page": "Muskox",
+  "description": "A shaggy hoofed mammal found in colder climates. Muskox wool is known for being scratchy, but offers good protection against the cold.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 110,
+  "moveSpeed": 4.3,
+  "bodySize": 2.5,
+  "healthScale": 1.8,
+  "marketValue": 370,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 350,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 100
+  },
+  "wool": {
+   "name": "Muskox wool",
+   "amount": 120,
+   "days": 15
+  },
+  "carrying": 187,
+  "minTemp": -65,
+  "maxTemp": 40,
+  "lifespan": 18,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 3.2922,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glacial Plain",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Ostrich",
+  "page": "Ostrich",
+  "description": "The largest unmodified bird species, ostriches are known for their fast run, huge eggs, and powerful kick. It is easily angered.",
+  "wildness": 0.95,
+  "intelligence": "None",
+  "minHandling": 10,
+  "combatPower": 85,
+  "moveSpeed": 6,
+  "bodySize": 1,
+  "healthScale": 1,
+  "marketValue": 250,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.67,
+  "predator": false,
+  "meat": 140,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 40
+  },
+  "carrying": 75,
+  "minTemp": -8,
+  "maxTemp": 50,
+  "lifespan": 45,
+  "maturityAge": 0.2222,
+  "dps": 4.1974,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.3.3087"
+ },
+ {
+  "name": "Otter",
+  "page": "Otter",
+  "description": "A playful marine creature. They use tools such as rocks to crack open shellfish.",
+  "wildness": 0.5,
+  "intelligence": "Intermediate",
+  "minHandling": 5,
+  "combatPower": 30,
+  "moveSpeed": 3.5,
+  "bodySize": 0.4,
+  "healthScale": 0.5,
+  "marketValue": 60,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.24,
+  "predator": false,
+  "meat": 56,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 22
+  },
+  "carrying": 30,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.5996,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Panda",
+  "page": "Panda",
+  "description": "A slow lumbering herbivore. Pandas are admired by many for their clumsy charm, making them common pets on urbworlds. On the rim, pandas are rarely seen outside of captivity.",
+  "wildness": 0.4,
+  "intelligence": "Intermediate",
+  "minHandling": 4,
+  "combatPower": 80,
+  "moveSpeed": 3.2,
+  "bodySize": 1.5,
+  "healthScale": 1.2,
+  "marketValue": 400,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 210,
+  "leather": {
+   "name": "Bearskin",
+   "amount": 60
+  },
+  "carrying": 112,
+  "minTemp": -10,
+  "maxTemp": 50,
+  "lifespan": 22,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.0256,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Panther",
+  "page": "Panther",
+  "description": "An agile and powerful big cat native to the jungles of old Earth. As solitary ambush predators, panthers are masters of taking down both large and small prey. Onlookers tend to focus on their graceful movements, while those in closer contact usually notice their skull-crushing strength.",
+  "wildness": 0.8,
+  "intelligence": "Advanced",
+  "minHandling": 8,
+  "combatPower": 120,
+  "moveSpeed": 5,
+  "bodySize": 1,
+  "healthScale": 1.3,
+  "marketValue": 400,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.32,
+  "predator": true,
+  "meat": 140,
+  "leather": {
+   "name": "Panthera fur",
+   "amount": 40
+  },
+  "carrying": 75,
+  "minTemp": -8,
+  "maxTemp": 50,
+  "lifespan": 13,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 4.6748,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Scarlands",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ]
+ },
+ {
+  "name": "Peafowl",
+  "page": "Peafowl",
+  "description": "Large birds with extravagant plumage. Male peacocks use their tail feathers in elaborate courtship displays.",
+  "wildness": 0.45,
+  "intelligence": "None",
+  "minHandling": 4,
+  "combatPower": 40,
+  "moveSpeed": 3,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 180,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.37,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": 0,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "maturityAge": 0.2,
+  "dps": 1.9096,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glowforest",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Penguin",
+  "page": "Penguin",
+  "description": "A flightless bird adept at surviving in cold regions. Their black and white plumage and waddling gait make them unmistakable. They are deadly hunters in the water, but slow and vulnerable on land.",
+  "wildness": 0.45,
+  "intelligence": "None",
+  "minHandling": 4,
+  "combatPower": 50,
+  "moveSpeed": 2,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 150,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": -70,
+  "maxTemp": 30,
+  "lifespan": 12,
+  "maturityAge": 0.2,
+  "dps": 1.5934,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glacial Plain",
+   "Ice Sheet",
+   "Sea Ice"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Pig",
+  "page": "Pig",
+  "description": "Pigs were one of the first animals domesticated by humans. They are an efficient source of meat, and are easy to feed because they will eat almost anything.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 45,
+  "moveSpeed": 3.9,
+  "bodySize": 1.7,
+  "healthScale": 0.7,
+  "marketValue": 200,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.8,
+  "predator": false,
+  "meat": 238,
+  "leather": {
+   "name": "Pigskin",
+   "amount": 68
+  },
+  "carrying": 127,
+  "minTemp": -5,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.1638,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Scarlands"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Polar bear",
+  "page": "Polar bear",
+  "description": "A great white bear adapted for frozen climates. Their thick blubber and fur keep them warm in winter. While their usual diet consists of fish and scavenged meat, the polar bear can also use its massive strength and deadly claws to kill live prey. They are startlingly quick for such lumbering creatures.",
+  "wildness": 0.85,
+  "intelligence": "Advanced",
+  "minHandling": 9,
+  "combatPower": 200,
+  "moveSpeed": 4.6,
+  "bodySize": 2.15,
+  "healthScale": 2.5,
+  "marketValue": 700,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.56,
+  "predator": true,
+  "meat": 301,
+  "leather": {
+   "name": "Bearskin",
+   "amount": 86
+  },
+  "carrying": 161,
+  "minTemp": -55,
+  "maxTemp": 40,
+  "lifespan": 22,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 5.3754,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Cold Bog",
+   "Ice Sheet",
+   "Sea Ice",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "1.3.3117"
+ },
+ {
+  "name": "Porcupine",
+  "page": "Porcupine",
+  "description": "A large rodent. While slow moving, it has a cloak of sharp quills which protect it from predators.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 30,
+  "moveSpeed": 3,
+  "bodySize": 0.35,
+  "healthScale": 0.4,
+  "marketValue": 35,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.24,
+  "predator": false,
+  "meat": 49,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 21
+  },
+  "carrying": 26,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.5996,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Prairie dog",
+  "page": "Prairie dog",
+  "description": "A burrowing rodent with a short tail and sharp claws used for digging. They are social animals, often living in large colonies.",
+  "wildness": 0.5,
+  "intelligence": "None",
+  "minHandling": 5,
+  "combatPower": 30,
+  "moveSpeed": 3.8,
+  "bodySize": 0.2,
+  "healthScale": 0.35,
+  "marketValue": 30,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.5996,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Grassland"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Quail",
+  "page": "Quail",
+  "description": "Small plump ground-dwelling birds with a distinctive plume.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 25,
+  "moveSpeed": 3.1,
+  "bodySize": 0.25,
+  "healthScale": 0.1,
+  "marketValue": 30,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.19,
+  "predator": false,
+  "meat": 36,
+  "carrying": 19,
+  "minTemp": -10,
+  "maxTemp": 40,
+  "lifespan": 4,
+  "maturityAge": 0.2,
+  "dps": 0.7998,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Temperate Forest"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Raccoon",
+  "page": "Raccoon",
+  "description": "A small, hardy animal that ranges wide across forests and shrubland. It is happy to break into your garbage container, or your kitchen, to eat almost anything.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 35,
+  "moveSpeed": 4.1,
+  "bodySize": 0.4,
+  "healthScale": 0.4,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.32,
+  "predator": false,
+  "meat": 56,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 22
+  },
+  "carrying": 30,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.9406,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Glowforest",
+   "Grassland",
+   "Scarlands",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Rat",
+  "page": "Rat",
+  "description": "A widely-hated rodent known for soiling kitchens and spreading disease, rats have a way of following humans everywhere they go. It eats almost anything and lives almost anywhere.",
+  "wildness": 0.5,
+  "intelligence": "None",
+  "minHandling": 5,
+  "combatPower": 30,
+  "moveSpeed": 4,
+  "bodySize": 0.2,
+  "healthScale": 0.29,
+  "marketValue": 35,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -30,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.5996,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Glowforest",
+   "Lava Field",
+   "Scarlands",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Red fox",
+  "page": "Red fox",
+  "description": "A small solitary canine evolved for hunting small prey in temperate climates. Chicken farmers hate foxes because of their ability to destroy a whole coop in minutes.",
+  "wildness": 0.75,
+  "intelligence": "Intermediate",
+  "minHandling": 8,
+  "combatPower": 45,
+  "moveSpeed": 4.6,
+  "bodySize": 0.55,
+  "healthScale": 0.7,
+  "marketValue": 200,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.16,
+  "predator": true,
+  "meat": 77,
+  "leather": {
+   "name": "Foxfur",
+   "amount": 27
+  },
+  "carrying": 41,
+  "minTemp": -35,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "gestationDays": 10,
+  "maturityAge": 0.3333,
+  "dps": 2.5854,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Rhinoceros",
+  "page": "Rhinoceros",
+  "description": "Despite being herbivorous, this large mammal is very easy to enrage. Once angered, its massive strength and sharp horn make it a brutal opponent. It has more muscle in one leg than most humans do in their whole body.",
+  "wildness": 0.9,
+  "intelligence": "Intermediate",
+  "minHandling": 9,
+  "combatPower": 270,
+  "moveSpeed": 5,
+  "bodySize": 3,
+  "healthScale": 3.5,
+  "marketValue": 700,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 1.71,
+  "predator": false,
+  "meat": 420,
+  "leather": {
+   "name": "Rhinoceros leather",
+   "amount": 120
+  },
+  "carrying": 225,
+  "minTemp": -8,
+  "maxTemp": 40,
+  "lifespan": 45,
+  "gestationDays": 13.32,
+  "maturityAge": 0.55,
+  "dps": 5.4808,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Arid Shrubland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Scimitar cat",
+  "page": "Scimitar cat",
+  "description": "A bioengineered predator that resembles its long-extinct namesake. Originally bred to populate iceworld hunting reserves, these animals are now common pets among glitterworld socialites. Their ferocity should not be underestimated.",
+  "wildness": 0.8,
+  "intelligence": "Advanced",
+  "minHandling": 8,
+  "combatPower": 120,
+  "moveSpeed": 6,
+  "bodySize": 1.3,
+  "healthScale": 1.5,
+  "marketValue": 500,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.42,
+  "predator": true,
+  "meat": 182,
+  "leather": {
+   "name": "Panthera fur",
+   "amount": 52
+  },
+  "carrying": 97,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 13,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 4.6748,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.4,
+  "biomes": [
+   "Glacial Plain"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Sea lion",
+  "page": "Sea lion",
+  "description": "A large and intelligent marine animal. Male sea lions have thick fur around their necks, which evoke a lion's mane.",
+  "wildness": 0.5,
+  "intelligence": "Advanced",
+  "minHandling": 5,
+  "combatPower": 70,
+  "moveSpeed": 2.8,
+  "bodySize": 1.2,
+  "healthScale": 0.8,
+  "marketValue": 320,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.48,
+  "predator": false,
+  "meat": 168,
+  "leather": {
+   "name": "Sealskin",
+   "amount": 48
+  },
+  "carrying": 90,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.635,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Sea turtle",
+  "page": "Sea turtle",
+  "description": "A large marine turtle. Their streamlined shell and powerful flippers make them excellent swimmers.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 70,
+  "moveSpeed": 1.5,
+  "bodySize": 0.5,
+  "healthScale": 0.6,
+  "marketValue": 250,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 70,
+  "leather": {
+   "name": "Lizardskin",
+   "amount": 25
+  },
+  "carrying": 37,
+  "minTemp": 0,
+  "maxTemp": 50,
+  "lifespan": 80,
+  "maturityAge": 0.2222,
+  "dps": 2.387,
+  "armorSharp": 60,
+  "armorBlunt": 25,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Lava Field",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Seal",
+  "page": "Seal",
+  "description": "A marine mammal with a streamlined body that is adept at hunting fish. While slow on land, seals are relatively quick in water.",
+  "wildness": 0.5,
+  "intelligence": "Advanced",
+  "minHandling": 5,
+  "combatPower": 50,
+  "moveSpeed": 2.6,
+  "bodySize": 0.8,
+  "healthScale": 0.7,
+  "marketValue": 290,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.48,
+  "predator": false,
+  "meat": 112,
+  "leather": {
+   "name": "Sealskin",
+   "amount": 34
+  },
+  "carrying": 60,
+  "minTemp": -20,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.17,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Sheep",
+  "page": "Sheep",
+  "description": "Sheep husbandry is practised throughout the majority of the inhabited worlds, however only recently it has been introduced to the rimworlds. Domestic sheep are relatively small herbivores, usually with yellowish wool and medium sized horns.",
+  "wildness": 0,
+  "intelligence": "None",
+  "minHandling": 0,
+  "combatPower": 55,
+  "moveSpeed": 4.8,
+  "bodySize": 0.75,
+  "healthScale": 0.7,
+  "marketValue": 210,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.36,
+  "predator": false,
+  "meat": 105,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 33
+  },
+  "wool": {
+   "name": "Sheep wool",
+   "amount": 45,
+   "days": 10
+  },
+  "carrying": 56,
+  "minTemp": -20,
+  "maxTemp": 45,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.8024,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ]
+ },
+ {
+  "name": "Snowhare",
+  "page": "Snowhare",
+  "description": "This hardy animal survives the brutal winters of its homelands by burrowing through snow to find edible plants.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 33,
+  "moveSpeed": 6,
+  "bodySize": 0.2,
+  "healthScale": 0.4,
+  "marketValue": 50,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.18,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -55,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.054,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Ice Sheet",
+   "Sea Ice",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Sparrow",
+  "page": "Sparrow",
+  "description": "Small birds that often travel in flocks. They can thrive in a variety of environments.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "combatPower": 20,
+  "moveSpeed": 3.1,
+  "bodySize": 0.12,
+  "healthScale": 0.08,
+  "marketValue": 30,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.13,
+  "predator": false,
+  "meat": 23,
+  "carrying": 9,
+  "minTemp": -15,
+  "maxTemp": 40,
+  "lifespan": 4,
+  "maturityAge": 0.2,
+  "dps": 0.7998,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Boreal Forest",
+   "Glacial Plain",
+   "Glowforest",
+   "Grassland",
+   "Temperate Forest",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Spelopede",
+  "page": "Spelopede",
+  "description": "A medium-sized bioengineered insectoid the size of a sheep. The spelopede is the middle caste of a hive, taking care of most work tasks as well as fighting with its digging claws. It's dangerous in combat, but slow on open ground.",
+  "wildness": 0.3,
+  "intelligence": "Advanced",
+  "minHandling": 3,
+  "combatPower": 75,
+  "moveSpeed": 3.65,
+  "bodySize": 0.8,
+  "healthScale": 1.7,
+  "marketValue": 200,
+  "diet": [
+   "Animal products",
+   "Omnivorous"
+  ],
+  "hunger": 0.4,
+  "predator": false,
+  "meat": 112,
+  "carrying": 60,
+  "minTemp": -25,
+  "maxTemp": 60,
+  "lifespan": 6,
+  "maturityAge": 0.2,
+  "dps": 2.17,
+  "armorSharp": 18,
+  "armorBlunt": 18,
+  "toxicResistance": 1,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalInsect"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Squirrel",
+  "page": "Squirrel",
+  "description": "One of the many hardy rodent species that follows humankind everywhere it spreads. Squirrels are distinguished by their bushy tails, which they use as umbrellas in bad weather.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 33,
+  "moveSpeed": 5.1,
+  "bodySize": 0.2,
+  "healthScale": 0.25,
+  "marketValue": 35,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 31,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 16
+  },
+  "carrying": 15,
+  "minTemp": -35,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.3206,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Stone crab",
+  "page": "Stone crab",
+  "description": "A robust crustacean with powerful claws. Stone crabs are a delicacy in some regions.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 70,
+  "moveSpeed": 2.2,
+  "bodySize": 0.3,
+  "healthScale": 0.6,
+  "marketValue": 80,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.19,
+  "predator": false,
+  "meat": 42,
+  "carrying": 22,
+  "minTemp": 0,
+  "maxTemp": 60,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 2.79,
+  "armorSharp": 55,
+  "armorBlunt": 25,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Lava Field",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Swan",
+  "page": "Swan",
+  "description": "Large graceful waterfowl known for their beauty, and their surprising ferocity.",
+  "wildness": 0.45,
+  "intelligence": "None",
+  "minHandling": 4,
+  "combatPower": 40,
+  "moveSpeed": 3.4,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 200,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": 0,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "maturityAge": 0.2,
+  "dps": 1.9096,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.05,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Thrumbo",
+  "page": "Thrumbo",
+  "description": "A gigantic, graceful creature of unknown origin. The thrumbo is gentle by nature, but extremely dangerous when enraged. While its long fur is exceptionally beautiful, its hide is also incredibly resistant to damage. Its razor-sharp horn fetches a huge price. Legends say that an old thrumbo is the wisest creature in the universe - it simply chooses not to speak.",
+  "wildness": 0.98,
+  "intelligence": "Advanced",
+  "minHandling": 10,
+  "combatPower": 500,
+  "moveSpeed": 5.5,
+  "bodySize": 4,
+  "healthScale": 8,
+  "marketValue": 4000,
+  "diet": [
+   "Dendrovorous",
+   "Herbivorous"
+  ],
+  "hunger": 2.8,
+  "predator": false,
+  "meat": 560,
+  "leather": {
+   "name": "Thrumbofur",
+   "amount": 160
+  },
+  "carrying": 300,
+  "ridingSpeed": 1.6,
+  "minTemp": -65,
+  "maxTemp": 50,
+  "lifespan": 220,
+  "gestationDays": 20,
+  "maturityAge": 1.332,
+  "dps": 6.882,
+  "armorSharp": 60,
+  "armorBlunt": 40,
+  "armorHeat": 30,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true,
+   "roar": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalExotic"
+  ]
+ },
+ {
+  "name": "Tiger",
+  "page": "Tiger",
+  "description": "A solitary and dangerous apex predator. Tigers make quick work of their prey, using a mix of stealth and razor-sharp claws.",
+  "wildness": 0.9,
+  "intelligence": "Advanced",
+  "minHandling": 9,
+  "combatPower": 130,
+  "moveSpeed": 5.2,
+  "bodySize": 1.4,
+  "healthScale": 1.5,
+  "marketValue": 450,
+  "diet": [
+   "Carnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.32,
+  "predator": true,
+  "meat": 196,
+  "leather": {
+   "name": "Panthera fur",
+   "amount": 56
+  },
+  "carrying": 105,
+  "minTemp": -8,
+  "maxTemp": 50,
+  "lifespan": 13,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 4.6748,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 0.75,
+  "manhunterWhenTaming": 0.5,
+  "biomes": [
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Timber wolf",
+  "page": "Timber wolf",
+  "description": "A rugged predator long feared by many ancient Earth cultures. As pack hunters, wolves have complex social lives and are fiercely intelligent.",
+  "wildness": 0.85,
+  "intelligence": "Advanced",
+  "minHandling": 9,
+  "combatPower": 75,
+  "moveSpeed": 5,
+  "bodySize": 0.85,
+  "healthScale": 0.99,
+  "marketValue": 350,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.29,
+  "predator": true,
+  "meat": 119,
+  "leather": {
+   "name": "Wolfskin",
+   "amount": 36
+  },
+  "carrying": 64,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 3.6332,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": true,
+   "rescue": true
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.3,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14C"
+ },
+ {
+  "name": "Tortoise",
+  "page": "Tortoise",
+  "description": "This heavily armored land-dwelling reptile is known for its slow moving speed and surprisingly vicious bite. Because of its natural armor, it is tough to kill and can do serious damage during drawn-out melee fights.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 70,
+  "moveSpeed": 1,
+  "bodySize": 0.5,
+  "healthScale": 0.6,
+  "marketValue": 200,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.13,
+  "predator": false,
+  "meat": 70,
+  "leather": {
+   "name": "Lizardskin",
+   "amount": 25
+  },
+  "carrying": 37,
+  "minTemp": 0,
+  "maxTemp": 50,
+  "lifespan": 180,
+  "maturityAge": 0.2222,
+  "dps": 1.9096,
+  "armorSharp": 50,
+  "armorBlunt": 35,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Glowforest",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Toxalope",
+  "page": "Toxalope",
+  "description": "A pollution-adapted cousin of the boomalope, the toxalope grows toxic pouches on its back. When it dies, the toxic material explodes and produces a deadly toxic cloud. Unlike the boomalope, the toxalope cannot be milked.",
+  "wildness": 0.6,
+  "intelligence": "None",
+  "minHandling": 6,
+  "moveSpeed": 3.4,
+  "bodySize": 1.4,
+  "healthScale": 0.65,
+  "marketValue": 350,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 140,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 56
+  },
+  "carrying": 105,
+  "minTemp": -15,
+  "maxTemp": 40,
+  "lifespan": 10,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.8706,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.1,
+  "manhunterWhenTaming": 0.1,
+  "tradeTags": [
+   "AnimalFighter"
+  ]
+ },
+ {
+  "name": "Turkey",
+  "page": "Turkey",
+  "description": "A short, fat, flightless bird known for its hilarious 'gobbling' call. It has been long domesticated, but also lives in the wild.",
+  "wildness": 0.45,
+  "intelligence": "None",
+  "minHandling": 4,
+  "combatPower": 50,
+  "moveSpeed": 3.6,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 100,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.45,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": -8,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "maturityAge": 0.2,
+  "dps": 2.0026,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ],
+  "verified": "1.3.3087"
+ },
+ {
+  "name": "Vulture",
+  "page": "Vulture",
+  "description": "Scavengers with strong beaks and broad wings. Their strong stomach acid allows them to eat rotting corpses.",
+  "wildness": 0.45,
+  "intelligence": "Intermediate",
+  "minHandling": 4,
+  "combatPower": 40,
+  "moveSpeed": 2.8,
+  "bodySize": 0.6,
+  "healthScale": 0.6,
+  "marketValue": 120,
+  "diet": [
+   "Strict carnivorous"
+  ],
+  "hunger": 0.37,
+  "predator": false,
+  "meat": 84,
+  "leather": {
+   "name": "Birdskin",
+   "amount": 28
+  },
+  "carrying": 45,
+  "minTemp": 0,
+  "maxTemp": 40,
+  "lifespan": 9,
+  "maturityAge": 0.2,
+  "dps": 1.9096,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Arid Shrubland",
+   "Desert",
+   "Extreme Desert",
+   "Grassland",
+   "Lava Field"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Walrus",
+  "page": "Walrus",
+  "description": "A large marine animal with tusks and whiskers. Its considerable bulk allows it to survive in extremely cold environments. While slow on land, it is relatively quick in water.",
+  "wildness": 0.75,
+  "intelligence": "None",
+  "minHandling": 8,
+  "combatPower": 70,
+  "moveSpeed": 2.3,
+  "bodySize": 2,
+  "healthScale": 1.2,
+  "marketValue": 300,
+  "diet": [
+   "Carnivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 280,
+  "leather": {
+   "name": "Sealskin",
+   "amount": 80
+  },
+  "carrying": 150,
+  "minTemp": -55,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.5668,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.1,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Ice Sheet",
+   "Sea Ice",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Warg",
+  "page": "Warg",
+  "description": "Heavily-muscled wolf-like creatures with vicious unnatural claws and an absurdly powerful bite. They will only eat meat or corpses. If disturbed in the wild, they are very likely to attack. Scientists say wargs are the descendants of weaponized military animals created for population suppression. The superstitious see them as the tools of an angry god.",
+  "wildness": 0.6,
+  "intelligence": "Intermediate",
+  "minHandling": 6,
+  "combatPower": 160,
+  "moveSpeed": 5,
+  "bodySize": 1.4,
+  "healthScale": 1.4,
+  "marketValue": 450,
+  "diet": [
+   "Strict carnivorous"
+  ],
+  "hunger": 0.4,
+  "predator": true,
+  "meat": 196,
+  "leather": {
+   "name": "Wolfskin",
+   "amount": 56
+  },
+  "carrying": 105,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 15,
+  "gestationDays": 10,
+  "maturityAge": 0.5,
+  "dps": 5.1522,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.4,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glowforest",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon",
+   "AnimalFighter"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Waste rat",
+  "page": "Waste rat",
+  "description": "A toxin-adapted variant of the common rat. Waste rats have evolved to be pollution-resistant, as well as larger, tougher, and more aggressive than standard rats. Their bite infects their attacker with toxic buildup.",
+  "wildness": 0.5,
+  "intelligence": "Intermediate",
+  "minHandling": 5,
+  "moveSpeed": 4,
+  "bodySize": 0.3,
+  "healthScale": 0.29,
+  "marketValue": 35,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.16,
+  "predator": false,
+  "meat": 42,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 19
+  },
+  "carrying": 22,
+  "minTemp": -40,
+  "maxTemp": 40,
+  "lifespan": 8,
+  "gestationDays": 5.661,
+  "maturityAge": 0.2222,
+  "dps": 1.7856,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0.5,
+  "manhunterWhenTaming": 0.2,
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Wild boar",
+  "page": "Wild boar",
+  "description": "This hairy omnivore is descended from escaped pigs and evolved for living in the wild. Its tusks make it a better fighter than its domesticated pig cousins. Unfortunately, it is too unruly to be trained in the most complex tasks.",
+  "wildness": 0.5,
+  "intelligence": "None",
+  "minHandling": 5,
+  "combatPower": 55,
+  "moveSpeed": 4.6,
+  "bodySize": 0.85,
+  "healthScale": 0.7,
+  "marketValue": 200,
+  "diet": [
+   "Omnivorous grazer"
+  ],
+  "hunger": 0.48,
+  "predator": false,
+  "meat": 119,
+  "leather": {
+   "name": "Pigskin",
+   "amount": 36
+  },
+  "carrying": 64,
+  "minTemp": -23,
+  "maxTemp": 40,
+  "lifespan": 12,
+  "gestationDays": 5.661,
+  "maturityAge": 0.3333,
+  "dps": 2.914,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glowforest",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp",
+   "Tropical Rainforest",
+   "Tropical Swamp"
+  ],
+  "tradeTags": [
+   "AnimalCommon"
+  ],
+  "verified": "Alpha 14D"
+ },
+ {
+  "name": "Wolverine",
+  "page": "Wolverine",
+  "description": "A small but ferocious predator. Wolverines are solitary animals that prefer to eat carrion but can kill animals many times their size if needed.",
+  "wildness": 0.95,
+  "intelligence": "None",
+  "minHandling": 10,
+  "combatPower": 70,
+  "moveSpeed": 4.6,
+  "bodySize": 0.7,
+  "healthScale": 0.6,
+  "marketValue": 150,
+  "diet": [
+   "Strict carnivorous"
+  ],
+  "hunger": 0.37,
+  "predator": true,
+  "meat": 98,
+  "leather": {
+   "name": "Lightleather",
+   "amount": 31
+  },
+  "carrying": 52,
+  "minTemp": -50,
+  "maxTemp": 40,
+  "lifespan": 6,
+  "gestationDays": 8,
+  "maturityAge": 0.2222,
+  "dps": 2.8706,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 1,
+  "manhunterWhenTaming": 0.5,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Glacial Plain",
+   "Temperate Forest",
+   "Tundra"
+  ],
+  "tradeTags": [
+   "AnimalUncommon"
+  ],
+  "verified": "1.6.4518"
+ },
+ {
+  "name": "Yak",
+  "page": "Yak",
+  "description": "Yaks are robust cattle with a bulky frame, short but thick legs, and rounded cloven hooves that are splayed to help them walk in snow.",
+  "wildness": 0.2,
+  "intelligence": "None",
+  "minHandling": 2,
+  "combatPower": 75,
+  "moveSpeed": 3.2,
+  "bodySize": 2.1,
+  "healthScale": 1.5,
+  "marketValue": 320,
+  "diet": [
+   "Herbivorous"
+  ],
+  "hunger": 0.86,
+  "predator": false,
+  "meat": 294,
+  "leather": {
+   "name": "Plainleather",
+   "amount": 84
+  },
+  "milk": {
+   "name": "Milk",
+   "amount": 11,
+   "days": 1
+  },
+  "carrying": 157,
+  "packCapacity": 73.5,
+  "minTemp": -45,
+  "maxTemp": 40,
+  "lifespan": 22,
+  "gestationDays": 6.66,
+  "maturityAge": 0.3333,
+  "dps": 2.3622,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": false,
+   "guard": false,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "biomes": [
+   "Boreal Forest",
+   "Cold Bog",
+   "Grassland",
+   "Temperate Forest",
+   "Temperate Swamp"
+  ],
+  "tradeTags": [
+   "AnimalFarm",
+   "AnimalCommon"
+  ]
+ },
+ {
+  "name": "Yorkshire terrier",
+  "page": "Yorkshire terrier",
+  "description": "A small, even-tempered dog. Originally bred to hunt rats, it later became a show and companionship animal. Some consider it useless, but the mood boost it gives by nuzzling can outweigh the cost of feeding it.",
+  "wildness": 0,
+  "intelligence": "Intermediate",
+  "minHandling": 0,
+  "combatPower": 30,
+  "moveSpeed": 3.1,
+  "bodySize": 0.32,
+  "healthScale": 0.4,
+  "marketValue": 100,
+  "diet": [
+   "Omnivorous",
+   "Ovivorous"
+  ],
+  "hunger": 0.24,
+  "predator": false,
+  "meat": 45,
+  "leather": {
+   "name": "Dog leather",
+   "amount": 20
+  },
+  "carrying": 24,
+  "minTemp": -15,
+  "maxTemp": 40,
+  "lifespan": 15,
+  "gestationDays": 10,
+  "maturityAge": 0.3,
+  "dps": 1.209,
+  "toxicResistance": 0.5,
+  "train": {
+   "attack": true,
+   "guard": true,
+   "haul": false,
+   "rescue": false
+  },
+  "manhunterWhenAttacked": 0,
+  "manhunterWhenTaming": 0,
+  "tradeTags": [
+   "AnimalCommon",
+   "AnimalPet"
+  ],
+  "verified": "Alpha 14D"
+ }
+]

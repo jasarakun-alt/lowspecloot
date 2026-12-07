@@ -1,0 +1,2515 @@
+[
+ {
+  "name": "Assault rifle",
+  "page": "Assault rifle",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A general-purpose gas-operated assault rifle for field or urban combat. It has good range, decent power, and good accuracy.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 11,
+  "damageType": "Bullet",
+  "armorPen": 16,
+  "stoppingPower": 0.5,
+  "range": 30.9,
+  "cooldown": 102,
+  "burst": 3,
+  "dps": 10.88,
+  "accuracy": {
+   "touch": 60,
+   "short": 70,
+   "medium": 65,
+   "long": 55
+  },
+  "marketValue": 480,
+  "mass": 3.5,
+  "quality": true,
+  "research": "Precision rifling",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 60
+   },
+   {
+    "item": "Component",
+    "amount": 7
+   }
+  ],
+  "craftingSkill": 6,
+  "workToMake": 40000,
+  "tags": [
+   "AssaultRifle",
+   "Gun",
+   "IndustrialGunAdvanced"
+  ]
+ },
+ {
+  "name": "Autocannon",
+  "page": "Autocannon",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A self-loading large-bore cannon designed to attach to a turret.",
+  "class": "Industrial Weapons",
+  "damage": 27,
+  "damageType": "Bullet",
+  "armorPen": 40,
+  "stoppingPower": 0.5,
+  "range": 32.9,
+  "cooldown": 210,
+  "burst": 3,
+  "dps": 19.92,
+  "accuracy": {
+   "touch": 28,
+   "short": 72,
+   "medium": 66,
+   "long": 50
+  },
+  "mass": 40
+ },
+ {
+  "name": "Autopistol",
+  "page": "Autopistol",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An ancient pattern blowback-operated self-loading pistol. It lacks stopping power and range, but is quick to fire.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 10,
+  "damageType": "Bullet",
+  "armorPen": 15,
+  "stoppingPower": 0.5,
+  "range": 25.9,
+  "cooldown": 60,
+  "burst": 1,
+  "dps": 7.69,
+  "accuracy": {
+   "touch": 80,
+   "short": 70,
+   "medium": 40,
+   "long": 30
+  },
+  "marketValue": 139,
+  "mass": 1.2,
+  "quality": true,
+  "research": "Blowback operation",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 30
+   },
+   {
+    "item": "Component",
+    "amount": 2
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 5000,
+  "tags": [
+   "Autopistol",
+   "Gun",
+   "SimpleGun"
+  ]
+ },
+ {
+  "name": "Axe",
+  "page": "Axe",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "An advanced form of one of mankind's oldest weapons, the war axe is a short blade attached to a shaft. The simple, ancient design concentrates cutting power generated from strong overhand swings.",
+  "techLevel": "Medieval",
+  "class": "Medieval Weapons",
+  "mass": 1.5,
+  "quality": true,
+  "research": "Smithing",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 50
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 7000,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 15,
+    "cooldown": 2,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 22
+   }
+  ],
+  "tags": [
+   "Axe",
+   "MedievalMeleeDecent"
+  ]
+ },
+ {
+  "name": "Beam graser",
+  "page": "Beam graser",
+  "kind": "ranged",
+  "mode": "Beam",
+  "description": "A gamma ray laser which fires a sweeping beam. The narrow, high-energy beam can pierce thick armor and ignite targets.",
+  "techLevel": "Spacer",
+  "class": "Spacer Weapons",
+  "damage": 10,
+  "damageType": "Beam",
+  "armorPen": 50,
+  "range": 24.9,
+  "cooldown": 102,
+  "burst": 5,
+  "dps": 12,
+  "accuracy": {
+   "touch": 60,
+   "short": 70,
+   "medium": 65,
+   "long": 55
+  },
+  "marketValue": 144,
+  "mass": 4,
+  "quality": false,
+  "research": "Beam weapons",
+  "facilities": [
+   "Fabrication bench"
+  ],
+  "cost": [
+   {
+    "item": "Plasteel",
+    "amount": 30
+   },
+   {
+    "item": "Steel",
+    "amount": 30
+   },
+   {
+    "item": "Advanced component",
+    "amount": 4
+   }
+  ],
+  "craftingSkill": 8,
+  "workToMake": 47000,
+  "tags": [
+   "BeamGraserGun"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Beam repeater",
+  "page": "Beam repeater",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "An ultratech weapon that emits gamma ray laser bursts in a rapid sequence. The tight gamma beams can pierce shields.",
+  "techLevel": "Spacer",
+  "class": "Spacer Weapons",
+  "damage": 5,
+  "damageType": "Beam",
+  "armorPen": 50,
+  "stoppingPower": 0.5,
+  "range": 21.9,
+  "cooldown": 180,
+  "burst": 30,
+  "dps": 12.68,
+  "accuracy": {
+   "touch": 65,
+   "short": 72,
+   "medium": 65,
+   "long": 60
+  },
+  "marketValue": 1235,
+  "mass": 10,
+  "quality": true,
+  "research": "Beam weapons",
+  "facilities": [
+   "Fabrication bench"
+  ],
+  "cost": [
+   {
+    "item": "Plasteel",
+    "amount": 40
+   },
+   {
+    "item": "Steel",
+    "amount": 30
+   },
+   {
+    "item": "Advanced component",
+    "amount": 3
+   }
+  ],
+  "craftingSkill": 8,
+  "workToMake": 60000,
+  "tags": [
+   "Gun",
+   "GunHeavy",
+   "UltratechGun",
+   "WeaponBeamRepeater"
+  ]
+ },
+ {
+  "name": "Bolt-action rifle",
+  "page": "Bolt-action rifle",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An ancient pattern bolt-action rifle. With its long range, and low fire rate, it is unlikely to drive animals to revenge, which makes it a favorite weapon for hunting.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 18,
+  "damageType": "Bullet",
+  "armorPen": 27,
+  "stoppingPower": 1.5,
+  "range": 36.9,
+  "cooldown": 90,
+  "burst": 1,
+  "dps": 5.63,
+  "accuracy": {
+   "touch": 65,
+   "short": 80,
+   "medium": 90,
+   "long": 80
+  },
+  "marketValue": 255,
+  "mass": 3.5,
+  "quality": true,
+  "research": "Gunsmithing",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 60
+   },
+   {
+    "item": "Component",
+    "amount": 3
+   }
+  ],
+  "craftingSkill": 5,
+  "workToMake": 12000,
+  "tags": [
+   "Gun"
+  ]
+ },
+ {
+  "name": "Breach axe",
+  "page": "Breach axe",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A combined blade and tool-head attached to a sturdy haft. While slightly less effective than other weapons against human enemies, it excels at tearing down walls, doors, and other structures thanks to its integrated tool-head.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "mass": 1.1,
+  "quality": true,
+  "research": "Smithing",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 50
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 5000,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 7.5,
+    "cooldown": 1,
+    "type": "Demolish",
+    "part": "Head",
+    "ap": 11
+   }
+  ],
+  "tags": [
+   "NeolithicMeleeDestructive"
+  ],
+  "verified": "1.3.3066"
+ },
+ {
+  "name": "Chain shotgun",
+  "page": "Chain shotgun",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A magazine-fed fully automatic shotgun. It is even shorter-ranged than a typical shotgun, but is extraordinarily dangerous due to burst fire.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 18,
+  "damageType": "Bullet",
+  "armorPen": 14,
+  "stoppingPower": 3,
+  "range": 12.9,
+  "cooldown": 81,
+  "burst": 3,
+  "dps": 18.73,
+  "accuracy": {
+   "touch": 57,
+   "short": 64,
+   "medium": 55,
+   "long": 45
+  },
+  "marketValue": 405,
+  "mass": 4.5,
+  "quality": true,
+  "research": "Gas operation",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 70
+   },
+   {
+    "item": "Component",
+    "amount": 5
+   }
+  ],
+  "craftingSkill": 6,
+  "workToMake": 31000,
+  "tags": [
+   "Gun",
+   "IndustrialGunAdvanced",
+   "ShortShots"
+  ]
+ },
+ {
+  "name": "Charge lance",
+  "page": "Charge lance",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A pulse-charged rail-assisted lance weapon. It fires a single shot at high velocity, charging it with unstable energy as it leaves the acceleration rail.",
+  "techLevel": "Spacer",
+  "class": "Spacer Weapons",
+  "damage": 30,
+  "damageType": "Bullet",
+  "armorPen": 45,
+  "stoppingPower": 1.5,
+  "range": 32.9,
+  "cooldown": 162,
+  "burst": 1,
+  "dps": 6.82,
+  "accuracy": {
+   "touch": 65,
+   "short": 85,
+   "medium": 85,
+   "long": 75
+  },
+  "marketValue": 1355,
+  "mass": 8,
+  "quality": true,
+  "research": "Pulse charged munitions",
+  "facilities": [
+   "Fabrication bench"
+  ],
+  "cost": [
+   {
+    "item": "Plasteel",
+    "amount": 60
+   },
+   {
+    "item": "Advanced component",
+    "amount": 3
+   }
+  ],
+  "craftingSkill": 9,
+  "workToMake": 60000,
+  "tags": [
+   "Gun",
+   "MechanoidGunMedium",
+   "SpacerGun"
+  ]
+ },
+ {
+  "name": "Charge rifle",
+  "page": "Charge rifle",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A charged-shot assault rifle. Pulse-charge technology charges each shot with unstable energy as it leaves the barrel. Released on impact, the charged energy greatly increases the damage done.",
+  "techLevel": "Spacer",
+  "class": "Spacer Weapons",
+  "damage": 16,
+  "damageType": "Bullet",
+  "armorPen": 35,
+  "stoppingPower": 0.5,
+  "range": 27.9,
+  "cooldown": 120,
+  "burst": 3,
+  "dps": 14.12,
+  "accuracy": {
+   "touch": 55,
+   "short": 64,
+   "medium": 55,
+   "long": 45
+  },
+  "marketValue": 1010,
+  "mass": 4.6,
+  "quality": true,
+  "research": "Pulse charged munitions",
+  "facilities": [
+   "Fabrication bench"
+  ],
+  "cost": [
+   {
+    "item": "Plasteel",
+    "amount": 50
+   },
+   {
+    "item": "Advanced component",
+    "amount": 2
+   }
+  ],
+  "craftingSkill": 7,
+  "workToMake": 45000,
+  "tags": [
+   "Gun",
+   "SpacerGun"
+  ]
+ },
+ {
+  "name": "Club",
+  "page": "Club",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A shaped stick, heavy at one end, for bashing enemies to death. This weapon is so old it's part of human biology. Evolutionary biologists say that a major reason humans can tilt our wrists side-to-side (instead of just forward-and-back like other primates) is to be able to better swing a club.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "mass": 2,
+  "quality": false,
+  "facilities": [
+   "Crafting spot",
+   "Fueled smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 40
+   }
+  ],
+  "workToMake": 1200,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 14,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Head",
+    "ap": 21
+   }
+  ],
+  "tags": [
+   "NeolithicMeleeBasic"
+  ]
+ },
+ {
+  "name": "Doomsday rocket launcher",
+  "page": "Doomsday rocket launcher",
+  "kind": "ranged",
+  "mode": "Single-Use",
+  "description": "A single-use rocket launcher that fires a massive explosive projectile. Good against large groups of soft targets. Starts fires.Because of its unwieldiness, single-use limitation, and the massive destruction it causes, it's said that one must be slightly crazy to use this weapon.",
+  "techLevel": "Spacer",
+  "class": "Industrial Weapons",
+  "damage": 50,
+  "damageType": "Bomb",
+  "armorPen": 10,
+  "stoppingPower": 0.5,
+  "range": 36,
+  "cooldown": 270,
+  "burst": 1,
+  "dps": 5.56,
+  "marketValue": 1000,
+  "mass": 8,
+  "quality": false,
+  "tags": [
+   "Gun",
+   "GunSingleUse"
+  ]
+ },
+ {
+  "name": "Eltex staff",
+  "page": "Eltex staff",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "An ultratech staff threaded with psychic focusing materials. While it is a solid melee weapon, its main purpose is to enhance the wielder's psychic sensitivity and neural heat dissipation, allowing more use of psychic powers.",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 2000,
+  "mass": 1.2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 12,
+    "cooldown": 2.6,
+    "type": "Blunt",
+    "part": "Head",
+    "ap": 18
+   }
+  ],
+  "tags": [
+   "EltexStaff"
+  ]
+ },
+ {
+  "name": "EMP grenades",
+  "page": "EMP grenades",
+  "kind": "ranged",
+  "mode": "Single Thrown",
+  "description": "Electromagnetic pulse grenades damaging to electronic equipment.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 50,
+  "damageType": "EMP",
+  "range": 12.9,
+  "cooldown": 160,
+  "burst": 1,
+  "dps": 12,
+  "marketValue": 315,
+  "mass": 1,
+  "quality": false,
+  "research": "Microelectronics",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 20
+   },
+   {
+    "item": "Component",
+    "amount": 6
+   }
+  ],
+  "workToMake": 24000,
+  "tags": [
+   "GrenadeEMP"
+  ]
+ },
+ {
+  "name": "EMP launcher",
+  "page": "EMP launcher",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A wide-barreled EMP shell launcher. The shell will upon impact release a burst of electromagnetic energy, stunning mechanical targets (mechanoids, turrets, mortars) and depleting shields in the area of effect.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 50,
+  "damageType": "EMP",
+  "armorPen": 0,
+  "range": 23.9,
+  "cooldown": 210,
+  "burst": 1,
+  "dps": 7.14,
+  "marketValue": 505,
+  "mass": 3.4,
+  "quality": true,
+  "research": "Microelectronics",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 8
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 30000,
+  "tags": [
+   "GrenadeEMP",
+   "Gun"
+  ]
+ },
+ {
+  "name": "Flamebow",
+  "page": "Flamebow",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A simple short selfbow with a load of incendiary arrows. The arrows carry fuel and an igniter. Upon impact, they spray fuel around and ignite it.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "damage": 6,
+  "damageType": "Arrow",
+  "armorPen": 9,
+  "stoppingPower": 0.5,
+  "range": 22.9,
+  "cooldown": 99,
+  "burst": 1,
+  "dps": 2,
+  "accuracy": {
+   "touch": 75,
+   "short": 65,
+   "medium": 45,
+   "long": 25
+  },
+  "marketValue": 45,
+  "mass": 0.8,
+  "quality": true,
+  "tags": [
+   "Neolithic",
+   "NeolithicRangedFlame"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Frag grenades",
+  "page": "Frag grenades",
+  "kind": "ranged",
+  "mode": "Single Thrown",
+  "description": "Old-school fragmentation grenades. They can be thrown a short distance, where they'll explode, damaging anything and anyone nearby.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 50,
+  "damageType": "Bomb",
+  "armorPen": 10,
+  "stoppingPower": 0.5,
+  "range": 12.9,
+  "cooldown": 160,
+  "burst": 1,
+  "dps": 12,
+  "marketValue": 265,
+  "mass": 1,
+  "quality": false,
+  "research": "Machining",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 20
+   },
+   {
+    "item": "Chemfuel",
+    "amount": 80
+   }
+  ],
+  "workToMake": 12000,
+  "tags": [
+   "EmpireGrenadeDestructive",
+   "GrenadeDestructive"
+  ]
+ },
+ {
+  "name": "Gladius",
+  "page": "Gladius",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A short sword of ancient design. Good for stabbing or slashing. It's light and nimble, which sometimes lets it beat bigger, heavier weapons.",
+  "techLevel": "Medieval",
+  "class": "Medieval Weapons",
+  "mass": 0.85,
+  "quality": true,
+  "research": "Smithing",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 50
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 12000,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 16,
+    "cooldown": 2,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 24
+   },
+   {
+    "damage": 16,
+    "cooldown": 2,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 24
+   }
+  ],
+  "tags": [
+   "MedievalMeleeDecent"
+  ]
+ },
+ {
+  "name": "Greatbow",
+  "page": "Greatbow",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A powerful greatbow. Fires a heavy arrow long distances.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "damage": 17,
+  "damageType": "Arrow",
+  "armorPen": 15,
+  "stoppingPower": 1.5,
+  "range": 29.9,
+  "cooldown": 90,
+  "burst": 1,
+  "dps": 4.86,
+  "accuracy": {
+   "touch": 65,
+   "short": 85,
+   "medium": 75,
+   "long": 50
+  },
+  "marketValue": 104,
+  "mass": 3,
+  "quality": true,
+  "research": "Greatbow",
+  "facilities": [
+   "Crafting spot",
+   "Fueled smithy"
+  ],
+  "cost": [
+   {
+    "item": "Wood",
+    "amount": 60
+   }
+  ],
+  "craftingSkill": 6,
+  "workToMake": 9000,
+  "tags": [
+   "Neolithic",
+   "NeolithicRangedChief",
+   "NeolithicRangedHeavy"
+  ],
+  "verified": "1.2.2753"
+ },
+ {
+  "name": "Heavy charge blaster",
+  "page": "Heavy charge blaster",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A pulse-charged rapid-fire blaster for area suppressive fire. Heavy cooling allows long, deadly bursts.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 15,
+  "damageType": "Bullet",
+  "armorPen": 22,
+  "stoppingPower": 0.5,
+  "range": 27,
+  "cooldown": 444,
+  "burst": 24,
+  "dps": 34.07,
+  "accuracy": {
+   "touch": 18,
+   "short": 26,
+   "medium": 26,
+   "long": 18
+  },
+  "marketValue": 1400,
+  "mass": 22,
+  "quality": false,
+  "tags": [
+   "ChargeBlasterHeavyGun",
+   "MechanoidGunHeavy"
+  ]
+ },
+ {
+  "name": "Heavy SMG",
+  "page": "Heavy SMG",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A compact, wide-caliber slug-thrower. Very short range, but it packs a punch and handles quite well.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 12,
+  "damageType": "Bullet",
+  "armorPen": 18,
+  "stoppingPower": 0.5,
+  "range": 22.9,
+  "cooldown": 99,
+  "burst": 3,
+  "dps": 12.34,
+  "accuracy": {
+   "touch": 85,
+   "short": 65,
+   "medium": 35,
+   "long": 20
+  },
+  "marketValue": 355,
+  "mass": 3.5,
+  "quality": true,
+  "research": "Gas operation",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 4
+   }
+  ],
+  "craftingSkill": 5,
+  "workToMake": 24000,
+  "tags": [
+   "Gun",
+   "IndustrialGunAdvanced",
+   "ShortShots"
+  ]
+ },
+ {
+  "name": "Hellcat rifle",
+  "page": "Hellcat rifle",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A versatile assault rifle with good range, decent power, and good accuracy.It also comes equipped with a bioferrite-powered mini-burner unit which generates a blast of flame from pressurized bioferrite charges. The mini-burner unit can be used twice before refueling.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 10,
+  "damageType": "Bullet",
+  "armorPen": 15,
+  "stoppingPower": 0.5,
+  "range": 26.9,
+  "cooldown": 102,
+  "burst": 3,
+  "dps": 9.57,
+  "accuracy": {
+   "touch": 60,
+   "short": 70,
+   "medium": 65,
+   "long": 55
+  },
+  "marketValue": 480,
+  "mass": 3.5,
+  "quality": true,
+  "research": "Bioferrite weaponry",
+  "facilities": [
+   "Bioferrite shaper"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 60
+   },
+   {
+    "item": "Bioferrite",
+    "amount": 20
+   },
+   {
+    "item": "Component",
+    "amount": 7
+   }
+  ],
+  "craftingSkill": 6,
+  "workToMake": 40000,
+  "tags": [
+   "AssaultRifle",
+   "Gun",
+   "IndustrialGunAdvanced"
+  ]
+ },
+ {
+  "name": "Hellsphere cannon",
+  "page": "Hellsphere cannon",
+  "kind": "ranged",
+  "description": "A ultra-high-power energy pulse projector designed for siegebreaking. The hellsphere cannon must hold a bead on its target for several seconds while charging, before it releases a devastating tsunami of power. The explosion is capable of melting concrete in its blast radius. The heat of the explosion will ignite anything nearby. It cannot fire at close-up targets.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 800,
+  "damageType": "Vaporize",
+  "armorPen": 100,
+  "stoppingPower": 1.5,
+  "range": 18.9,
+  "cooldown": 360,
+  "dps": 59.26,
+  "accuracy": {
+   "touch": 100,
+   "short": 100,
+   "medium": 100,
+   "long": 100
+  },
+  "marketValue": 1400,
+  "mass": 20,
+  "quality": false,
+  "tags": [
+   "HellsphereCannonGun"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Ikwa",
+  "page": "Ikwa",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A short spearhandle attached to a long bladed point, designed to be driven into vital organs with a quick thrust.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "mass": 1.1,
+  "quality": true,
+  "research": "Smithing",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 50
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 5000,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 15,
+    "cooldown": 2,
+    "type": "Stab",
+    "part": "Head",
+    "ap": 22
+   },
+   {
+    "damage": 15,
+    "cooldown": 2,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 22
+   }
+  ],
+  "tags": [
+   "NeolithicMeleeDecent"
+  ]
+ },
+ {
+  "name": "Incendiary launcher",
+  "page": "Incendiary launcher",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A wide-barreled incendiary bolt launcher. The bolts create small incendiary explosions on impact, starting fires.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 10,
+  "damageType": "Flame",
+  "armorPen": 0,
+  "range": 23.9,
+  "cooldown": 210,
+  "burst": 1,
+  "dps": 1.43,
+  "marketValue": 340,
+  "mass": 3.4,
+  "quality": true,
+  "research": "Gunsmithing",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 4
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 20000,
+  "tags": [
+   "Gun"
+  ]
+ },
+ {
+  "name": "Incinerator",
+  "page": "Incinerator",
+  "kind": "ranged",
+  "mode": "Beam",
+  "description": "A heavy weapon that can spray a stream of flame into an area. It can shoot in an arc over allies without harming them. The flame burns off rapidly, so it will only ignite the most flammable targets.While the main flamethrower can be used without limit, the weapon also comes equipped with a bioferrite-powered mega-burner unit which generates a massive blast of flame from a pressurized bioferrite ch",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 10,
+  "damageType": "Flame",
+  "armorPen": 0,
+  "range": 15.9,
+  "cooldown": 180,
+  "burst": 20,
+  "dps": 48.39,
+  "marketValue": 530,
+  "mass": 3.4,
+  "quality": false,
+  "research": "Bioferrite weaponry",
+  "facilities": [
+   "Bioferrite shaper"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 6
+   },
+   {
+    "item": "Bioferrite",
+    "amount": 30
+   }
+  ],
+  "workToMake": 48000,
+  "tags": [
+   "Flamethrower",
+   "Gun"
+  ]
+ },
+ {
+  "name": "Inferno cannon",
+  "page": "Inferno cannon",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An incendiary-shot mini-artillery device. It fires a large incendiary warhead.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 10,
+  "damageType": "Flame",
+  "armorPen": 0,
+  "range": 27,
+  "cooldown": 504,
+  "burst": 1,
+  "dps": 1.04,
+  "marketValue": 1400,
+  "mass": 18,
+  "quality": false,
+  "tags": [
+   "InfernoCannonGun",
+   "MechanoidGunHeavy"
+  ]
+ },
+ {
+  "name": "Jade knife",
+  "page": "Jade knife",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "One of mankind's oldest manufactured objects. The knife has taken many forms, but the concept has always remained the same: A handle for holding and a sharp edge for cutting.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "marketValue": 159,
+  "mass": 0.5,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 13.5,
+    "cooldown": 2.6,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 20.25
+   },
+   {
+    "damage": 12,
+    "cooldown": 1.95,
+    "type": "Cut",
+    "part": "Cut",
+    "ap": 18
+   },
+   {
+    "damage": 13,
+    "cooldown": 2.6,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 19.5
+   }
+  ]
+ },
+ {
+  "name": "Knife",
+  "page": "Knife",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "One of mankind's oldest manufactured objects. The knife has taken many forms, but the concept has always remained the same: A handle for holding and a sharp edge for cutting.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "mass": 0.5,
+  "quality": true,
+  "facilities": [
+   "Crafting spot",
+   "Fueled smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 30
+   }
+  ],
+  "workToMake": 1800,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 12,
+    "cooldown": 1.5,
+    "type": "Cut",
+    "part": "Blade",
+    "ap": 18
+   },
+   {
+    "damage": 13,
+    "cooldown": 2,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 20
+   }
+  ],
+  "tags": [
+   "MedievalMeleeBasic",
+   "NeolithicMeleeBasic"
+  ]
+ },
+ {
+  "name": "Light charge blaster",
+  "page": "Light charge blaster",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A pulse-charged rapid-fire blaster for area fire.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 15,
+  "damageType": "Bullet",
+  "armorPen": 22,
+  "stoppingPower": 0.5,
+  "range": 45.9,
+  "cooldown": 444,
+  "burst": 9,
+  "dps": 14.09,
+  "accuracy": {
+   "touch": 18,
+   "short": 26,
+   "medium": 26,
+   "long": 8
+  },
+  "mass": 22,
+  "verified": "1.3.3087"
+ },
+ {
+  "name": "LMG",
+  "page": "LMG",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A gas-operated light machine gun. While it is somewhat unwieldy and inaccurate, its long bursts of fire are effective against groups of enemies.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 12,
+  "damageType": "Bullet",
+  "armorPen": 16,
+  "stoppingPower": 1,
+  "range": 25.9,
+  "cooldown": 96,
+  "burst": 6,
+  "dps": 18.08,
+  "accuracy": {
+   "touch": 40,
+   "short": 48,
+   "medium": 35,
+   "long": 26
+  },
+  "marketValue": 425,
+  "mass": 8.5,
+  "quality": true,
+  "research": "Gas operation",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 5
+   }
+  ],
+  "craftingSkill": 6,
+  "workToMake": 34000,
+  "tags": [
+   "Gun",
+   "IndustrialGunAdvanced"
+  ]
+ },
+ {
+  "name": "Longsword",
+  "page": "Longsword",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "The ancient weapon of kings, the longsword can be used for slashing or stabbing.",
+  "techLevel": "Medieval",
+  "class": "Medieval Weapons",
+  "mass": 2,
+  "quality": true,
+  "research": "Long blades",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 100
+   }
+  ],
+  "craftingSkill": 5,
+  "workToMake": 18000,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 23,
+    "cooldown": 2.6,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 34
+   },
+   {
+    "damage": 23,
+    "cooldown": 2.6,
+    "type": "Cut",
+    "part": "Blade",
+    "ap": 34
+   }
+  ],
+  "tags": [
+   "LongSword",
+   "MedievalMeleeAdvanced"
+  ]
+ },
+ {
+  "name": "Mace",
+  "page": "Mace",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A refined club, engineered for efficient swinging and deadly impacts.",
+  "techLevel": "Medieval",
+  "class": "Medieval Weapons",
+  "mass": 1.25,
+  "quality": true,
+  "research": "Smithing",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 50
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 6000,
+  "attacks": [
+   {
+    "damage": 9,
+    "cooldown": 2,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 13
+   },
+   {
+    "damage": 15.7,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Head",
+    "ap": 24
+   }
+  ],
+  "tags": [
+   "MedievalMeleeDecent"
+  ]
+ },
+ {
+  "name": "Machine pistol",
+  "page": "Machine pistol",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A micro-submachine gun. It is short-ranged, but very light in the hands. Its rate of fire tends to make up for its weakness.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 6,
+  "damageType": "Bullet",
+  "armorPen": 9,
+  "stoppingPower": 0.5,
+  "range": 19.9,
+  "cooldown": 54,
+  "burst": 3,
+  "dps": 11.02,
+  "accuracy": {
+   "touch": 90,
+   "short": 65,
+   "medium": 35,
+   "long": 15
+  },
+  "marketValue": 220,
+  "mass": 2.5,
+  "quality": true,
+  "research": "Blowback operation",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 45
+   },
+   {
+    "item": "Component",
+    "amount": 3
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 11000,
+  "tags": [
+   "Gun",
+   "ShortShots"
+  ]
+ },
+ {
+  "name": "Mini-shotgun",
+  "page": "Mini-shotgun",
+  "kind": "ranged",
+  "description": "A compact, short-range shotgun designed to be mounted on a light combat mechanoid.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 10,
+  "damageType": "Bullet",
+  "armorPen": 18,
+  "stoppingPower": 2.5,
+  "range": 12.9,
+  "cooldown": 102,
+  "dps": 3.45,
+  "accuracy": {
+   "touch": 80,
+   "short": 87,
+   "medium": 70,
+   "long": 55
+  },
+  "marketValue": 1000,
+  "mass": 1.5,
+  "quality": false,
+  "tags": [
+   "MechanoidGunShortRange"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Mini-slugger",
+  "page": "Mini-slugger",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An automatic turret-mounted slug-thrower.",
+  "class": "Mechanoid Weapons",
+  "damage": 12,
+  "damageType": "Bullet",
+  "armorPen": 18,
+  "stoppingPower": 0.5,
+  "range": 45.9,
+  "cooldown": 306,
+  "burst": 1,
+  "dps": 2.35,
+  "accuracy": {
+   "touch": 80,
+   "short": 55,
+   "medium": 35,
+   "long": 10
+  },
+  "mass": 5
+ },
+ {
+  "name": "Minigun",
+  "page": "Minigun",
+  "kind": "ranged",
+  "mode": "Burst",
+  "description": "A multi-barrel machine gun. It's unwieldy, but once it starts firing it fires very fast. Where most self-loading guns are powered by the energy from the gunpowder, the minigun uses an electric motor to rapidly cycle cartridges through the weapon.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 10,
+  "damageType": "Bullet",
+  "armorPen": 15,
+  "stoppingPower": 0.5,
+  "range": 30.9,
+  "cooldown": 90,
+  "burst": 25,
+  "dps": 41.67,
+  "accuracy": {
+   "touch": 20,
+   "short": 25,
+   "medium": 25,
+   "long": 18
+  },
+  "marketValue": 1160,
+  "mass": 10,
+  "quality": true,
+  "research": "Multibarrel weapons",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 160
+   },
+   {
+    "item": "Component",
+    "amount": 20
+   }
+  ],
+  "craftingSkill": 7,
+  "workToMake": 60000,
+  "tags": [
+   "Gun",
+   "GunHeavy",
+   "Minigun"
+  ]
+ },
+ {
+  "name": "Molotov cocktails",
+  "page": "Molotov cocktails",
+  "kind": "ranged",
+  "mode": "Single Thrown",
+  "description": "Glass bottles filled with flammable liquid, with a burning cloth in the neck. A favorite weapon for hooligans and desperate warriors from rim to rim.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 10,
+  "damageType": "Flame",
+  "range": 12.9,
+  "cooldown": 160,
+  "burst": 1,
+  "dps": 2.4,
+  "marketValue": 245,
+  "mass": 1,
+  "quality": false,
+  "research": "Machining",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Cloth",
+    "amount": 25
+   },
+   {
+    "item": "Chemfuel",
+    "amount": 80
+   }
+  ],
+  "workToMake": 6000,
+  "tags": [
+   "GrenadeDestructive",
+   "GrenadeFlame"
+  ]
+ },
+ {
+  "name": "Monosword",
+  "page": "Monosword",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. It cuts through even thick armor with ease, and its light weight permits fast attacks.",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 2000,
+  "mass": 2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 12,
+    "cooldown": 1.6,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 18
+   },
+   {
+    "damage": 25,
+    "cooldown": 2,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 90
+   },
+   {
+    "damage": 25,
+    "cooldown": 2,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 90
+   }
+  ],
+  "tags": [
+   "UltratechMelee"
+  ]
+ },
+ {
+  "name": "Needle gun",
+  "page": "Needle gun",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A long-range weapon used by mechanoids. Named after its needle-like projectiles, it fires single shots with great accuracy. While it does less damage than charge weapons, it can reach over very long distances.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 15,
+  "damageType": "Bullet",
+  "armorPen": 35,
+  "stoppingPower": 1.5,
+  "range": 44.9,
+  "cooldown": 126,
+  "burst": 1,
+  "dps": 3.26,
+  "accuracy": {
+   "touch": 60,
+   "short": 80,
+   "medium": 90,
+   "long": 85
+  },
+  "marketValue": 1400,
+  "mass": 2.6,
+  "quality": false,
+  "tags": [
+   "MechanoidGunLongRange"
+  ]
+ },
+ {
+  "name": "Needle launcher",
+  "page": "Needle launcher",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "This mechanoid weapon is a compact version of the needle gun. Named after its needle-like projectiles, it fires single shots with great accuracy. The needle launcher has less range than its counterpart but is lightweight, allowing it to be wielded by fast-moving mechs.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 15,
+  "damageType": "Bullet",
+  "armorPen": 35,
+  "stoppingPower": 1.5,
+  "range": 24.9,
+  "cooldown": 126,
+  "burst": 1,
+  "dps": 3.26,
+  "accuracy": {
+   "touch": 60,
+   "short": 80,
+   "medium": 90,
+   "long": 85
+  },
+  "marketValue": 1400,
+  "mass": 2.6,
+  "quality": false,
+  "tags": [
+   "MechanoidGunNeedleLauncher"
+  ]
+ },
+ {
+  "name": "Nerve spiker",
+  "page": "Nerve spiker",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A crossbow-like device that throws rough spikes embedded with a paralytic biotoxin. Low damage, but it stuns non-mechanoid targets. Large targets are more resistant to the biotoxin and will be stunned for less time.",
+  "techLevel": "Medieval",
+  "class": "Medieval Weapons",
+  "damage": 11,
+  "damageType": "Nerve",
+  "armorPen": 16,
+  "stoppingPower": 0.5,
+  "range": 29.9,
+  "cooldown": 99,
+  "burst": 1,
+  "dps": 3.55,
+  "accuracy": {
+   "touch": 70,
+   "short": 78,
+   "medium": 65,
+   "long": 35
+  },
+  "marketValue": 62,
+  "mass": 1.3,
+  "quality": true,
+  "research": "Bioferrite extraction",
+  "facilities": [
+   "Crafting spot",
+   "Bioferrite shaper"
+  ],
+  "cost": [
+   {
+    "item": "Bioferrite",
+    "amount": 40
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 9000,
+  "tags": [
+   "NerveSpiker"
+  ]
+ },
+ {
+  "name": "Persona monosword",
+  "page": "Persona monosword",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A crystal-metallic longsword infused with mechanites that maintain a mono-molecular cutting edge. It cuts through even thick armor with ease, and its light weight permits fast attacks.This weapon has an onboard persona that can bond to only a single person. The wielder and intelligent weapon can synchronize their reflexes and attack with frightening speed, accuracy, and creativity. Once bonded to ",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 3000,
+  "mass": 2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 12,
+    "cooldown": 1.6,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 18
+   },
+   {
+    "damage": 27,
+    "cooldown": 1.6,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 90
+   },
+   {
+    "damage": 27,
+    "cooldown": 1.6,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 90
+   }
+  ],
+  "tags": [
+   "Bladelink"
+  ]
+ },
+ {
+  "name": "Persona plasmasword",
+  "page": "Persona plasmasword",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A metal-cored sword with a cutting edge. Plasma is wrapped around the core, held in place by an energy field. Targets are both sliced by the metal core, as well as burned or ignited by the plasma sheath.This weapon has an onboard persona that can bond to only a single person. The wielder and intelligent weapon can synchronize their reflexes and attack with frightening speed, accuracy, and creativi",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 3000,
+  "mass": 2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 12,
+    "cooldown": 1.6,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 18
+   },
+   {
+    "damage": 23,
+    "cooldown": 2,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 35
+   },
+   {
+    "damage": 23,
+    "cooldown": 2,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 35
+   }
+  ],
+  "tags": [
+   "Bladelink"
+  ]
+ },
+ {
+  "name": "Persona zeushammer",
+  "page": "Persona zeushammer",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A warhammer with an embedded EMP capacitor. Upon impact, it blasts the target with an EMP burst in addition to the physical damage.  This weapon has an onboard persona that can bond to only a single person. The wielder and intelligent weapon can synchronize their reflexes and attack with frightening speed, accuracy, and creativity. Once bonded to a wielder, the weapon's persona will refuse to be w",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 3000,
+  "mass": 2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 15,
+    "cooldown": 1.6,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 22
+   },
+   {
+    "damage": 31,
+    "cooldown": 2.2,
+    "type": "Blunt",
+    "part": "Head",
+    "ap": 46
+   }
+  ],
+  "tags": [
+   "Bladelink"
+  ]
+ },
+ {
+  "name": "Pila",
+  "page": "Pila",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "Pila are spears for throwing. They take a long time to throw, but one hit can do heavy damage. This weapon represents a bundle of pila and can be thrown over and over. The singular of pila is pilum.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "damage": 25,
+  "damageType": "RangedStab",
+  "armorPen": 10,
+  "stoppingPower": 2.5,
+  "range": 18.9,
+  "cooldown": 150,
+  "burst": 1,
+  "dps": 3.85,
+  "accuracy": {
+   "touch": 80,
+   "short": 71,
+   "medium": 50,
+   "long": 32
+  },
+  "marketValue": 109,
+  "mass": 4,
+  "quality": true,
+  "research": "Smithing",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Wood",
+    "amount": 70
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 7000,
+  "tags": [
+   "Neolithic",
+   "NeolithicRangedHeavy",
+   "NoRelic"
+  ]
+ },
+ {
+  "name": "Plasmasword",
+  "page": "Plasmasword",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A metal-cored sword with a cutting edge. Plasma is wrapped around the core, held in place by an energy field. Targets are both sliced by the metal core, as well as burned or ignited by the plasma sheath.",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 2000,
+  "mass": 2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 12,
+    "cooldown": 2,
+    "type": "Blunt",
+    "part": "Handle",
+    "ap": 18
+   },
+   {
+    "damage": 21,
+    "cooldown": 2.6,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 32
+   },
+   {
+    "damage": 21,
+    "cooldown": 2.6,
+    "type": "Cut",
+    "part": "Edge",
+    "ap": 32
+   }
+  ],
+  "tags": [
+   "UltratechMelee"
+  ]
+ },
+ {
+  "name": "Pump shotgun",
+  "page": "Pump shotgun",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An ancient design of shotgun that emits a tight-packed spray of pellets. Deadly, but short range.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 18,
+  "damageType": "Bullet",
+  "armorPen": 14,
+  "stoppingPower": 3,
+  "range": 15.9,
+  "cooldown": 75,
+  "burst": 1,
+  "dps": 8.37,
+  "accuracy": {
+   "touch": 80,
+   "short": 87,
+   "medium": 77,
+   "long": 64
+  },
+  "marketValue": 255,
+  "mass": 3.4,
+  "quality": true,
+  "research": "Gunsmithing",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 60
+   },
+   {
+    "item": "Component",
+    "amount": 3
+   }
+  ],
+  "craftingSkill": 5,
+  "workToMake": 12000,
+  "tags": [
+   "Gun",
+   "PumpShotgun",
+   "ShortShots"
+  ]
+ },
+ {
+  "name": "Recurve bow",
+  "page": "Recurve bow",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A recurve bow. Its construction behaves like a tuned spring, storing energy more efficiently and delivering a faster shot.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "damage": 14,
+  "damageType": "ArrowHighVelocity",
+  "armorPen": 21,
+  "stoppingPower": 1,
+  "range": 25.9,
+  "cooldown": 99,
+  "burst": 1,
+  "dps": 4.52,
+  "accuracy": {
+   "touch": 70,
+   "short": 78,
+   "medium": 65,
+   "long": 35
+  },
+  "marketValue": 66,
+  "mass": 1.3,
+  "quality": true,
+  "research": "Recurve bow",
+  "facilities": [
+   "Crafting spot",
+   "Fueled smithy"
+  ],
+  "cost": [
+   {
+    "item": "Wood",
+    "amount": 40
+   }
+  ],
+  "craftingSkill": 5,
+  "workToMake": 5000,
+  "tags": [
+   "Neolithic",
+   "NeolithicRangedDecent"
+  ]
+ },
+ {
+  "name": "Revolver",
+  "page": "Revolver",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An ancient pattern double-action revolver. It's not very powerful, but has a decent range for a pistol and is quick on the draw.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 12,
+  "damageType": "Bullet",
+  "armorPen": 18,
+  "stoppingPower": 1,
+  "range": 25.9,
+  "cooldown": 96,
+  "burst": 1,
+  "dps": 6.32,
+  "accuracy": {
+   "touch": 80,
+   "short": 75,
+   "medium": 55,
+   "long": 40
+  },
+  "marketValue": 135,
+  "mass": 1.4,
+  "quality": true,
+  "research": "Gunsmithing",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 30
+   },
+   {
+    "item": "Component",
+    "amount": 2
+   }
+  ],
+  "craftingSkill": 3,
+  "workToMake": 4000,
+  "tags": [
+   "Gun",
+   "Revolver",
+   "SimpleGun"
+  ]
+ },
+ {
+  "name": "Scattergun",
+  "page": "Scattergun",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A compact short-range shotgun designed to be mounted on a sentry drone.",
+  "techLevel": "Spacer",
+  "damage": 13,
+  "damageType": "Bullet",
+  "armorPen": 15,
+  "stoppingPower": 2.5,
+  "range": 19.9,
+  "cooldown": 120,
+  "burst": 1,
+  "dps": 5.1,
+  "accuracy": {
+   "touch": 80,
+   "short": 87,
+   "medium": 72,
+   "long": 60
+  },
+  "marketValue": 1000,
+  "mass": 1.5,
+  "quality": false,
+  "tags": [
+   "SentryDroneGunShortRange"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Short bow",
+  "page": "Short bow",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A simple short selfbow made from a single piece of wood.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "damage": 11,
+  "damageType": "Arrow",
+  "armorPen": 16,
+  "stoppingPower": 0.5,
+  "range": 22.9,
+  "cooldown": 99,
+  "burst": 1,
+  "dps": 3.67,
+  "accuracy": {
+   "touch": 75,
+   "short": 65,
+   "medium": 45,
+   "long": 25
+  },
+  "marketValue": 45,
+  "mass": 0.8,
+  "quality": true,
+  "facilities": [
+   "Crafting spot",
+   "Fueled smithy"
+  ],
+  "cost": [
+   {
+    "item": "Wood",
+    "amount": 30
+   }
+  ],
+  "craftingSkill": 2,
+  "workToMake": 2400,
+  "tags": [
+   "Neolithic",
+   "NeolithicRangedBasic"
+  ]
+ },
+ {
+  "name": "Slugthrower",
+  "page": "Slugthrower",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A compact single-shot slug thrower designed to be mounted on a light combat mechanoid.",
+  "damage": 12,
+  "damageType": "Bullet",
+  "armorPen": 18,
+  "range": 19.9,
+  "cooldown": 240,
+  "dps": 2.79,
+  "accuracy": {
+   "touch": 20,
+   "short": 30,
+   "medium": 40,
+   "long": 95
+  },
+  "marketValue": 1000,
+  "mass": 1.5,
+  "quality": false,
+  "tags": [
+   "MechanoidGunSlugthrower"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Smoke launcher",
+  "page": "Smoke launcher",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A wide-barreled smoke shell launcher. The shell will upon impact release a cloud of smoke, obscuring incoming shots and preventing turrets from locking on.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 0,
+  "damageType": "Smoke",
+  "range": 23.9,
+  "cooldown": 270,
+  "burst": 1,
+  "dps": 0,
+  "marketValue": 380,
+  "mass": 3.4,
+  "quality": false,
+  "research": "Gunsmithing",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 4
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 30000,
+  "tags": [
+   "GrenadeSmoke"
+  ]
+ },
+ {
+  "name": "Sniper rifle",
+  "page": "Sniper rifle",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "An ancient design of precision sniper rifle. Bolt action. It has an exceptionally long range, great accuracy and good power. Because it's so unwieldy, other weapons outclass it at close range.",
+  "techLevel": "Industrial",
+  "class": "Industrial Weapons",
+  "damage": 25,
+  "damageType": "Bullet",
+  "armorPen": 38,
+  "stoppingPower": 1.5,
+  "range": 44.9,
+  "cooldown": 90,
+  "burst": 1,
+  "dps": 5,
+  "accuracy": {
+   "touch": 50,
+   "short": 70,
+   "medium": 88,
+   "long": 90
+  },
+  "marketValue": 530,
+  "mass": 4,
+  "quality": true,
+  "research": "Precision rifling",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 60
+   },
+   {
+    "item": "Component",
+    "amount": 8
+   }
+  ],
+  "craftingSkill": 7,
+  "workToMake": 45000,
+  "tags": [
+   "SniperRifle"
+  ]
+ },
+ {
+  "name": "Spear",
+  "page": "Spear",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A polearm tipped with a sharp point for stabbing opponents.",
+  "techLevel": "Neolithic",
+  "class": "Neolithic Weapons",
+  "mass": 2,
+  "quality": true,
+  "research": "Long blades",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 75
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 12000,
+  "attacks": [
+   {
+    "damage": 13,
+    "cooldown": 2.6,
+    "type": "Blunt",
+    "part": "Shaft",
+    "ap": 20
+   },
+   {
+    "damage": 13,
+    "cooldown": 2.6,
+    "type": "Poke",
+    "part": "Shaft",
+    "ap": 20
+   },
+   {
+    "damage": 23,
+    "cooldown": 2.6,
+    "type": "Stab",
+    "part": "Point",
+    "ap": 50
+   }
+  ],
+  "tags": [
+   "MedievalMeleeAdvanced",
+   "NeolithicMeleeAdvanced",
+   "Spear"
+  ]
+ },
+ {
+  "name": "Spiner",
+  "page": "Spiner",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A very small gun used by war urchins which quickly fires spine-like projectiles. It is short-ranged but deadly.",
+  "class": "Mechanoid Weapons",
+  "damage": 12,
+  "damageType": "Bullet",
+  "armorPen": 18,
+  "range": 6.9,
+  "cooldown": 108,
+  "burst": 1,
+  "dps": 5.71,
+  "accuracy": {
+   "touch": 20,
+   "short": 30,
+   "medium": 40,
+   "long": 95
+  },
+  "marketValue": 500,
+  "mass": 1,
+  "quality": false,
+  "tags": [
+   "MechanoidGunSpiner"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Thump cannon",
+  "page": "Thump cannon",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A breaching explosive launcher used by mechanoids. It fires a concussion bomb that is extremely effective against walls and structures, but does much less damage to small targets.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 9,
+  "damageType": "Thump",
+  "armorPen": 13,
+  "stoppingPower": 3,
+  "range": 24.9,
+  "cooldown": 240,
+  "dps": 1.8,
+  "accuracy": {
+   "touch": 80,
+   "short": 87,
+   "medium": 77,
+   "long": 64
+  },
+  "marketValue": 1400,
+  "mass": 20,
+  "quality": false,
+  "tags": [
+   "MechanoidGunBreach"
+  ],
+  "verified": "1.3.3066"
+ },
+ {
+  "name": "Toxbomb launcher",
+  "page": "Toxbomb launcher",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A self-loading low-pressure canister launcher loaded with tox bombs. Upon impact, the tox bombs will stick to the ground and release tox gas for several seconds Tox gas burns the lungs and eyes, causing a temporary shortness of breath and reduction in sight. Continued exposure to tox gas results in toxic buildup which can be lethal.",
+  "techLevel": "Industrial",
+  "damage": 0,
+  "damageType": "Tox gas",
+  "armorPen": 0,
+  "range": 23.9,
+  "cooldown": 270,
+  "dps": 0,
+  "marketValue": 380,
+  "mass": 3.4,
+  "quality": true,
+  "research": "Tox gas",
+  "facilities": [
+   "Machining table"
+  ],
+  "cost": [
+   {
+    "item": "Steel",
+    "amount": 75
+   },
+   {
+    "item": "Component",
+    "amount": 4
+   }
+  ],
+  "craftingSkill": 4,
+  "workToMake": 30000,
+  "tags": [
+   "HeavyTox"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Toxic needle gun",
+  "page": "Toxic needle gun",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A mechanoid-built gun that fires toxin-infused metal needles. It can fire long distances and will poison the target in addition to doing physical damage.",
+  "techLevel": "Spacer",
+  "class": "Mechanoid Weapons",
+  "damage": 25,
+  "damageType": "Toxic bullet",
+  "armorPen": 35,
+  "stoppingPower": 1.5,
+  "range": 44.9,
+  "cooldown": 126,
+  "dps": 5.62,
+  "accuracy": {
+   "touch": 60,
+   "short": 80,
+   "medium": 90,
+   "long": 85
+  },
+  "marketValue": 1400,
+  "mass": 2.6,
+  "quality": false,
+  "tags": [
+   "MechanoidGunToxicNeedle"
+  ],
+  "verified": "1.4.3525"
+ },
+ {
+  "name": "Triple rocket launcher",
+  "page": "Triple rocket launcher",
+  "kind": "ranged",
+  "mode": "Single-Use",
+  "description": "A single-use rocket launcher that fires a cluster of three large-bore explosive rockets. Good against small groups of tough targets.Because of its unwieldiness, single-use limitation, and the massive destruction it causes, it's said that one must be slightly crazy to use this weapon.",
+  "techLevel": "Spacer",
+  "class": "Industrial Weapons",
+  "damage": 50,
+  "damageType": "Bomb",
+  "armorPen": 10,
+  "stoppingPower": 0.5,
+  "range": 36,
+  "cooldown": 270,
+  "burst": 3,
+  "dps": 15.52,
+  "marketValue": 1000,
+  "mass": 7,
+  "quality": false,
+  "tags": [
+   "Gun",
+   "GunSingleUse"
+  ]
+ },
+ {
+  "name": "Uranium slug cannon",
+  "page": "Uranium slug cannon",
+  "kind": "ranged",
+  "mode": "Single-Shot",
+  "description": "A self-loading uranium slug cannon designed to attach to a turret.",
+  "class": "Industrial Weapons",
+  "damage": 55,
+  "damageType": "Bullet",
+  "armorPen": 82,
+  "stoppingPower": 0.5,
+  "range": 45.9,
+  "cooldown": 240,
+  "burst": 1,
+  "dps": 13.75,
+  "accuracy": {
+   "touch": 22,
+   "short": 33,
+   "medium": 44,
+   "long": 95
+  },
+  "mass": 40
+ },
+ {
+  "name": "Warhammer",
+  "page": "Warhammer",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A long polearm topped with a brutal hammer. The powerful blunt impacts can pulverize an enemy's insides, even through armor.",
+  "techLevel": "Medieval",
+  "class": "Medieval Weapons",
+  "mass": 5,
+  "quality": true,
+  "research": "Long blades",
+  "facilities": [
+   "Fueled smithy",
+   "Electric smithy"
+  ],
+  "cost": [
+   {
+    "item": "Stuff",
+    "amount": 150
+   }
+  ],
+  "craftingSkill": 5,
+  "workToMake": 18000,
+  "attacks": [
+   {
+    "damage": 11,
+    "cooldown": 2.6,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 16
+   },
+   {
+    "damage": 20,
+    "cooldown": 2.6,
+    "type": "Blunt",
+    "part": "Head",
+    "ap": 30
+   }
+  ],
+  "tags": [
+   "MedievalMeleeDecent"
+  ]
+ },
+ {
+  "name": "Zeushammer",
+  "page": "Zeushammer",
+  "kind": "melee",
+  "mode": "Melee",
+  "description": "A warhammer with an embedded EMP capacitor. Upon impact, it blasts the target with an EMP burst in addition to the physical damage.",
+  "techLevel": "Ultra",
+  "class": "Ultra Weapons",
+  "marketValue": 2000,
+  "mass": 1.2,
+  "quality": true,
+  "attacks": [
+   {
+    "damage": 15,
+    "cooldown": 2,
+    "type": "Poke",
+    "part": "Handle",
+    "ap": 22
+   },
+   {
+    "damage": 31,
+    "cooldown": 3,
+    "type": "Blunt",
+    "part": "Head",
+    "ap": 46
+   }
+  ],
+  "tags": [
+   "UltratechMelee"
+  ],
+  "verified": "1.2.2753"
+ }
+]

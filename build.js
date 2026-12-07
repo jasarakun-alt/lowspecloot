@@ -113,7 +113,6 @@ function build() {
     const related = posts.filter(o => o !== p && (o.category === p.category || o.tags.some(t => p.tags.includes(t)))).slice(0, 3);
     write(`${p.url.slice(1)}index.html`, T.post(site, p, md, related));
   }
-  write('index.html', T.home(site, posts));
 
   // IGRE: središčna stran + strani, ki jih ustvari igra sama iz svojih podatkov (games/<id>/pages.js)
   const gameUrls = [];
@@ -127,7 +126,11 @@ function build() {
     if (fs.existsSync(pj)) extra = require(pj)({ site, game: { id, ...g }, posts: gPosts, data, T, markdown, write, esc, slugify, root: ROOT, out: OUT }) || extra;
     write(`${id}/index.html`, T.gameHub(site, { id, ...g }, gPosts, data, extra));
     gameUrls.push(`/${id}/`, ...(extra.urls || []));
+    g.count = gPosts.length + (extra.hubTools || []).length; // za kartice na naslovnici
   }
+  write('index.html', T.home(site, posts));
+  write('games/index.html', T.gamesIndex(site));
+  gameUrls.push('/games/');
   const cats = {};
   Object.keys(site.categories).forEach(c => cats[c] = []);
   posts.forEach(p => (cats[p.category] = cats[p.category] || []).push(p));

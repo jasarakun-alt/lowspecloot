@@ -1,0 +1,83 @@
+{
+ "news": [
+  "672887440046817633",
+  "672886805331183042",
+  "672883630592236081",
+  "744940680203208279",
+  "672882362547178633",
+  "717912016810935927",
+  "717912016810934730",
+  "710028996470900326",
+  "687507011804333827",
+  "533253197651771552"
+ ],
+ "revisions": {
+  "Animal husbandry": {
+   "revid": 184467,
+   "timestamp": "2026-10-21T18:44:44Z",
+   "comment": "In game testing and Jobdriver_slaughter",
+   "user": "MrKoiCarp"
+  },
+  "Animals": {
+   "revid": 184463,
+   "timestamp": "2026-10-21T16:07:02Z",
+   "comment": "Juveniles do not have an egg progress nor can be forced to lay eggs in dev mode",
+   "user": "MrKoiCarp"
+  },
+  "Genes": {
+   "revid": 184765,
+   "timestamp": "2026-11-22T00:28:46Z",
+   "comment": "/* Psychics */",
+   "user": "Zalxxuz"
+  },
+  "Xenotypes": {
+   "revid": 174905,
+   "timestamp": "2026-02-09T16:50:53Z",
+   "comment": "added fun anomaly trivia",
+   "user": "Paintsimmon"
+  },
+  "Xenogerm": {
+   "revid": 181073,
+   "timestamp": "2026-06-24T17:17:29Z",
+   "comment": "Minor rephrasing.",
+   "user": "Aelanna"
+  },
+  "Gene assembler": {
+   "revid": 183321,
+   "timestamp": "2026-08-21T12:13:50Z",
+   "comment": "/* Version history */",
+   "user": "Harakoni"
+  },
+  "Gene processor": {
+   "revid": 170838,
+   "timestamp": "2025-10-18T14:17:58Z",
+   "comment": "/* Analysis */",
+   "user": "92.236.104.135"
+  },
+  "Gene extractor": {
+   "revid": 184321,
+   "timestamp": "2026-10-09T11:10:38Z",
+   "comment": "Capitalize resources for inclusion in Ingredient List",
+   "user": "Esredar"
+  },
+  "Genepack": {
+   "revid": 184777,
+   "timestamp": "2026-11-26T05:38:05Z",
+   "comment": "/* Summary */ Tested: Genepacks do not degrade in Passenger Shuttle inventory, on map (as Passenger Shuttle building) or off-map (when caravaning)",
+   "user": "2607:FEA8:FEC0:7E69:359E:3783:F88F:DAB"
+  },
+  "Wildness": {
+   "revid": 182070,
+   "timestamp": "2026-07-15T10:41:28Z",
+   "comment": "",
+   "user": "Cheldra"
+  },
+  "Minimum Handling Skill": {
+   "revid": 169910,
+   "timestamp": "2025-09-17T12:30:02Z",
+   "comment": "",
+   "user": "Ickputzdirwech"
+  }
+ },
+ "lastRun": "2026-12-07T23:26:11.393Z"
+}

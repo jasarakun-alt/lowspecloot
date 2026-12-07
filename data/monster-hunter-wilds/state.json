@@ -1,0 +1,89 @@
+{
+ "news": [
+  "668383840418398841",
+  "668383840418398783",
+  "668380665149915562",
+  "714538756043964640",
+  "714538756043964636",
+  "714538756043964632",
+  "714538756043964459",
+  "688642424435638459",
+  "676256891013171588",
+  "676256891013170081"
+ ],
+ "revisions": {
+  "Rathalos Carves/MHWilds": {
+   "revid": 915434,
+   "timestamp": "2025-05-21T17:23:50Z",
+   "comment": "",
+   "user": "Pedro Flares"
+  },
+  "Gravios Carves/MHWilds": {
+   "revid": 915693,
+   "timestamp": "2025-05-25T14:01:31Z",
+   "comment": "Adding categories",
+   "user": "Pedro Flares"
+  },
+  "Arkveld": {
+   "revid": 923745,
+   "timestamp": "2026-11-25T16:08:16Z",
+   "comment": "",
+   "user": "A friend of that koser"
+  },
+  "Arkveld Carves": {
+   "revid": 921062,
+   "timestamp": "2026-03-05T20:19:30Z",
+   "comment": "",
+   "user": "Pedro Flares"
+  },
+  "MHWilds: Monster Material List": {
+   "revid": 920322,
+   "timestamp": "2026-01-02T04:36:19Z",
+   "comment": "have some JP names",
+   "user": "Dancnbna"
+  },
+  "Tempered State": {
+   "revid": 920958,
+   "timestamp": "2026-02-23T22:02:27Z",
+   "comment": "",
+   "user": "Dancnbna"
+  },
+  "Element": {
+   "revid": 899028,
+   "timestamp": "2023-12-30T17:33:47Z",
+   "comment": "",
+   "user": "Night Fury Strike"
+  },
+  "Monster Hunter Wilds": {
+   "revid": 923170,
+   "timestamp": "2026-09-09T19:22:42Z",
+   "comment": "switch 2 time",
+   "user": "Dancnbna"
+  },
+  "Rathalos": {
+   "revid": 923710,
+   "timestamp": "2026-11-14T15:17:01Z",
+   "comment": "",
+   "user": "BlazeNinja22"
+  },
+  "Doshaguma": {
+   "revid": 923472,
+   "timestamp": "2026-10-25T08:30:35Z",
+   "comment": "",
+   "user": "MagicDragonFly24"
+  },
+  "Gypceros": {
+   "revid": 922044,
+   "timestamp": "2026-05-04T18:48:35Z",
+   "comment": "",
+   "user": "Dancnbna"
+  },
+  "Yian Kut-Ku": {
+   "revid": 922042,
+   "timestamp": "2026-05-04T18:42:39Z",
+   "comment": "",
+   "user": "Dancnbna"
+  }
+ },
+ "lastRun": "2026-12-07T23:22:31.675Z"
+}

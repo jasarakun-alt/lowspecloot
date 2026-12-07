@@ -9,7 +9,7 @@
 'use strict';
 const fs = require('fs');
 const path = require('path');
-const { getJSON, sleep } = require('./lib/http');
+const { getJSON, getText, sleep, revisionFromHtml } = require('./lib/http');
 
 const ROOT = path.join(__dirname, '..');
 const today = new Date().toISOString().slice(0, 10);
@@ -44,11 +44,28 @@ function diffList(prev, next, key = 'name') {
   return { added, removed, changed };
 }
 
+// Uradne novice razvijalca iz Steamovega RSS vira (store.steampowered.com/feeds – robots.txt dovoli;
+// api.steampowered.com robotom ni dovoljen).
 async function steamNews(appId) {
-  const j = await getJSON(`https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=${appId}&count=15&maxlength=300&format=json`);
-  return (j.appnews?.newsitems || [])
-    .filter(n => n.feed_type === 1 || /steam_community_announcements/i.test(n.feedname)) // samo uradne objave razvijalca
-    .map(n => ({ id: n.gid, title: n.title, url: n.url, date: new Date(n.date * 1000).toISOString(), summary: n.contents.replace(/\[[^\]]+\]|<[^>]+>|\{STEAM_CLAN_IMAGE\}\S*/g, '').replace(/\s+/g, ' ').trim().slice(0, 240) }));
+  const xml = await getText(`https://store.steampowered.com/feeds/news/app/${appId}/?l=english`);
+  const dec = t => (t || '').replace(/^<!\[CDATA\[|\]\]>$/g, '').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').trim();
+  return [...xml.matchAll(/<item>([\s\S]*?)<\/item>/g)].slice(0, 15).map(m => {
+    const tag = t => dec((m[1].match(new RegExp(`<${t}>([\\s\\S]*?)</${t}>`)) || [])[1]);
+    const url = tag('link');
+    return { id: (url.match(/view\/(\d+)/) || [, url])[1], title: tag('title'), url, date: new Date(tag('pubDate')).toISOString(), summary: tag('description').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 240) };
+  });
+}
+
+// Za wikije, ki robotom ne dovolijo API-ja (wiki.gg, bg3.wiki): revizijo preberemo iz navadne strani članka.
+async function wikiRevisionsHtml(base, titles) {
+  const out = {};
+  for (const t of titles) {
+    try {
+      const rev = revisionFromHtml(await getText(base + encodeURIComponent(t.replace(/ /g, '_'))));
+      out[t] = rev ? { revid: rev.revid, timestamp: new Date().toISOString(), comment: '' } : { missing: true };
+    } catch (e) { if (/HTTP 404/.test(e.message)) out[t] = { missing: true }; else throw e; }
+  }
+  return out;
 }
 
 async function wikiRevisions(api, titles) {
@@ -124,15 +141,15 @@ async function wikiRevisions(api, titles) {
 
     // 3) wiki strani, na katere se opirajo vodiči
     const titles = [...new Set(myGuides.flatMap(x => x.sources))];
-    if (g.wikiApi && titles.length) {
+    if ((g.wikiApi || g.wikiBase) && titles.length) {
       try {
-        const revs = await wikiRevisions(g.wikiApi, titles);
+        const revs = g.revisionMode === 'html' ? await wikiRevisionsHtml(g.wikiBase, titles) : await wikiRevisions(g.wikiApi, titles);
         const changedPages = [];
         for (const t of titles) {
           const now = revs[t], before = state.revisions[t];
           if (!now) continue;
           if (now.missing) { sec.push(`- ⚠️ Wiki stran **${t}** ne obstaja več`); continue; }
-          if (before && before.revid !== now.revid) { changedPages.push(t); sec.push(`- 📝 Wiki **[${t}](${(g.wikiBase || g.source.url + '/wiki/') + encodeURIComponent(t.replace(/ /g, '_'))})** spremenjena ${now.timestamp.slice(0, 10)}${now.comment ? ` – „${now.comment.slice(0, 120)}"` : ''} ([razlike](${g.wikiApi.replace('api.php', 'index.php')}?title=${encodeURIComponent(t)}&diff=${now.revid}&oldid=${before.revid}))`); }
+          if (before && before.revid !== now.revid) { changedPages.push(t); sec.push(`- 📝 Wiki **[${t}](${(g.wikiBase || g.source.url + '/wiki/') + encodeURIComponent(t.replace(/ /g, '_'))})** spremenjena ${g.revisionMode === 'html' ? '' : now.timestamp.slice(0, 10)}${now.comment ? ` – „${now.comment.slice(0, 120)}"` : ''} ([razlike](${(g.wikiIndex || (g.wikiApi || '').replace('api.php', 'index.php'))}?title=${encodeURIComponent(t)}&diff=${now.revid}&oldid=${before.revid}))`); }
           state.revisions[t] = now;
         }
         gs.wikiChanges = changedPages.length; if (changedPages.length) anyChange = true;

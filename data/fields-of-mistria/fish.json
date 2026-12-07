@@ -1,0 +1,2207 @@
+[
+ {
+  "name": "Alligator Gar",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 100,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant pond fish found in winter."
+ },
+ {
+  "name": "Amberjack",
+  "rarity": "Rare",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Fish Trap",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 200,
+  "fishing": false,
+  "diving": false,
+  "description": "A rare large Fish Trap find. What a catch!"
+ },
+ {
+  "name": "Anchovy",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": true,
+  "description": "A common small ocean fish found in spring."
+ },
+ {
+  "name": "Angel Fish",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in spring."
+ },
+ {
+  "name": "Archerfish",
+  "rarity": "Uncommon",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Tide Caverns",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon small Tide Caverns fish. It squirts a stream of water to catch bugs."
+ },
+ {
+  "name": "Armored Bass",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Lava Caves",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 65,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium Lava Caves fish. This bass species has adapted to grow incredibly thick and metallic looking scales."
+ },
+ {
+  "name": "Bait Thief",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Fish Trap",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 100,
+  "fishing": false,
+  "diving": false,
+  "description": "A common medium Fish Trap fish. These rarely caught fish are famous for expertly stealing bait."
+ },
+ {
+  "name": "Barb",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in spring."
+ },
+ {
+  "name": "Blue Crab",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Fish Trap",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 60,
+  "fishing": false,
+  "diving": false,
+  "description": "A common small Fish Trap crustacean. Has a striking blue color."
+ },
+ {
+  "name": "Bluefish",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Rainy, Rain, Storm, Thunderstorm",
+  "location": "Pond",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond fish found on rainy days in fall."
+ },
+ {
+  "name": "Bluegill",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in spring."
+ },
+ {
+  "name": "Bonito",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean fish found in summer and winter."
+ },
+ {
+  "name": "Bowfish",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large river fish found in winter."
+ },
+ {
+  "name": "Bream",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large river fish found in summer."
+ },
+ {
+  "name": "Brown Bullhead",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium pond fish found in summer."
+ },
+ {
+  "name": "Brown Trout",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 50,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond fish found in spring."
+ },
+ {
+  "name": "Bullfrog",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Rainy, Rain, Storm, Thunderstorm, Snow, Blizzard",
+  "location": "Pond",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": true,
+  "description": "A common small pond catch found on rainy and snowy days in summer and winter."
+ },
+ {
+  "name": "Burbot",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Snow, Blizzard",
+  "location": "Pond",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond fish found on snowy days in winter."
+ },
+ {
+  "name": "Butterfish",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small ocean fish found in fall."
+ },
+ {
+  "name": "Candelabra Seadragon",
+  "rarity": "Uncommon",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Lava Caves",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 60,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon small Lava Caves fish. This seadragon has a number of thin protrusions that make it look like its namesake."
+ },
+ {
+  "name": "Carp",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium river fish found in spring."
+ },
+ {
+  "name": "Catfish",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium pond fish found in all seasons."
+ },
+ {
+  "name": "Cave Eel",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Upper Mines",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 50,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium Upper Mines fish. They build nests out of stone."
+ },
+ {
+  "name": "Cave Shark",
+  "rarity": "Rare",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Upper Mines",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare large Upper Mines fish. How did they end up in the Mines?!"
+ },
+ {
+  "name": "Cave Shrimp",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Upper Mines",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small Upper Mines crustacean. Its translucent body gives it a distinct appearance."
+ },
+ {
+  "name": "Char",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean fish found in summer."
+ },
+ {
+  "name": "Cherry Fish",
+  "rarity": "Legendary",
+  "size": "Small",
+  "weather": "Wind",
+  "location": "Pond",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 500,
+  "fishing": true,
+  "diving": false,
+  "description": "A legendary small pond fish found on breezy cherry blossom days in spring."
+ },
+ {
+  "name": "Chub",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in Spring."
+ },
+ {
+  "name": "Chum",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 75,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon large river fish found in summer and winter."
+ },
+ {
+  "name": "Clam",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 20,
+  "fishing": false,
+  "diving": true,
+  "description": "A common find found in all seasons."
+ },
+ {
+  "name": "Cod",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": true,
+  "description": "A common large ocean fish found in summer and winter."
+ },
+ {
+  "name": "Coelacanth",
+  "rarity": "Rare",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Ancient Ruins",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 140,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare large Ruins fish. Seems to have been down here a very long time..."
+ },
+ {
+  "name": "Copper Rockfish",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Any",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": false,
+  "diving": false,
+  "description": "A common fish that can only be lured with Common Fish Bait. The scales of his fish are a deep, burnished copper."
+ },
+ {
+  "name": "Crab",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small ocean crustacean found in summer."
+ },
+ {
+  "name": "Crayfish",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 25,
+  "fishing": false,
+  "diving": true,
+  "description": "A common river crustacean found in all seasons."
+ },
+ {
+  "name": "Crucian Carp",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium pond fish found in spring."
+ },
+ {
+  "name": "Dace",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Snow, Blizzard",
+  "location": "River",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found on snowy days in winter."
+ },
+ {
+  "name": "Dart",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small ocean fish found in summer."
+ },
+ {
+  "name": "Earth Eel",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Deep Earth",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium Deep Earth fish. Doesn't seem to have a mouth, so who knows what it eats."
+ },
+ {
+  "name": "Emerald Horned Charger",
+  "rarity": "Rare",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Deep Earth",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 125,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare large Deep Earth fish. This large fish is nearly all horn, which seems to be made of pure emerald."
+ },
+ {
+  "name": "Firesail Fish",
+  "rarity": "Rare",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Lava Caves",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 130,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare large Lava Caves fish found in lava. Its physiology is a complete mystery."
+ },
+ {
+  "name": "Flathead Catfish",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium pond fish found in winter."
+ },
+ {
+  "name": "Forest Perch",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Rain, Thunderstorm, Snow, Blizzard",
+  "location": "The Deep Woods",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 50,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium Deep Woods fish found on rainy or snowy days in all seasons."
+ },
+ {
+  "name": "Freshwater Eel",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium river fish found in winter."
+ },
+ {
+  "name": "Freshwater Oyster",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 25,
+  "fishing": false,
+  "diving": true,
+  "description": "A common river mussel, found in all seasons."
+ },
+ {
+  "name": "Frog",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": true,
+  "description": "A common small pond amphibian found in spring and fall."
+ },
+ {
+  "name": "Gar",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large river fish found in summer and winter."
+ },
+ {
+  "name": "Gazer",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Ancient Ruins",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 110,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium Ruins fish. This strange fish does not need eyes in order to see."
+ },
+ {
+  "name": "Giant Jellyfish",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Ancient Ruins",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 100,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large Ruins invertebrate. This majestic jelly is beautiful to look at!"
+ },
+ {
+  "name": "Giant Koi",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 90,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant pond fish found in summer."
+ },
+ {
+  "name": "Giant Tilapia",
+  "rarity": "Uncommon",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon giant pond fish found in winter."
+ },
+ {
+  "name": "Goby",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 70,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium river fish found in all seasons."
+ },
+ {
+  "name": "Golden Eel",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Any",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 100,
+  "fishing": false,
+  "diving": false,
+  "description": "A rare fish that can only be lured with Rare Fish Bait. This mysterious eel is rarely seen in nature."
+ },
+ {
+  "name": "Golden Shiner",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in summer."
+ },
+ {
+  "name": "Goldfish",
+  "rarity": "Rare",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 120,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare small pond fish found in spring."
+ },
+ {
+  "name": "Grayling",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Rainy, Rain, Storm, Thunderstorm",
+  "location": "River",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found on rainy days in fall."
+ },
+ {
+  "name": "Grouper",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 90,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant ocean fish found in summer."
+ },
+ {
+  "name": "Hake",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Fish Trap",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 120,
+  "fishing": false,
+  "diving": false,
+  "description": "An uncommon medium Fish Trap fish. They tend to wander into shallow waters at night."
+ },
+ {
+  "name": "Halibut",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Rainy, Rain, Storm, Thunderstorm",
+  "location": "Ocean",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 50,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean fish found on rainy days in fall."
+ },
+ {
+  "name": "Herring",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in winter."
+ },
+ {
+  "name": "Horse Mackerel",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small ocean fish found in winter."
+ },
+ {
+  "name": "Iron Fish",
+  "rarity": "Uncommon",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Any",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 65,
+  "fishing": false,
+  "diving": false,
+  "description": "An uncommon fish that can only be lured with Uncommon Fish Bait. It could almost be mistaken for a piece of iron."
+ },
+ {
+  "name": "Jellyfish",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium ocean invertebrate found in spring and fall."
+ },
+ {
+  "name": "Killifish",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in fall."
+ },
+ {
+  "name": "King Crab",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Snow, Blizzard",
+  "location": "Ocean",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean crustacean found on snowy days in winter."
+ },
+ {
+  "name": "Koi",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium pond fish found in all seasons."
+ },
+ {
+  "name": "Lake Chub",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in summer."
+ },
+ {
+  "name": "Lake Trout",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Deep Woods",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large Deep Woods fish found in all seasons."
+ },
+ {
+  "name": "Lamprey",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 70,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in fall."
+ },
+ {
+  "name": "Lava Piranha",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Lava Caves",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 50,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small Lava Caves fish. This fish couldn't be more alarming in both its appearance and its behavior."
+ },
+ {
+  "name": "Leaf Fish",
+  "rarity": "Legendary",
+  "size": "Small",
+  "weather": "Wind",
+  "location": "River",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 500,
+  "fishing": true,
+  "diving": false,
+  "description": "A legendary small river fish found on breezy falling leaf days in fall."
+ },
+ {
+  "name": "Lightning Fish",
+  "rarity": "Legendary",
+  "size": "Medium",
+  "weather": "Storm, Thunderstorm",
+  "location": "River",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 500,
+  "fishing": true,
+  "diving": false,
+  "description": "A legendary medium river fish found on stormy days in summer."
+ },
+ {
+  "name": "Loach",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in summer."
+ },
+ {
+  "name": "Lobster",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean crustacean found in spring."
+ },
+ {
+  "name": "Luminescent Crab",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Ancient Ruins",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 90,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium Ruins crustacean. This crab's unusual glow is likely due to the Mistril particles in the Ruins sediment."
+ },
+ {
+  "name": "Mackerel",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Rainy, Rain, Thunderstorm",
+  "location": "Ocean",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean fish found on rainy days in spring."
+ },
+ {
+  "name": "Massive Minnow",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Any",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": false,
+  "diving": false,
+  "description": "A common fish that can only be lured with Common Fish Bait. It's quite massive...for a minnow."
+ },
+ {
+  "name": "Mini-Whale Shark",
+  "rarity": "Rare",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Tide Caverns",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 100,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare large Tide Caverns fish. Despite its name, it is still very large."
+ },
+ {
+  "name": "Minnow",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in summer."
+ },
+ {
+  "name": "Mullet",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean fish found in fall."
+ },
+ {
+  "name": "Muskie",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "The Deep Woods",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 90,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon large Deep Woods fish found in all seasons."
+ },
+ {
+  "name": "Newt",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 25,
+  "fishing": false,
+  "diving": true,
+  "description": "A common amphibian found in all seasons."
+ },
+ {
+  "name": "Oarfish",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 100,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant ocean fish found in winter."
+ },
+ {
+  "name": "Ocean Sunfish",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant ocean fish found in spring."
+ },
+ {
+  "name": "Octopus",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 70,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon large ocean cephalopod found in summer and winter."
+ },
+ {
+  "name": "Paddlefish",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 90,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant river fish found in spring."
+ },
+ {
+  "name": "Paper Pondshell",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 20,
+  "fishing": false,
+  "diving": true,
+  "description": "A common pond mussel, found in all seasons."
+ },
+ {
+  "name": "Pearl Clam",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 25,
+  "fishing": false,
+  "diving": true,
+  "description": "A common ocean mollusk, found in all seasons."
+ },
+ {
+  "name": "Pebble Minnow",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Deep Earth",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small Deep Earth fish. The scales of these fish have taken on a pebbled texture to help it blend into its surroundings."
+ },
+ {
+  "name": "Perch",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Rainy, Rain, Storm",
+  "location": "River",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large river fish found on rainy days in fall."
+ },
+ {
+  "name": "Pike",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": true,
+  "description": "A common large river fish found in all seasons."
+ },
+ {
+  "name": "Pollock",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": true,
+  "description": "A common large ocean fish found in all seasons."
+ },
+ {
+  "name": "Pond Snail",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 25,
+  "fishing": false,
+  "diving": true,
+  "description": "A common pond gastropod found in all seasons."
+ },
+ {
+  "name": "Puffer Fish",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 90,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium ocean fish found in summer and winter."
+ },
+ {
+  "name": "Rainbow Trout",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium pond fish found in fall."
+ },
+ {
+  "name": "Razorback",
+  "rarity": "Rare",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 160,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare medium river fish found in fall."
+ },
+ {
+  "name": "Red Snapper",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean fish found in spring and fall."
+ },
+ {
+  "name": "River Snail",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 20,
+  "fishing": false,
+  "diving": true,
+  "description": "A common river gastropod found in all seasons."
+ },
+ {
+  "name": "Roach",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium pond fish found in all seasons."
+ },
+ {
+  "name": "Rock Bass",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": true,
+  "description": "A common medium river fish found in spring and fall."
+ },
+ {
+  "name": "Rock Guppy",
+  "rarity": "Uncommon",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Upper Mines",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon small Upper Mines fish. Very similar to a regular guppy."
+ },
+ {
+  "name": "Rockbiter",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Deep Earth",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 55,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium Deep Earth fish. This fish has an over-developed jaw to help it grind down stone."
+ },
+ {
+  "name": "Salmon",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large river fish found in spring and fall."
+ },
+ {
+  "name": "Sand Lance",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small ocean fish found in winter."
+ },
+ {
+  "name": "Sapphire Betta",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Tide Caverns",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small Tide Caverns fish. It has a lovely color."
+ },
+ {
+  "name": "Sardine",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": true,
+  "description": "A common small ocean fish found in all seasons."
+ },
+ {
+  "name": "Sauger",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond fish found in summer."
+ },
+ {
+  "name": "Saury",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean fish found in fall."
+ },
+ {
+  "name": "Sea Bass",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean fish found in winter."
+ },
+ {
+  "name": "Sea Bream",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean fish found in spring and fall."
+ },
+ {
+  "name": "Sea Urchin",
+  "rarity": "Uncommon",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Fish Trap",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": false,
+  "diving": false,
+  "description": "An uncommon small Fish Trap echinoderm. It's spiky, so handle with caution!"
+ },
+ {
+  "name": "Seaweed",
+  "rarity": "Common",
+  "size": "",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 15,
+  "fishing": false,
+  "diving": true,
+  "description": "A common plant, grows in all seasons."
+ },
+ {
+  "name": "Shad",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium river fish found in fall."
+ },
+ {
+  "name": "Shadow Bass",
+  "rarity": "Rare",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 140,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare medium river fish found in winter."
+ },
+ {
+  "name": "Shardfin",
+  "rarity": "Uncommon",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Deep Earth",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 55,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon small Deep Earth fish. This fish's sleek fin has an iridescent shimmer."
+ },
+ {
+  "name": "Shark",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 100,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant ocean fish found in fall."
+ },
+ {
+  "name": "Shrimp",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small ocean crustacean found in spring."
+ },
+ {
+  "name": "Silver Redhorse",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Deep Woods",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium Deep Woods fish found in all seasons."
+ },
+ {
+  "name": "Silver Squid",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Any",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 75,
+  "fishing": false,
+  "diving": false,
+  "description": "An uncommon fish that can only be lured with Uncommon Fish Bait. Widely considered to be good luck if caught."
+ },
+ {
+  "name": "Smallmouth Bass",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": true,
+  "description": "A common small river fish found in all seasons."
+ },
+ {
+  "name": "Snakehead",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 60,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon large pond fish found in spring and fall."
+ },
+ {
+  "name": "Snapping Turtle",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Summer",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond reptile found in summer and winter."
+ },
+ {
+  "name": "Snow Fish",
+  "rarity": "Legendary",
+  "size": "Medium",
+  "weather": "Blizzard",
+  "location": "Ocean",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 500,
+  "fishing": true,
+  "diving": false,
+  "description": "A legendary medium ocean fish found on blizzard days in winter."
+ },
+ {
+  "name": "Squid",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 30,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean cephalopod found in all seasons."
+ },
+ {
+  "name": "Stingray",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium ocean fish found in summer."
+ },
+ {
+  "name": "Stone Loach",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Upper Mines",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 35,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium Upper Mines fish. They easily blend in with the surrounding rocks."
+ },
+ {
+  "name": "Striped Bass",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond fish found in fall."
+ },
+ {
+  "name": "Sturgeon",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon large river fish found in spring and fall."
+ },
+ {
+  "name": "Sulfur Crab",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Lava Caves",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 60,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium Lava Caves crustacean. This crab is encased in a thick yellow coating of sulfur on its shell."
+ },
+ {
+  "name": "Sunny",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Rain, Thunderstorm, Snow, Blizzard",
+  "location": "The Deep Woods",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small Deep Woods fish found on rainy or snowy days in all seasons."
+ },
+ {
+  "name": "Sweetfish",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium river fish found in summer."
+ },
+ {
+  "name": "Swordfish",
+  "rarity": "Uncommon",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Fall"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon large ocean fish found in spring and fall."
+ },
+ {
+  "name": "Tarpon",
+  "rarity": "Rare",
+  "size": "Giant",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Summer"
+  ],
+  "sellPrice": 100,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare giant river fish found in summer."
+ },
+ {
+  "name": "Tetra",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in all seasons."
+ },
+ {
+  "name": "Tilapia",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small pond fish found in winter."
+ },
+ {
+  "name": "Transparent Jellyfish",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Tide Caverns",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common medium Tide Caverns invertebrate. It evolved in darkness, resulting in an unusual transparent appearance."
+ },
+ {
+  "name": "Trout",
+  "rarity": "Common",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": true,
+  "description": "A common medium river fish found in all seasons."
+ },
+ {
+  "name": "Tuna",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Ocean",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large ocean fish found in all seasons."
+ },
+ {
+  "name": "Turtle",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large pond reptile found in all seasons."
+ },
+ {
+  "name": "Walleye",
+  "rarity": "Common",
+  "size": "Large",
+  "weather": "Rainy, Rain, Thunderstorm",
+  "location": "River",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 45,
+  "fishing": true,
+  "diving": false,
+  "description": "A common large river fish found on rainy days in spring."
+ },
+ {
+  "name": "Water Balloon Fish",
+  "rarity": "Uncommon",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "The Tide Caverns",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 50,
+  "fishing": true,
+  "diving": false,
+  "description": "An uncommon medium Tide Caverns fish. It takes in an impressive amount of water to discourage predators."
+ },
+ {
+  "name": "White Perch",
+  "rarity": "Rare",
+  "size": "Medium",
+  "weather": "Any weather",
+  "location": "Pond",
+  "seasons": [
+   "Fall"
+  ],
+  "sellPrice": 120,
+  "fishing": true,
+  "diving": false,
+  "description": "A rare medium pond fish found in fall."
+ },
+ {
+  "name": "Winged Shrimp",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "The Ancient Ruins",
+  "seasons": [
+   "Spring",
+   "Summer",
+   "Fall",
+   "Winter"
+  ],
+  "sellPrice": 80,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small Ruins crustacean. These shrimp appear to have adapted to the extreme conditions found in the Ruins."
+ }
+]

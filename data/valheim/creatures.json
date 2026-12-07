@@ -1,0 +1,3447 @@
+[
+ {
+  "name": "Abomination",
+  "page": "Abomination",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 800,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Swing: 60 Blunt, 100 Chop, 60 Pickaxe",
+   "Slam: 80 Blunt, 100 Chop, 60 Pickaxe",
+   "Ground slam: 80 Blunt, 100 Chop, 60 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Abomination Trophy",
+    "qty": 1
+   },
+   {
+    "item": "Guck",
+    "qty": 1
+   },
+   {
+    "item": "Root",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [
+   "Blunt"
+  ],
+  "veryResistant": [
+   "Pierce"
+  ],
+  "immune": [
+   "Frost",
+   "Poison",
+   "Spirit"
+  ],
+  "stagger": "33%",
+  "summon": ""
+ },
+ {
+  "name": "Ash Crow",
+  "page": "Ash Crow",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": false,
+  "health": 1,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "0"
+  ],
+  "drops": [
+   {
+    "item": "3 Feathers",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Ashlands Dvergr",
+  "page": "Ashlands Dvergr",
+  "boss": false,
+  "faction": "Dvergr",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 1000,
+  "healthStars": [
+   2000,
+   3000
+  ],
+  "damage": [
+   "Shoot: 210 Pierce",
+   "Melee: 70 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Black marble",
+    "qty": 1
+   },
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Dvergr trophy",
+    "qty": 1
+   },
+   {
+    "item": "Soft tissue",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit",
+   "chop",
+   "pickaxe"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Asksvin",
+  "page": "Asksvin",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": true,
+  "health": 800,
+  "healthStars": [
+   1600,
+   2400
+  ],
+  "damage": [
+   "Bite: 75 Blunt, 75 Slash, 50 Chop, 50 Pickaxe",
+   "Headbutt: 120 Blunt, 100 Chop, 100 Pickaxe",
+   "Pounce: 150 Blunt, 50 Chop, 100 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Asksvin tail",
+    "qty": 1
+   },
+   {
+    "item": "Asksvin hide",
+    "qty": 1
+   },
+   {
+    "item": "Asksvin bladder",
+    "qty": 1
+   },
+   {
+    "item": "Asksvin trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire",
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Barka",
+  "page": "Barka",
+  "boss": false,
+  "faction": "Deep North",
+  "locations": [
+   "Deep North"
+  ],
+  "tameable": null,
+  "health": 2200,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Unknown",
+   "Three hit melee combo - X dmg",
+   "Fast melee hit - X dmg",
+   "Slow long range hit - X dmg"
+  ],
+  "drops": [
+   {
+    "item": "Frozen Branch",
+    "qty": 1
+   },
+   {
+    "item": "Barka Trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "n/a"
+  ],
+  "weak": [
+   "n/a"
+  ],
+  "resistant": [
+   "n/a"
+  ],
+  "veryResistant": [
+   "n/a"
+  ],
+  "immune": [
+   "n/a"
+  ],
+  "stagger": "n/a",
+  "summon": ""
+ },
+ {
+  "name": "Blob",
+  "page": "Blob",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 50,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Area of effect: 90 Poison"
+  ],
+  "drops": [
+   {
+    "item": "Ooze",
+    "qty": 1
+   },
+   {
+    "item": "Blob trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Frost",
+   "Lightning"
+  ],
+  "resistant": [
+   "Fire",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Boar",
+  "page": "Boar",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Meadows"
+  ],
+  "tameable": true,
+  "health": 10,
+  "healthStars": [
+   20,
+   30
+  ],
+  "damage": [
+   "Attack: 10 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Boar meat",
+    "qty": 1
+   },
+   {
+    "item": "Leather scraps",
+    "qty": 1
+   },
+   {
+    "item": "Boar trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Bonemass",
+  "page": "Bonemass",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": false,
+  "health": 5000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Area of effect: 130 Poison",
+   "Punch: 80 Blunt, 50 Poison, 1000 Chop, 1000 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Bonemass trophy",
+    "qty": 1
+   },
+   {
+    "item": "Wishbone",
+    "qty": 1
+   },
+   {
+    "item": "Bonemass Power",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Frost"
+  ],
+  "resistant": [
+   "Slash"
+  ],
+  "veryResistant": [
+   "Fire",
+   "Pierce"
+  ],
+  "immune": [
+   "Poison",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": "Withered bone x10"
+ },
+ {
+  "name": "Bonemaw Serpent",
+  "page": "Bonemaw",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 1100,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Spit: 40 Blunt, 20 Fire, 20 Poison",
+   "Bite: 140 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Bonemaw trophy",
+    "qty": 1
+   },
+   {
+    "item": "Bonemaw meat",
+    "qty": 1
+   },
+   {
+    "item": "Bonemaw tooth",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Frost"
+  ],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Brenna",
+  "page": "Brenna",
+  "boss": true,
+  "faction": "Undead",
+  "locations": [
+   "Smouldering Tombs"
+  ],
+  "tameable": false,
+  "health": 1200,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Sword: 60 Slash, 20 Fire",
+   "Fire nova: 75 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Hildir's brass chest",
+    "qty": 1
+   },
+   {
+    "item": "Brenna trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Frost"
+  ],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Poison"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Charred Marksman",
+  "page": "Charred Marksman",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 200,
+  "healthStars": [
+   400,
+   600
+  ],
+  "damage": [
+   "Bow: 90 Pierce",
+   "Bow volley: 60 Pierce"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [
+   "Fire"
+  ],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Charred Twitcher",
+  "page": "Charred Twitcher",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 220,
+  "healthStars": [
+   440,
+   660
+  ],
+  "damage": [
+   "Scratch: 100 Slash",
+   "Throw: 75 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Charred bone",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [
+   "Fire"
+  ],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Charred Warlock",
+  "page": "Charred Warlock",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 600,
+  "healthStars": [
+   1200,
+   1800
+  ],
+  "damage": [
+   "Fire: 100 Pierce + 20 Blunt, 70 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Charred bone",
+    "qty": 1
+   },
+   {
+    "item": "Warlock trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Pierce",
+   "Frost"
+  ],
+  "veryResistant": [
+   "Fire"
+  ],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Charred Warrior",
+  "page": "Charred Warrior",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 600,
+  "healthStars": [
+   1200,
+   1800
+  ],
+  "damage": [
+   "Swing: 150 Slash",
+   "Thrust: 160 Pierce",
+   "Feint: 130 Slash",
+   "Thrust feint: 160 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Charred bone",
+    "qty": 1
+   },
+   {
+    "item": "Warrior trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [
+   "Fire"
+  ],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Chicken",
+  "page": "Chicken",
+  "boss": false,
+  "faction": "Animal",
+  "locations": [],
+  "tameable": true,
+  "health": 10,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "0"
+  ],
+  "drops": [
+   {
+    "item": "Feathers",
+    "qty": 1
+   },
+   {
+    "item": "Chicken meat",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Crow",
+  "page": "Crow",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": false,
+  "health": 1,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "0"
+  ],
+  "drops": [
+   {
+    "item": "Feathers",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Deathsquito",
+  "page": "Deathsquito",
+  "boss": false,
+  "faction": "Plains",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": null,
+  "health": 10,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Sting: 90 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Deathsquito trophy",
+    "qty": 1
+   },
+   {
+    "item": "Needle",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Deer",
+  "page": "Deer",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Meadows",
+   "Black Forest"
+  ],
+  "tameable": false,
+  "health": 10,
+  "healthStars": [
+   20,
+   30
+  ],
+  "damage": [],
+  "drops": [
+   {
+    "item": "Deer hide",
+    "qty": 1
+   },
+   {
+    "item": "Deer trophy",
+    "qty": 1
+   },
+   {
+    "item": "Deer meat",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Drake",
+  "page": "Drake",
+  "boss": false,
+  "faction": "Mountain",
+  "locations": [
+   "Mountain"
+  ],
+  "tameable": null,
+  "health": 100,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Spit cold: 90 Frost"
+  ],
+  "drops": [
+   {
+    "item": "Drake trophy",
+    "qty": 1
+   },
+   {
+    "item": "Freeze gland",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Frost",
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Draugr",
+  "page": "Draugr",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 100,
+  "healthStars": [
+   200,
+   300
+  ],
+  "damage": [
+   "Axe: 48 Slash, 15 Chop",
+   "Bow: 48 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Draugr trophy",
+    "qty": 1
+   },
+   {
+    "item": "Entrails",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Draugr Elite",
+  "page": "Draugr Elite",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 200,
+  "healthStars": [
+   400,
+   600
+  ],
+  "damage": [
+   "Sword: 58 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Draugr Elite trophy",
+    "qty": 1
+   },
+   {
+    "item": "Entrails",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Dvergr Mage",
+  "page": "Dvergr Mage",
+  "boss": false,
+  "faction": "Dvergr",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": null,
+  "health": 350,
+  "healthStars": [
+   700,
+   1050
+  ],
+  "damage": [
+   "Fire mage:",
+   "Melee: 70 Blunt",
+   "Fireball: 130 Fire + 100 Fire",
+   "Clusterbomb: 100 Fire + 100 Fire",
+   "Ice mage:",
+   "Melee: 70 Blunt",
+   "Icebolt: 200 Frost",
+   "Nova: 100 Frost"
+  ],
+  "drops": [
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Black marble",
+    "qty": 1
+   },
+   {
+    "item": "Soft tissue",
+    "qty": 1
+   },
+   {
+    "item": "Dvergr trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire",
+   "Frost"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Dvergr Rogue",
+  "page": "Dvergr Rogue",
+  "boss": false,
+  "faction": "Dvergr",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": null,
+  "health": 350,
+  "healthStars": [
+   700,
+   1050
+  ],
+  "damage": [
+   "Shoot: 110 Pierce",
+   "Melee: 70 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Black marble",
+    "qty": 1
+   },
+   {
+    "item": "Soft tissue",
+    "qty": 1
+   },
+   {
+    "item": "Dvergr trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Eikthyr",
+  "page": "Eikthyr",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Meadows"
+  ],
+  "tameable": false,
+  "health": 500,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Antler: 20 Pierce, 1000 Chop, 1000 Pickaxe",
+   "Charge: 15 Lightning",
+   "Stomp: 15 Lightning"
+  ],
+  "drops": [
+   {
+    "item": "Eikthyr trophy",
+    "qty": 1
+   },
+   {
+    "item": "Hard antler",
+    "qty": 3
+   },
+   {
+    "item": "Eikthyr Power",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": "Deer trophy x2"
+ },
+ {
+  "name": "Fader",
+  "page": "Fader",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 25000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Fissure: 120 Fire, 80 Spirit, 40 Chop, 40 Pickaxe",
+   "Bite: 210 Pierce, 300 Chop, 300 Pickaxe",
+   "Claw: 200 Pierce, 300 Chop, 300 Pickaxe",
+   "Spin: 140 Pierce, 300 Chop, 300 Pickaxe",
+   "Flamebreath: 60 Fire, 40 Chop, 40 Pickaxe",
+   "Meteors: 40 Blunt, 120 Fire, 100 Chop, 100 Pickaxe + 80 Fire, 80 Spirit, 30 Chop, 30 Pickaxe",
+   "Wall of Fire: 80 Fire, 80 Spirit, 30 Chop, 30 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Fader relic",
+    "qty": 1
+   },
+   {
+    "item": "Fader trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Fallen Valkyrie",
+  "page": "Fallen Valkyrie",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": false,
+  "health": 1500,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Spit: Fire 80, Poison 18",
+   "Claws: 105 Slash, 55 Pierce",
+   "Spin: 80 Blunt, 140 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Celestial feather",
+    "qty": 1
+   },
+   {
+    "item": "Fallen Valkyrie trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Fenring",
+  "page": "Fenring",
+  "boss": false,
+  "faction": "Mountain",
+  "locations": [
+   "Mountain"
+  ],
+  "tameable": null,
+  "health": 300,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Claw: 85 Slash",
+   "Jump: 95 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Wolf fang",
+    "qty": 1
+   },
+   {
+    "item": "Fenring trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Fish",
+  "page": "Fish",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Rivers",
+   "Ocean",
+   "Frost Cave",
+   "Shoreline of any biome"
+  ],
+  "tameable": false,
+  "health": 1,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "0"
+  ],
+  "drops": [
+   {
+    "item": "Perch",
+    "qty": 1
+   },
+   {
+    "item": "Pike",
+    "qty": 1
+   },
+   {
+    "item": "Tuna",
+    "qty": 1
+   },
+   {
+    "item": "Trollfish",
+    "qty": 1
+   },
+   {
+    "item": "Giant herring",
+    "qty": 1
+   },
+   {
+    "item": "Tetra",
+    "qty": 1
+   },
+   {
+    "item": "Grouper",
+    "qty": 1
+   },
+   {
+    "item": "Anglerfish",
+    "qty": 1
+   },
+   {
+    "item": "Pufferfish",
+    "qty": 1
+   },
+   {
+    "item": "Coral cod",
+    "qty": 1
+   },
+   {
+    "item": "Magmafish",
+    "qty": 1
+   },
+   {
+    "item": "Northern salmon",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Frost Blob",
+  "page": "Frost Blob",
+  "boss": false,
+  "faction": "Mountain",
+  "locations": [],
+  "tameable": null,
+  "health": 50,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "100 Frost"
+  ],
+  "drops": [
+   {
+    "item": "Crystal",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Fire",
+   "Lightning"
+  ],
+  "resistant": [
+   "Slash",
+   "Pierce"
+  ],
+  "veryResistant": [
+   "Frost"
+  ],
+  "immune": [
+   "Poison",
+   "Chop",
+   "Pickaxe"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Fuling",
+  "page": "Fuling",
+  "boss": false,
+  "faction": "Plains",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": null,
+  "health": 175,
+  "healthStars": [
+   350,
+   525
+  ],
+  "damage": [
+   "Club: 85 Blunt",
+   "Spear: 85 Pierce",
+   "Sword: 85  Slash",
+   "Torch: 45 Blunt, 45 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Black metal scrap",
+    "qty": 1
+   },
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Fuling trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Fuling Berserker",
+  "page": "Fuling Berserker",
+  "boss": false,
+  "faction": "Plains",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": null,
+  "health": 800,
+  "healthStars": [
+   1600,
+   2400
+  ],
+  "damage": [
+   "Attack: 130 Blunt, 100 Chop, 40 Pickaxe",
+   "Rage attack: 130 Blunt, 100 Chop, 40 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Black metal scrap",
+    "qty": 1
+   },
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Fuling totem",
+    "qty": 1
+   },
+   {
+    "item": "Fuling berserker trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Fuling Shaman",
+  "page": "Fuling Shaman",
+  "boss": false,
+  "faction": "Plains",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": null,
+  "health": 100,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Protect: 100 Shield",
+   "Poke: 100 Blunt",
+   "Fireball: 20 Blunt, 100 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Black metal scrap",
+    "qty": 1
+   },
+   {
+    "item": "Bukeperries",
+    "qty": 1
+   },
+   {
+    "item": "Fuling shaman trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Gammeltroll",
+  "page": "Gammeltroll",
+  "boss": false,
+  "faction": "DeepNorth",
+  "locations": [
+   "Deep North"
+  ],
+  "tameable": false,
+  "health": 3000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Punch: 220 Blunt, 100 Chop, 40 Pickaxe",
+   "Ground slam: 200 Blunt, 100 Chop, 40 Pickaxe",
+   "Throw: 150 Blunt, 100 Chop, 80 Pickaxe"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [
+   "Pickaxe"
+  ],
+  "resistant": [
+   "Blunt",
+   "Slash",
+   "Pierce",
+   "Frost"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Spirit",
+   "Chop"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Geirrhafa",
+  "page": "Geirrhafa",
+  "boss": true,
+  "faction": "Mountain",
+  "locations": [
+   "Howling Caverns"
+  ],
+  "tameable": false,
+  "health": 3700,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Ice claw double: 60 Slash, 70 Frost",
+   "Ice claw: 40 Slash, 60 Frost",
+   "Frost: 100 Frost",
+   "Ice nova: 90 Frost"
+  ],
+  "drops": [
+   {
+    "item": "Hildir's silver chest",
+    "qty": 1
+   },
+   {
+    "item": "Geirrhafa trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Frost"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Ghost",
+  "page": "Ghost",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": null,
+  "health": 60,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 25 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Ectoplasm",
+    "qty": 1
+   },
+   {
+    "item": "Ghost trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Blunt",
+   "Slash",
+   "Pierce"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Gjall",
+  "page": "Gjall",
+  "boss": false,
+  "faction": "Mistlands",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": false,
+  "health": 1500,
+  "healthStars": [
+   3000,
+   4500
+  ],
+  "damage": [
+   "Spit: 50 Blunt, 80 Fire",
+   "Shake: 20 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Bilebag",
+    "qty": 1
+   },
+   {
+    "item": "Gjall trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Greydwarf",
+  "page": "Greydwarf",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": null,
+  "health": 40,
+  "healthStars": [
+   80,
+   120
+  ],
+  "damage": [
+   "Attack: 14 Slash",
+   "Throw: 10 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Greydwarf eye",
+    "qty": 1
+   },
+   {
+    "item": "Greydwarf trophy",
+    "qty": 1
+   },
+   {
+    "item": "Resin",
+    "qty": 1
+   },
+   {
+    "item": "Stone",
+    "qty": 1
+   },
+   {
+    "item": "Wood",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Fire"
+  ],
+  "weak": [],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Greydwarf Brute",
+  "page": "Greydwarf Brute",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": null,
+  "health": 150,
+  "healthStars": [
+   300,
+   450
+  ],
+  "damage": [
+   "Attack: 30 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Ancient seed",
+    "qty": 1
+   },
+   {
+    "item": "Dandelion",
+    "qty": 1
+   },
+   {
+    "item": "Greydwarf Brute trophy",
+    "qty": 1
+   },
+   {
+    "item": "Greydwarf eye",
+    "qty": 1
+   },
+   {
+    "item": "Stone",
+    "qty": 1
+   },
+   {
+    "item": "Wood",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Fire"
+  ],
+  "weak": [],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Greydwarf Shaman",
+  "page": "Greydwarf Shaman",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": null,
+  "health": 60,
+  "healthStars": [
+   120,
+   180
+  ],
+  "damage": [
+   "Magic attack: 30 Poison",
+   "Attack: 14 Slash",
+   "Heal: 20 Health over 4s"
+  ],
+  "drops": [
+   {
+    "item": "Greydwarf eye",
+    "qty": 1
+   },
+   {
+    "item": "Greydwarf Shaman trophy",
+    "qty": 1
+   },
+   {
+    "item": "Resin",
+    "qty": 1
+   },
+   {
+    "item": "Wood",
+    "qty": 1
+   },
+   {
+    "item": "Bukeperries",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Fire"
+  ],
+  "weak": [],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "33%",
+  "summon": ""
+ },
+ {
+  "name": "Greyling",
+  "page": "Greyling",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Meadows"
+  ],
+  "tameable": null,
+  "health": 20,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 5 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Resin",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Fire"
+  ],
+  "weak": [],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Growth",
+  "page": "Growth",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": null,
+  "health": 100,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 45 Blunt, 50 Poison"
+  ],
+  "drops": [
+   {
+    "item": "Tar",
+    "qty": 1
+   },
+   {
+    "item": "Growth trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Fire"
+  ],
+  "resistant": [
+   "Frost",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Gull",
+  "page": "Gull",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Meadows",
+   "Black Forest",
+   "Plains",
+   "Ocean"
+  ],
+  "tameable": false,
+  "health": 1,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "0"
+  ],
+  "drops": [
+   {
+    "item": "Feathers",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Hare",
+  "page": "Hare",
+  "boss": false,
+  "faction": "Animal",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": false,
+  "health": 10,
+  "healthStars": [
+   20,
+   30
+  ],
+  "damage": [],
+  "drops": [
+   {
+    "item": "Hare meat",
+    "qty": 1
+   },
+   {
+    "item": "Scale hide",
+    "qty": 1
+   },
+   {
+    "item": "Hare trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Hen",
+  "page": "Hen",
+  "boss": false,
+  "faction": "Animal",
+  "locations": [],
+  "tameable": true,
+  "health": 80,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "10 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Feathers",
+    "qty": 1
+   },
+   {
+    "item": "Chicken meat",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Kvastur",
+  "page": "Kvastur",
+  "boss": false,
+  "faction": "Dvergr",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 700,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 80 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Resin",
+    "qty": 1
+   },
+   {
+    "item": "Wood",
+    "qty": 1
+   },
+   {
+    "item": "Kvastur trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Fire"
+  ],
+  "weak": [
+   "Chop"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Spirit",
+   "Pickaxe"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Lava Blob",
+  "page": "Lava Blob",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": false,
+  "health": 300,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Area of effect: 70 Blunt, 30 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Proustite powder",
+    "qty": 1
+   },
+   {
+    "item": "Sulfur",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Frost",
+   "Lightning"
+  ],
+  "resistant": [
+   "Pierce",
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire"
+  ],
+  "stagger": "No",
+  "summon": ""
+ },
+ {
+  "name": "Leech",
+  "page": "Leech",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 60,
+  "healthStars": [
+   120,
+   180
+  ],
+  "damage": [
+   "Bite: 20 Pierce, 70 Poison"
+  ],
+  "drops": [
+   {
+    "item": "Bloodbag",
+    "qty": 1
+   },
+   {
+    "item": "Leech trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Lox",
+  "page": "Lox",
+  "boss": false,
+  "faction": "Plains",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": true,
+  "health": 1000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Bite: 130 Slash",
+   "Stomp: 120 Blunt, 100 Chop, 100 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Lox meat",
+    "qty": 1
+   },
+   {
+    "item": "Lox pelt",
+    "qty": 1
+   },
+   {
+    "item": "Lox trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [
+   "Blunt",
+   "Frost",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Mistile",
+  "page": "Mistile",
+  "boss": false,
+  "faction": "Dvergr",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": null,
+  "health": 1,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Kamikaze: 150 Blunt"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Moder",
+  "page": "Moder",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Mountain"
+  ],
+  "tameable": false,
+  "health": 7500,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Bite: 120 Pierce, 1000 Chop, 1000 Pickaxe",
+   "Claw: 110 Slash, 1000 Chop, 1000 Pickaxe",
+   "Spit shotgun: 30 Pierce, 200 Frost, 200 Chop, 200 Pickaxe",
+   "Cold breath: 200 Frost, 200 Chop, 200 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Dragon tear",
+    "qty": 1
+   },
+   {
+    "item": "Moder trophy",
+    "qty": 1
+   },
+   {
+    "item": "Moder Power",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Frost",
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": "Dragon egg x3"
+ },
+ {
+  "name": "Moose",
+  "page": "Moose",
+  "boss": false,
+  "faction": "Deep North",
+  "locations": [
+   "Deep North"
+  ],
+  "tameable": true,
+  "health": 1000,
+  "healthStars": [
+   2000,
+   3000
+  ],
+  "damage": [],
+  "drops": [
+   {
+    "item": "Moose meat",
+    "qty": 1
+   },
+   {
+    "item": "Moose pelt",
+    "qty": 1
+   },
+   {
+    "item": "Moose trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Morgen",
+  "page": "Morgen",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 1600,
+  "healthStars": [
+   3200,
+   4800
+  ],
+  "damage": [
+   "Bite: 160 Blunt, 100 Chop, 100 Pickaxe",
+   "Roll R: 50 Blunt, 100 Chop, 100 Pickaxe",
+   "Roll L: 50 Blunt, 100 Chop, 100 Pickaxe",
+   "Swipe: 160 Pierce, 100 Chop, 100 Pickaxe",
+   "Body slam: 160 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Morgen sinew",
+    "qty": 1
+   },
+   {
+    "item": "Morgen heart",
+    "qty": 1
+   },
+   {
+    "item": "Morgen trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Lightning"
+  ],
+  "resistant": [
+   "Blunt",
+   "Slash",
+   "Pierce",
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Neck",
+  "page": "Neck",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Meadows"
+  ],
+  "tameable": null,
+  "health": 5,
+  "healthStars": [
+   10,
+   15
+  ],
+  "damage": [
+   "Bite: 6 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Neck tail",
+    "qty": 1
+   },
+   {
+    "item": "Neck trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Oozer",
+  "page": "Oozer",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 150,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Area of effect: 115 Poison"
+  ],
+  "drops": [
+   {
+    "item": "Ooze",
+    "qty": 1
+   },
+   {
+    "item": "Scrap iron",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Frost",
+   "Lightning"
+  ],
+  "resistant": [
+   "Fire",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Rancid Remains",
+  "page": "Rancid Remains",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": null,
+  "health": 100,
+  "healthStars": [
+   200,
+   300
+  ],
+  "damage": [
+   "Mace: 20 Blunt, 30 Poison"
+  ],
+  "drops": [
+   {
+    "item": "Bone fragments",
+    "qty": 1
+   },
+   {
+    "item": "Rancid Remains trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Fire"
+  ],
+  "resistant": [
+   "Pierce",
+   "Frost"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Riktig Fuling",
+  "page": "Riktig fuling",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [],
+  "tameable": false,
+  "health": 1000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [],
+  "drops": [
+   {
+    "item": "Bloodstone",
+    "qty": 1
+   },
+   {
+    "item": "Iolite",
+    "qty": 1
+   },
+   {
+    "item": "Jade",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Root",
+  "page": "Root (creature)",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": null,
+  "health": 20,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 55 Blunt, 20 Chop, 20 Pickaxe"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [
+   "Fire"
+  ],
+  "resistant": [
+   "Frost"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Seeker",
+  "page": "Seeker",
+  "boss": false,
+  "faction": "Mistlands",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": false,
+  "health": 200,
+  "healthStars": [
+   400,
+   600
+  ],
+  "damage": [
+   "Pincers: 90 Pierce",
+   "Claw: 120 Pierce",
+   "Ground slam: 100 Blunt",
+   "Ground slam flying: 100 Blunt"
+  ],
+  "drops": [
+   {
+    "item": "Seeker meat",
+    "qty": 1
+   },
+   {
+    "item": "Carapace",
+    "qty": 1
+   },
+   {
+    "item": "Seeker trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Blunt",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Seeker Brood",
+  "page": "Seeker Brood",
+  "boss": false,
+  "faction": "Mistlands",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": false,
+  "health": 20,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 60 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Royal Jelly",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Blunt",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Seeker Soldier",
+  "page": "Seeker Soldier",
+  "boss": false,
+  "faction": "Mistlands",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": false,
+  "health": 1500,
+  "healthStars": [
+   3000,
+   4500
+  ],
+  "damage": [
+   "Ram: 100 Blunt, 100 Chop, 100 Pickaxe",
+   "Bite: 100 Slash",
+   "Ground slam: 120 Blunt, 100 Chop, 100 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Carapace",
+    "qty": 1
+   },
+   {
+    "item": "Mandible",
+    "qty": 1
+   },
+   {
+    "item": "Seeker meat",
+    "qty": 1
+   },
+   {
+    "item": "Seeker soldier trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Blunt",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Serpent",
+  "page": "Serpent",
+  "boss": false,
+  "faction": "Sea",
+  "locations": [
+   "Ocean"
+  ],
+  "tameable": null,
+  "health": 400,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Attack: 70 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Serpent meat",
+    "qty": 1
+   },
+   {
+    "item": "Serpent scale",
+    "qty": 1
+   },
+   {
+    "item": "Serpent trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Frost"
+  ],
+  "resistant": [
+   "Poison"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Skeleton",
+  "page": "Skeleton",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Black Forest",
+   "Swamp",
+   "Mountain"
+  ],
+  "tameable": null,
+  "health": 40,
+  "healthStars": [
+   80,
+   120
+  ],
+  "damage": [
+   "Sword: 25 Slash",
+   "Bow: 20 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Bone fragments",
+    "qty": 1
+   },
+   {
+    "item": "Skeleton trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Fire"
+  ],
+  "resistant": [
+   "Pierce",
+   "Frost"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Skelett",
+  "page": "Dead Raiser",
+  "boss": false,
+  "faction": "Players",
+  "locations": [],
+  "tameable": true,
+  "health": 400,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "50 Slash",
+   "40 Pierce"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [
+   "Blunt",
+   "Fire"
+  ],
+  "resistant": [
+   "Pierce",
+   "Frost"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Skugg",
+  "page": "Skugg",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 400,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Shoot: Pierce 120"
+  ],
+  "drops": [
+   {
+    "item": "Bone fragments",
+    "qty": 1
+   },
+   {
+    "item": "Charred cogwheel",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Pierce",
+   "Pickaxe",
+   "Fire",
+   "Lightning"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Stone Golem",
+  "page": "Stone Golem",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Mountain"
+  ],
+  "tameable": null,
+  "health": 800,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Sledge",
+   "Ground slam: 110 Blunt, 100 Chop, 100 Pickaxe",
+   "Double smash: 110 Blunt, 100 Chop, 100 Pickaxe",
+   "Spike",
+   "Spike: 110 Pierce, 100 Chop, 100 Pickaxe",
+   "Spike sweep: 110 Blunt, 100 Chop, 100 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Crystal",
+    "qty": 1
+   },
+   {
+    "item": "Stone",
+    "qty": 1
+   },
+   {
+    "item": "Stone Golem trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Pickaxe"
+  ],
+  "weak": [],
+  "resistant": [
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Frost",
+   "Poison",
+   "Spirit"
+  ],
+  "stagger": "33%",
+  "summon": ""
+ },
+ {
+  "name": "Summoned Root",
+  "page": "Staff of the Wild",
+  "boss": false,
+  "faction": "Player",
+  "locations": [],
+  "tameable": null,
+  "health": 250,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "70 Blunt, 40 poison, 20 Chop, 20 Pickaxe (40 knockback, 4x backstab)"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Chop",
+   "Pickaxe"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Summoned troll",
+  "page": "Trollstav",
+  "boss": false,
+  "faction": "Summoned Troll",
+  "locations": [],
+  "tameable": null,
+  "health": 2000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Punch, Log swing: 60 Blunt, 100 Chop, 40 Pickaxe",
+   "Ground slam, Log overhead: 70 Blunt, 100 Chop, 40 Pickaxe",
+   "Ground slam area: 50 Blunt, 50 Chop, 30 Pickaxe",
+   "Stone throw: 80 Blunt, 60 Chop, 40 Pickaxe"
+  ],
+  "drops": [],
+  "veryWeak": [],
+  "weak": [
+   "Frost"
+  ],
+  "resistant": [
+   "Blunt"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit",
+   "Fire",
+   "Chop",
+   "Pickaxe"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Summoned Twitcher",
+  "page": "Summoned Twitcher",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 50,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "100 Slash",
+   "75 Pierce"
+  ],
+  "drops": [
+   {
+    "item": "Charred bone",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Spirit"
+  ],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [
+   "Fire"
+  ],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Surtling",
+  "page": "Surtling",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 20,
+  "healthStars": [
+   40,
+   60
+  ],
+  "damage": [
+   "Fireball: 10 Blunt, 40 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Surtling core",
+    "qty": 1
+   },
+   {
+    "item": "Coal",
+    "qty": 1
+   },
+   {
+    "item": "Surtling trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Frost",
+   "Water"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Fire",
+   "Poison",
+   "Spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "The Elder",
+  "page": "The Elder",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": false,
+  "health": 2500,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Shoot: 35 Pierce, 20 Chop, 20 Pickaxe",
+   "Stomp: 60 Blunt, 1000 Chop, 1000 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "The Elder trophy",
+    "qty": 1
+   },
+   {
+    "item": "Swamp key",
+    "qty": 1
+   },
+   {
+    "item": "The Elder Power",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [
+   "Fire"
+  ],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Poison",
+   "Spirit",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": "Ancient seed x3"
+ },
+ {
+  "name": "The Queen",
+  "page": "The Queen",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": null,
+  "health": 12500,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Rush: 100 Slash, 300 Chop, 300 Pickaxe",
+   "Bite: 140 Pierce, 100 Poison, 300 Chop, 300 Pickaxe",
+   "Spit: 40 Blunt, 40 Poison, 50 Chop, 50 Pickaxe",
+   "Slap: 130 Slash, 300 Chop, 300 Pickaxe",
+   "Pierce AoE: 150 Pierce, 300 Chop, 300 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Majestic carapace",
+    "qty": 1
+   },
+   {
+    "item": "The Queen trophy",
+    "qty": 1
+   },
+   {
+    "item": "The Queen's Power",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Pierce"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Tick",
+  "page": "Tick",
+  "boss": false,
+  "faction": "",
+  "locations": [
+   "Mistlands"
+  ],
+  "tameable": false,
+  "health": 50,
+  "healthStars": [
+   100,
+   150
+  ],
+  "damage": [
+   "Attach: 50 Pierce every 0.5s"
+  ],
+  "drops": [
+   {
+    "item": "Blood clot",
+    "qty": 1
+   },
+   {
+    "item": "Tick trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Pierce"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ },
+ {
+  "name": "Troll",
+  "page": "Troll",
+  "boss": false,
+  "faction": "Forest",
+  "locations": [
+   "Black Forest"
+  ],
+  "tameable": false,
+  "health": 600,
+  "healthStars": [
+   1200,
+   1800
+  ],
+  "damage": [
+   "Unarmed:",
+   "Punch: 60 Blunt, 100 Chop, 40 Pickaxe",
+   "Ground slam: 70 Blunt, 100 Chop, 40 Pickaxe",
+   "Throw: 50 Blunt, 60 Chop, 40 Pickaxe",
+   "Log-wielding:",
+   "Log swing V: 70 Blunt, 100 Chop, 40 Pickaxe",
+   "Log swing H: 60 Blunt, 100 Chop, 40 Pickaxe"
+  ],
+  "drops": [
+   {
+    "item": "Coins",
+    "qty": 1
+   },
+   {
+    "item": "Troll hide",
+    "qty": 1
+   },
+   {
+    "item": "Troll trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Pierce"
+  ],
+  "resistant": [
+   "Blunt"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "30%",
+  "summon": ""
+ },
+ {
+  "name": "Volture",
+  "page": "Volture",
+  "boss": false,
+  "faction": "Demon",
+  "locations": [
+   "Ashlands"
+  ],
+  "tameable": null,
+  "health": 200,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Talons: 110 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Volture meat",
+    "qty": 1
+   },
+   {
+    "item": "Volture egg",
+    "qty": 1
+   },
+   {
+    "item": "Feathers",
+    "qty": 1
+   },
+   {
+    "item": "Volture trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Frost"
+  ],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Wolf",
+  "page": "Wolf",
+  "boss": false,
+  "faction": "Mountain",
+  "locations": [
+   "Mountain"
+  ],
+  "tameable": true,
+  "health": 80,
+  "healthStars": [
+   160,
+   240
+  ],
+  "damage": [
+   "Attack: 70 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Wolf meat",
+    "qty": 1
+   },
+   {
+    "item": "Wolf fang",
+    "qty": 1
+   },
+   {
+    "item": "Wolf pelt",
+    "qty": 1
+   },
+   {
+    "item": "Wolf trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Wraith",
+  "page": "Wraith",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 100,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Melee: 60 Slash"
+  ],
+  "drops": [
+   {
+    "item": "Chain",
+    "qty": 1
+   },
+   {
+    "item": "Wraith trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Fire",
+   "Spirit"
+  ],
+  "resistant": [
+   "Blunt",
+   "Pierce",
+   "Slash"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Frost",
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Writhan",
+  "page": "Writhan",
+  "boss": false,
+  "faction": "Undead",
+  "locations": [
+   "Swamp"
+  ],
+  "tameable": null,
+  "health": 400,
+  "healthStars": [
+   800,
+   1200
+  ],
+  "damage": [
+   "Bite: 40 Pierce, 30 Poison"
+  ],
+  "drops": [
+   {
+    "item": "Writhan Roots",
+    "qty": 1
+   },
+   {
+    "item": "Writhan trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [
+   "Slash"
+  ],
+  "resistant": [
+   "Blunt",
+   "Fire"
+  ],
+  "veryResistant": [],
+  "immune": [
+   "Poison"
+  ],
+  "stagger": "50%",
+  "summon": ""
+ },
+ {
+  "name": "Yagluth",
+  "page": "Yagluth",
+  "boss": true,
+  "faction": "Boss",
+  "locations": [
+   "Plains"
+  ],
+  "tameable": false,
+  "health": 10000,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Beam: 40 Fire 20 Lightning, 50 Chop, 50 Pickaxe",
+   "Meteors: 40 Blunt, 120 Fire, 50 Chop, 50 Pickaxe",
+   "Nova: 65 Fire, 65 Lightning, 100 Chop, 100 Pickaxe + 100 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Yagluth trophy",
+    "qty": 1
+   },
+   {
+    "item": "Torn spirit",
+    "qty": 1
+   },
+   {
+    "item": "Yagluth Power",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [
+   "Fire"
+  ],
+  "veryResistant": [
+   "Pierce"
+  ],
+  "immune": [
+   "Poison",
+   "Stagger"
+  ],
+  "stagger": "",
+  "summon": "Fuling totem x5"
+ },
+ {
+  "name": "Zil & Thungr",
+  "page": "Zil & Thungr",
+  "boss": true,
+  "faction": "Plains",
+  "locations": [
+   "Sealed tower"
+  ],
+  "tameable": false,
+  "health": 4200,
+  "healthStars": [
+   null,
+   null
+  ],
+  "damage": [
+   "Thungr:",
+   "Attack: 150 Blunt, 100 Chop, 40 Pickaxe",
+   "Rage attack: 130 Blunt, 100 Chop, 40 Pickaxe",
+   "Zil:",
+   "Fireball: 20 Blunt, 100 Fire"
+  ],
+  "drops": [
+   {
+    "item": "Hildir's bronze chest",
+    "qty": 1
+   },
+   {
+    "item": "Zil trophy",
+    "qty": 1
+   },
+   {
+    "item": "Thungr trophy",
+    "qty": 1
+   }
+  ],
+  "veryWeak": [],
+  "weak": [],
+  "resistant": [],
+  "veryResistant": [],
+  "immune": [
+   "Spirit"
+  ],
+  "stagger": "",
+  "summon": ""
+ }
+]

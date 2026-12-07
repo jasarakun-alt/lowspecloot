@@ -86,8 +86,8 @@ function home(site, posts) {
   <div class="hero-cta">${site.heroLinks.map((l, i) => `<a class="btn ${i ? 'ghost' : ''}" href="${l.url}">${esc(l.label)}</a>`).join('')}</div></div>
   ${hero ? `<a class="hero-post" href="${hero.url}"><span class="pill">Latest</span><h2>${esc(hero.title)}</h2><p>${esc(hero.description || '')}</p></a>` : ''}
 </section>
-<h2 class="sec">Pick your game</h2>
-<div class="games">${Object.entries(site.games).map(([id, g]) => gameCard(id, g, posts.filter(p => p.game === id).length + (g.toolCount || 0))).join('')}</div>
+<h2 class="sec">Pick your game <a class="note" href="/games/" style="font-size:.85rem;margin-left:8px">all games →</a></h2>
+<div class="games">${Object.entries(site.games).sort((a, b) => (b[1].count || 0) - (a[1].count || 0)).slice(0, 6).map(([id, g]) => gameCard(id, g, g.count ?? posts.filter(p => p.game === id).length)).join('')}</div>
 <div class="layout"><div>
 <h2 class="sec">Latest guides</h2>
 <div class="grid">${rest.map(card).join('')}</div>
@@ -97,7 +97,7 @@ function home(site, posts) {
 
 function sidebar(site) {
   const posts = site._posts || [];
-  return `<div class="box"><h4>Games</h4>${Object.entries(site.games).map(([id, g]) => `<a class="side-link" href="/${id}/">${esc(g.name)} <small>›</small></a>`).join('')}</div>
+  return `<div class="box"><h4>Games</h4>${Object.entries(site.games).sort((a, b) => a[1].name.localeCompare(b[1].name)).map(([id, g]) => `<a class="side-link" href="/${id}/">${esc(g.name)} <small>›</small></a>`).join('')}</div>
 <div class="box"><h4>PC & free games</h4>${Object.entries(site.categories).map(([k, v]) => `<a class="side-link" href="/category/${k}/">${esc(v)} <small>${posts.filter(p => p.category === k).length}</small></a>`).join('')}</div>
 ${adSlot(site, 'sidebar')}
 <div class="box"><h4>Tools</h4>${site.tools.map(t => `<a class="side-link" href="${t.url}">${esc(t.label)}</a>`).join('')}</div>`;
@@ -155,4 +155,9 @@ ${g.attribution ? `<p class="note">${g.attribution}</p>` : ''}
 </div><aside class="side">${sidebar(site)}</aside></div>` + foot(site);
 }
 
-module.exports = { adSlot, home, post, page, listPage, tool, wrap, gameHub, esc, fmtDate };
+function gamesIndex(site) {
+  const list = Object.entries(site.games).sort((a, b) => a[1].name.localeCompare(b[1].name));
+  return head(site, { title: 'All games – guides, tools & databases', description: `Guides, tools and data for ${list.length} games: ${list.map(([, g]) => g.name).join(', ')}. Checked weekly against game updates.`, url: '/games/' }) + `<h1 class="page-h">All games</h1><p class="lead">Every game we cover. Each hub has guides, tools and data that we re-check every week after game updates.</p><div class="games">${list.map(([id, g]) => gameCard(id, g, g.count ?? 0)).join('')}</div>` + foot(site);
+}
+
+module.exports = { gamesIndex, adSlot, home, post, page, listPage, tool, wrap, gameHub, esc, fmtDate };

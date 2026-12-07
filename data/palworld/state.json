@@ -1,90 +1,82 @@
 {
  "news": [
-  "1851095567575831",
-  "1850460852986596",
-  "1849827110442979",
-  "1847920302229254",
-  "1846651706695192"
+  "677391039676285467",
+  "677390404958552117",
+  "677389771217044116",
+  "677387864414093594",
+  "674008896091719830",
+  "670629296167978388",
+  "698775523599320162",
+  "695397189431592456",
+  "695396555568448503",
+  "695395286786244641"
  ],
  "revisions": {
   "Breeding": {
    "revid": 48139,
-   "timestamp": "2026-12-06T16:13:10Z",
-   "comment": "/* External Tools */ please put it at the bottom",
-   "user": "BURG.L"
+   "timestamp": "2026-12-07T23:25:53.743Z",
+   "comment": ""
   },
   "Passive Skills": {
    "revid": 45137,
-   "timestamp": "2026-10-18T11:58:10Z",
-   "comment": "/* Acquisition */",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:25:54.573Z",
+   "comment": ""
   },
   "Cakes": {
    "revid": 44417,
-   "timestamp": "2026-08-31T08:32:08Z",
-   "comment": "",
-   "user": "LordApollyon"
+   "timestamp": "2026-12-07T23:25:55.268Z",
+   "comment": ""
   },
   "Pal Surgery Table": {
    "revid": 39110,
-   "timestamp": "2026-07-30T22:37:48Z",
-   "comment": "Updating Structure Page, Updated Infobox,Updated Crafting Recipe",
-   "user": "Nikki Bot"
+   "timestamp": "2026-12-07T23:25:55.979Z",
+   "comment": ""
   },
   "Artisan": {
    "revid": 45687,
-   "timestamp": "2026-10-24T11:43:55Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:25:56.756Z",
+   "comment": ""
   },
   "Serious": {
    "revid": 45698,
-   "timestamp": "2026-10-24T11:48:13Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:25:57.371Z",
+   "comment": ""
   },
   "Legend": {
    "revid": 45841,
-   "timestamp": "2026-10-25T17:17:13Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:25:58.090Z",
+   "comment": ""
   },
   "Musclehead": {
    "revid": 45697,
-   "timestamp": "2026-10-24T11:47:52Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:25:58.794Z",
+   "comment": ""
   },
   "Remarkable Craftsmanship": {
    "revid": 45734,
-   "timestamp": "2026-10-24T19:00:41Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:25:59.492Z",
+   "comment": ""
   },
   "Serenity": {
    "revid": 45685,
-   "timestamp": "2026-10-24T11:42:57Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:26:00.191Z",
+   "comment": ""
   },
   "Philanthropist": {
    "revid": 45849,
-   "timestamp": "2026-10-25T17:26:30Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:26:00.888Z",
+   "comment": ""
   },
   "Insomnia": {
    "revid": 45703,
-   "timestamp": "2026-10-24T11:51:30Z",
-   "comment": "",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:26:01.606Z",
+   "comment": ""
   },
   "Pal Eggs": {
    "revid": 46975,
-   "timestamp": "2026-11-10T14:04:13Z",
-   "comment": "Stray line",
-   "user": "-xDzrq"
+   "timestamp": "2026-12-07T23:26:02.292Z",
+   "comment": ""
   }
  },
- "lastRun": "2026-12-07T22:27:27.322Z"
+ "lastRun": "2026-12-07T23:26:02.292Z"
 }

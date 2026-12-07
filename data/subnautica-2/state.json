@@ -1,0 +1,143 @@
+{
+ "news": [
+  "670635005516450958",
+  "670634371777037305",
+  "670635005516448337",
+  "670635005516449275",
+  "670635005516449271",
+  "670635005516449273",
+  "670635005516449697",
+  "670635005516448348",
+  "670634371777037701",
+  "670634371777037443"
+ ],
+ "revisions": {
+  "Base Building": {
+   "revid": 1390,
+   "timestamp": "2026-06-21T12:34:46Z",
+   "comment": "typo",
+   "user": "AuthYY"
+  },
+  "Seabases": {
+   "revid": 468,
+   "timestamp": "2026-05-21T16:50:26Z",
+   "comment": "",
+   "user": "Quackexclamationmark"
+  },
+  "Fabricator": {
+   "revid": 1264,
+   "timestamp": "2026-05-31T05:36:14Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Processor": {
+   "revid": 1275,
+   "timestamp": "2026-05-31T17:47:00Z",
+   "comment": "Created page with \"The Processor is used for [[crafting]] ingots, strong acid, and items with alternate recipes. The Processor takes significantly more time to craft items than any other crafting station, with the fastest recipes taking 30 seconds per item and the slowest taking 2 minutes per item.   The Processor is obtained by scanning fragments and needs a [[Habitat Builder (Subnautica 2)|Habitat Builder]] in order for the player to use it and needs to be [[Base Building|built]] in a ro...\"",
+   "user": "Negative614"
+  },
+  "Modification Station (Subnautica 2)": {
+   "revid": 934,
+   "timestamp": "2026-05-26T13:08:39Z",
+   "comment": "3 revisions imported: import from the main Subnautica Wiki, per SLSCool",
+   "user": "Spongebob456"
+  },
+  "Dive Elevator": {
+   "revid": 449,
+   "timestamp": "2026-05-17T16:54:07Z",
+   "comment": "",
+   "user": "Aubri"
+  },
+  "Crafting": {
+   "revid": 1256,
+   "timestamp": "2026-05-31T03:22:47Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Feedback Resonator": {
+   "revid": 1278,
+   "timestamp": "2026-06-01T00:19:42Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Tadpole": {
+   "revid": 1374,
+   "timestamp": "2026-06-08T01:29:28Z",
+   "comment": "",
+   "user": "PRO63135"
+  },
+  "Titanium": {
+   "revid": 1266,
+   "timestamp": "2026-05-31T05:43:14Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Copper": {
+   "revid": 1213,
+   "timestamp": "2026-05-31T00:27:00Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Quartz": {
+   "revid": 1247,
+   "timestamp": "2026-05-31T02:56:41Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Silver": {
+   "revid": 1239,
+   "timestamp": "2026-05-31T02:34:05Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Gold": {
+   "revid": 1272,
+   "timestamp": "2026-05-31T05:44:22Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Sulfur": {
+   "revid": 1250,
+   "timestamp": "2026-05-31T03:00:55Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Lithium (Subnautica 2)": {
+   "revid": 1113,
+   "timestamp": "2026-05-27T13:02:15Z",
+   "comment": "",
+   "user": "Owlapple"
+  },
+  "Lead": {
+   "revid": 1265,
+   "timestamp": "2026-05-31T05:43:00Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Salt": {
+   "revid": 1271,
+   "timestamp": "2026-05-31T05:44:12Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Celestine": {
+   "revid": 1273,
+   "timestamp": "2026-05-31T05:44:34Z",
+   "comment": "",
+   "user": "Negative614"
+  },
+  "Sonic Resonator": {
+   "revid": 466,
+   "timestamp": "2026-05-21T13:42:37Z",
+   "comment": "Quackexclamationmark moved page [[Resonator]] to [[Sonic Resonator]]: Misspelled title",
+   "user": "Quackexclamationmark"
+  },
+  "Metal Salvage": {
+   "revid": 1236,
+   "timestamp": "2026-05-31T01:09:42Z",
+   "comment": "Created page with \"[[File:Image 2026-05-30 180902649.png|thumb|Picture of Metal Salvage used in the Databank Entry]] Scrap metal from the Cicada Ship. Commonly found near debris wrecks.  == Databank Entry == Debris from a human habitat or vehicle. Easily converted into raw materials in a fabricator.\"",
+   "user": "Negative614"
+  }
+ },
+ "lastRun": "2026-12-07T23:26:13.592Z"
+}

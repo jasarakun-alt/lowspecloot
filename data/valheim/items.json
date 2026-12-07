@@ -1,0 +1,4506 @@
+[
+ {
+  "name": "{{PAGENAME}}",
+  "page": "Timberwood",
+  "type": "wood",
+  "source": "Timber",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Acorns",
+  "page": "Acorns",
+  "type": "seed",
+  "source": "Oak",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, and Plains"
+ },
+ {
+  "name": "Amber",
+  "page": "Amber",
+  "type": "valuable",
+  "source": "Burial Chambers, chests",
+  "usage": "Selling to a Trader",
+  "weight": 0.1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Amber pearl",
+  "page": "Amber pearl",
+  "type": "valuable",
+  "source": "Burial Chambers, Troll Cave, Sunken Crypts, Stone Grave, Viking Graveyard",
+  "usage": "Selling to a Trader",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Ancient bark",
+  "page": "Ancient Bark",
+  "type": "wood",
+  "source": "Ancient Tree in Swamp biomes",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Ancient seed",
+  "page": "Ancient Seed",
+  "type": "misc",
+  "source": "Greydwarf brute, Greydwarf nest",
+  "usage": "Crafting, Summon The Elder",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Anglerfish",
+  "page": "Anglerfish",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Crafting, Decoration",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Anti-Sting Concoction",
+  "page": "Anti-Sting Concoction",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Anti-sting",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "Prevent Deathsquito attacks"
+ },
+ {
+  "name": "Ashlands gourmet bowl",
+  "page": "Ashlands Gourmet Bowl",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Cooked asksvin tail",
+    "qty": 3
+   },
+   {
+    "item": "Vineberry cluster",
+    "qty": 5
+   },
+   {
+    "item": "Scorching medley",
+    "qty": 2
+   },
+   {
+    "item": "Fiery spice powder",
+    "qty": 1
+   }
+  ],
+  "health": 75,
+  "stamina": 75,
+  "eitr": 38,
+  "duration": 3000,
+  "healing": "6 hp/tick"
+ },
+ {
+  "name": "Ashwood",
+  "page": "Ashwood",
+  "type": "material",
+  "source": "Scorched Tree",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin bladder",
+  "page": "Asksvin Bladder",
+  "type": "material",
+  "source": "Asksvin, Asksvin Hatchling",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin egg",
+  "page": "Asksvin egg",
+  "type": "material",
+  "source": "Asksvin",
+  "usage": "Taming",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin Hide",
+  "page": "Asksvin Hide",
+  "type": "material",
+  "source": "Asksvin, Asksvin Hatchling",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin neck",
+  "page": "Asksvin Neck",
+  "type": "material",
+  "source": "Found in the Ashlands",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin pelvis",
+  "page": "Asksvin Pelvis",
+  "type": "material",
+  "source": "Found in the Ashlands",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin ribcage",
+  "page": "Asksvin Ribcage",
+  "type": "material",
+  "source": "Found in the Ashlands",
+  "usage": "Building",
+  "weight": 5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin Saddle",
+  "page": "Asksvin Saddle",
+  "type": "tool",
+  "source": "Black forge",
+  "usage": "Transport",
+  "weight": 10,
+  "stack": 1,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Flametal",
+    "qty": 6
+   },
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Morgen sinew",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "name": "Asksvin skull",
+  "page": "Asksvin Skull",
+  "type": "material",
+  "source": "Found in the Ashlands",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Asksvin Tail",
+  "page": "Asksvin Tail",
+  "type": "material",
+  "source": "Asksvin, Asksvin Hatchling",
+  "usage": "Food preparation table, Iron cooking station",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Baked Poteitr",
+  "page": "Baked Poteitr",
+  "type": "food",
+  "source": "Stone Oven",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Unbaked Poteitr",
+    "qty": 1
+   }
+  ],
+  "health": 34,
+  "stamina": 17,
+  "eitr": 100,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Barber kit",
+  "page": "Barber Kit",
+  "type": "material",
+  "source": "Hildir",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 1,
+  "teleport": true
+ },
+ {
+  "name": "Barley",
+  "page": "Barley",
+  "type": "seed",
+  "source": "Fuling Village in the Plains biome",
+  "usage": "Building, Crafting, Farming, Taming",
+  "weight": 0.2,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Plains"
+ },
+ {
+  "name": "Barley flour",
+  "page": "Barley Flour",
+  "type": "material",
+  "source": "Windmill",
+  "usage": "Crafting",
+  "weight": 0.2,
+  "stack": 50,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Barley",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Barrel Hoops",
+  "page": "Barrel Hoops",
+  "type": "material",
+  "source": "Haldor",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Basic fireworks",
+  "page": "Basic fireworks",
+  "type": "material",
+  "source": "Hildir",
+  "usage": "Crafting, Fun",
+  "weight": 0.5,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Bear Paw",
+  "page": "Bear Paw",
+  "type": "material",
+  "source": "Bear",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Beech seeds",
+  "page": "Beech Seeds",
+  "type": "seed",
+  "source": "Beech",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, and Plains"
+ },
+ {
+  "name": "Bell",
+  "page": "Bell",
+  "type": "misc",
+  "source": "Black forge",
+  "usage": "Summon Fader",
+  "weight": 0.5,
+  "stack": 9,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Bell fragment",
+    "qty": 3
+   }
+  ]
+ },
+ {
+  "name": "Bell fragment",
+  "page": "Bell Fragment",
+  "type": "material",
+  "source": "Charred Fortress",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 9,
+  "teleport": true
+ },
+ {
+  "name": "Berserkir Mead",
+  "page": "Berserkir Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Berserkir",
+    "qty": 1
+   }
+  ],
+  "yield": 3,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 20,
+  "healing": "",
+  "effect": "Attack, Block and Dodge Stamina use -80%; Weak (x1.5) against Slash, Blunt and Pierce damage"
+ },
+ {
+  "name": "Bilebag",
+  "page": "Bilebag",
+  "type": "material",
+  "source": "Gjall",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Birch seeds",
+  "page": "Birch Seeds",
+  "type": "seed",
+  "source": "Birch",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, and Plains"
+ },
+ {
+  "name": "Black core",
+  "page": "Black Core",
+  "type": "material",
+  "source": "Dungeons, random chests",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Black Forest buffet platter",
+  "page": "Black Forest Buffet Platter",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Deer stew",
+    "qty": 3
+   },
+   {
+    "item": "Thistle",
+    "qty": 5
+   },
+   {
+    "item": "Queen's jam",
+    "qty": 4
+   },
+   {
+    "item": "Woodland herb blend",
+    "qty": 1
+   }
+  ],
+  "health": 35,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 3000,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Black marble",
+  "page": "Black Marble",
+  "type": "material",
+  "source": "Giant Remains and various structures in the Mistlands biome",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Black Metal",
+  "page": "Black Metal",
+  "type": "metal",
+  "source": "Blast furnace",
+  "usage": "Building, Crafting",
+  "weight": 12,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Black metal scrap",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Black metal scrap",
+  "page": "Black Metal Scrap",
+  "type": "ore",
+  "source": "Plains biome, Fuling, Fuling Berserker, Fuling shaman",
+  "usage": "Smelting",
+  "weight": 10,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Black soup",
+  "page": "Black Soup",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Bloodbag",
+    "qty": 1
+   },
+   {
+    "item": "Honey",
+    "qty": 1
+   },
+   {
+    "item": "Turnip",
+    "qty": 1
+   }
+  ],
+  "health": 50,
+  "stamina": 17,
+  "eitr": null,
+  "duration": 1200,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Blood clot",
+  "page": "Blood Clot",
+  "type": "material",
+  "source": "Ticks",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Blood pudding",
+  "page": "Blood Pudding",
+  "type": "food",
+  "source": "Cauldron (level 4)",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Thistle",
+    "qty": 2
+   },
+   {
+    "item": "Bloodbag",
+    "qty": 2
+   },
+   {
+    "item": "Barley flour",
+    "qty": 4
+   }
+  ],
+  "health": 25,
+  "stamina": 75,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Bloodbag",
+  "page": "Bloodbag",
+  "type": "material",
+  "source": "Leeches",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Bloodgold",
+  "page": "Bloodgold",
+  "type": "metal",
+  "source": "Blast furnace",
+  "usage": "Building, Crafting",
+  "weight": 14,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Petrified Tissue",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Bloodstone",
+  "page": "Bloodstone",
+  "type": "material",
+  "source": "Charred Fortress",
+  "usage": "Building, Crafting, Upgrading",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Blue jute",
+  "page": "Blue Jute",
+  "type": "material",
+  "source": "Mistlands",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Blue mushroom",
+  "page": "Blue mushroom",
+  "type": "food",
+  "source": "",
+  "usage": "Eating",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 20,
+  "stamina": 20,
+  "eitr": null,
+  "duration": 600,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Blueberries",
+  "page": "Blueberries",
+  "type": "food",
+  "source": "Blueberry bushes in the Black Forest biome",
+  "usage": "Building, Crafting, Eating, Taming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 8,
+  "stamina": 25,
+  "eitr": null,
+  "duration": 600,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Boar jerky",
+  "page": "Boar Jerky",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Boar meat",
+    "qty": 1
+   },
+   {
+    "item": "Honey",
+    "qty": 1
+   }
+  ],
+  "yield": 2,
+  "health": 23,
+  "stamina": 23,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Boar Meat",
+  "page": "Boar Meat",
+  "type": "material",
+  "source": "Boar",
+  "usage": "Crafting",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Bone Fragments",
+  "page": "Bone Fragments",
+  "type": "material",
+  "source": "Skeleton, Rancid remains, Skugg",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Bonemaw Meat",
+  "page": "Bonemaw Meat",
+  "type": "material",
+  "source": "Bonemaw",
+  "usage": "Iron cooking station",
+  "weight": 10,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Bonemaw Tooth",
+  "page": "Bonemaw Tooth",
+  "type": "material",
+  "source": "Bonemaw Serpent",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Bread",
+  "page": "Bread",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Crafting, Eating",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Bread dough",
+    "qty": 1
+   }
+  ],
+  "health": 23,
+  "stamina": 70,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Brew of Animal Whispers",
+  "page": "Brew of Animal Whispers",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Animal whispers",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "x2 taming speed"
+ },
+ {
+  "name": "Bronze",
+  "page": "Bronze",
+  "type": "metal",
+  "source": "Forge, Smelter",
+  "usage": "Building, Crafting",
+  "weight": 12,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Copper",
+    "qty": 2
+   },
+   {
+    "item": "Tin",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Bronze Battle Idol",
+  "page": "Bronze Battle Idol",
+  "type": "material",
+  "source": "Chests",
+  "usage": "Upgrading",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Bronze nails",
+  "page": "Bronze Nails",
+  "type": "material",
+  "source": "Forge",
+  "usage": "Building",
+  "weight": 0.5,
+  "stack": 100,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Bronze",
+    "qty": 1
+   }
+  ],
+  "yield": 20
+ },
+ {
+  "name": "Bukeperries",
+  "page": "Bukeperries",
+  "type": "food",
+  "source": "Fuling shaman, Greydwarf shaman",
+  "usage": "Clearing active Food Buffs",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 15,
+  "healing": "",
+  "effect": "Feeling sick; You don't feel so well and can't hold your food down.; Health regen: -100%; Stamina regen: -100%; Movement speed: -50%"
+ },
+ {
+  "name": "Candle Wick",
+  "page": "Candle Wick",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Building",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Carapace",
+  "page": "Carapace",
+  "type": "material",
+  "source": "Seeker, Seeker Soldier",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Carrot",
+  "page": "Carrot",
+  "type": "food",
+  "source": "Farming Carrot seeds",
+  "usage": "Building, Crafting, Eating, Farming, Taming",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true,
+  "health": 10,
+  "stamina": 32,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick",
+  "biomes": "Meadows, Black Forest and Plains"
+ },
+ {
+  "name": "Carrot seeds",
+  "page": "Carrot Seeds",
+  "type": "seed",
+  "source": "Carrot plants in the Black Forest",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, and Plains"
+ },
+ {
+  "name": "Carrot soup",
+  "page": "Carrot Soup",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mushroom",
+    "qty": 1
+   },
+   {
+    "item": "Carrot",
+    "qty": 3
+   }
+  ],
+  "health": 15,
+  "stamina": 45,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Celestial Feather",
+  "page": "Celestial Feather",
+  "type": "material",
+  "source": "Fallen Valkyrie",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Chain",
+  "page": "Chain",
+  "type": "material",
+  "source": "Wraith, Sunken Crypts",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Charcoal Resin",
+  "page": "Charcoal Resin",
+  "type": "material",
+  "source": "Scorched Trees",
+  "usage": "Building",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Charred Bone",
+  "page": "Charred Bone",
+  "type": "material",
+  "source": "Charred Warrior, Charred Marksman, Charred Warlock, Charred Twitcher",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Charred Cogwheel",
+  "page": "Charred Cogwheel",
+  "type": "material",
+  "source": "Skugg",
+  "usage": "Building",
+  "weight": 5,
+  "stack": 10,
+  "teleport": false
+ },
+ {
+  "name": "Charred Skull",
+  "page": "Charred Skull",
+  "type": "material",
+  "source": "Ashlands",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Chicken Meat",
+  "page": "Chicken Meat",
+  "type": "material",
+  "source": "Chicken, Hen",
+  "usage": "Cooking station, Food preparation table",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Chitin",
+  "page": "Chitin",
+  "type": "material",
+  "source": "Abyssal barnacle, Coral cod",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Cloudberries",
+  "page": "Cloudberries",
+  "type": "food",
+  "source": "Plains biome",
+  "usage": "Building, Crafting, Eating, Taming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 13,
+  "stamina": 40,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Coal",
+  "page": "Coal",
+  "type": "material",
+  "source": "Surtling, Burning Meat, Charcoal kiln, Obliterator",
+  "usage": "Building, Crafting, Smelting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Coins",
+  "page": "Coins",
+  "type": "valuable",
+  "source": "Troll, Burial Chambers, Sunken Crypts, Stone Grave, Viking Graveyard, chests in abandoned structures.",
+  "usage": "Building Purchase items from traders",
+  "weight": 0.1,
+  "stack": 999,
+  "teleport": true
+ },
+ {
+  "name": "Copper",
+  "page": "Copper",
+  "type": "metal",
+  "source": "Smelter, Dvergr metal wall",
+  "usage": "Crafting, Building",
+  "weight": 12,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Copper ore",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Copper Ore",
+  "page": "Copper Ore",
+  "type": "ore",
+  "source": "Copper deposit",
+  "usage": "Makes Copper",
+  "weight": 10,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Coral cod",
+  "page": "Coral Cod",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Crafting, Decoration, Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Corewood",
+  "page": "Corewood",
+  "type": "wood",
+  "source": "Pine",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Crystal",
+  "page": "Crystal",
+  "type": "material",
+  "source": "Frost Blob, Stone Golem",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Cured squirrel hamstring",
+  "page": "Cured Squirrel Hamstring",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Curious axe head",
+  "page": "Early Axes",
+  "type": "material",
+  "source": "Abandoned House (version 6)",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Dandelion",
+  "page": "Dandelion",
+  "type": "material",
+  "source": "Meadows biome",
+  "usage": "Building, Crafting",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Deer hide",
+  "page": "Deer Hide",
+  "type": "material",
+  "source": "Deer",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Deer Meat",
+  "page": "Deer Meat",
+  "type": "material",
+  "source": "Deer",
+  "usage": "Cooking station",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Deer stew",
+  "page": "Deer Stew",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Cooked deer meat",
+    "qty": 1
+   },
+   {
+    "item": "Blueberries",
+    "qty": 1
+   },
+   {
+    "item": "Carrot",
+    "qty": 1
+   }
+  ],
+  "health": 45,
+  "stamina": 15,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Dragon egg",
+  "page": "Dragon Egg",
+  "type": "misc",
+  "source": "Drake nest",
+  "usage": "Summon Moder",
+  "weight": 200,
+  "stack": 1,
+  "teleport": false
+ },
+ {
+  "name": "Dragon tear",
+  "page": "Dragon Tear",
+  "type": "material",
+  "source": "Moder",
+  "usage": "Building",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Draught of Vananidir",
+  "page": "Draught of Vananidir",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Vananidir",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 300,
+  "healing": "",
+  "effect": "-50% swimming stamina consumption"
+ },
+ {
+  "name": "Dvergr extractor",
+  "page": "Dvergr Extractor",
+  "type": "material",
+  "source": "Dvergr component crate",
+  "usage": "Placing Sap extractor",
+  "weight": 5,
+  "stack": 10,
+  "teleport": false
+ },
+ {
+  "name": "Egg",
+  "page": "Egg",
+  "type": "material",
+  "source": "Haldor, Hen",
+  "usage": "Cauldron",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Entrails",
+  "page": "Entrails",
+  "type": "material",
+  "source": "Draugr, Draugr elite, Meat piles",
+  "usage": "Cooking",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Eyescream",
+  "page": "Eyescream",
+  "type": "food",
+  "source": "Cauldron (level 3)",
+  "usage": "Eating",
+  "weight": 0.5,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Greydwarf eye",
+    "qty": 3
+   },
+   {
+    "item": "Freeze gland",
+    "qty": 1
+   }
+  ],
+  "health": 21,
+  "stamina": 65,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Feathers",
+  "page": "Feathers",
+  "type": "material",
+  "source": "Birds, Chests, Felled trees",
+  "usage": "Building, Crafting",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Fenris claw",
+  "page": "Fenris Claw",
+  "type": "material",
+  "source": "Frost Caves",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Fenris hair",
+  "page": "Fenris Hair",
+  "type": "material",
+  "source": "Frost Caves",
+  "usage": "Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Fiddlehead",
+  "page": "Fiddlehead",
+  "type": "food",
+  "source": "Gathered in the Ashlands",
+  "usage": "Crafting, Eating",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 30,
+  "stamina": 30,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Fiery spice powder",
+  "page": "Fiery Spice Powder",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Fiery Svinstew",
+  "page": "Fiery Svinstew",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Asksvin tail",
+    "qty": 1
+   },
+   {
+    "item": "Vineberry cluster",
+    "qty": 2
+   },
+   {
+    "item": "Smoke puff",
+    "qty": 1
+   }
+  ],
+  "yield": 1,
+  "health": 95,
+  "stamina": 32,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "6 hp/tick"
+ },
+ {
+  "name": "Finewood",
+  "page": "Finewood",
+  "type": "wood",
+  "source": "Birch, Oak",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Fir Cone",
+  "page": "Fir Cone",
+  "type": "seed",
+  "source": "Fir trees",
+  "usage": "Building, Growing Fir trees",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Mountain, and Plains"
+ },
+ {
+  "name": "Fire resistance barley wine",
+  "page": "Fire Resistance Barley Wine",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Barley wine base: Fire resistance",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "Resistance vs. Fire"
+ },
+ {
+  "name": "Fish 'n' Bread",
+  "page": "Fish 'n' Bread",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Uncooked fish n' bread",
+    "qty": 1
+   }
+  ],
+  "health": 30,
+  "stamina": 90,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Fish Soup",
+  "page": "Fish Soup",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Raw fish",
+    "qty": 3
+   },
+   {
+    "item": "Kale",
+    "qty": 2
+   },
+   {
+    "item": "Ice",
+    "qty": 2
+   }
+  ],
+  "health": 37,
+  "stamina": 18,
+  "eitr": 105,
+  "duration": 1800,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Fish wraps",
+  "page": "Fish Wraps",
+  "type": "food",
+  "source": "Cauldron (level 4)",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Cooked fish",
+    "qty": 2
+   },
+   {
+    "item": "Barley flour",
+    "qty": 4
+   }
+  ],
+  "health": 70,
+  "stamina": 23,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Flametal",
+  "page": "Flametal",
+  "type": "metal",
+  "source": "Blast furnace",
+  "usage": "Building, Crafting",
+  "weight": 12,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Flametal ore",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Flametal ore",
+  "page": "Flametal Ore",
+  "type": "ore",
+  "source": "Flametal ore vein in the Ashlands biome",
+  "usage": "Smelting via Blast furnace",
+  "weight": 10,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Flax",
+  "page": "Flax",
+  "type": "material",
+  "source": "Fuling Village in the Plains biome.",
+  "usage": "Building, Crafting, Farming, Taming",
+  "weight": 0.2,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Plains"
+ },
+ {
+  "name": "Flint",
+  "page": "Flint",
+  "type": "material",
+  "source": "Shorelines of rivers and oceans",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 30,
+  "teleport": true
+ },
+ {
+  "name": "Fragrant bundle",
+  "page": "Fragrant Bundle",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Freeze gland",
+  "page": "Freeze Gland",
+  "type": "material",
+  "source": "Drake",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Fresh seaweed",
+  "page": "Fresh Seaweed",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Frost Resistance Mead",
+  "page": "Frost Resistance Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Frost resistance",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "Resistant (0.5x) VS Frost"
+ },
+ {
+  "name": "Frosted Sweetbread",
+  "page": "Frosted Sweetbread",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Unbaked sweetbread",
+    "qty": 1
+   }
+  ],
+  "health": 43,
+  "stamina": 43,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Fuling totem",
+  "page": "Fuling Totem",
+  "type": "misc",
+  "source": "Fuling Village, Fuling Berserker",
+  "usage": "Summon Yagluth",
+  "weight": 1,
+  "stack": 30,
+  "teleport": true
+ },
+ {
+  "name": "Giant herring",
+  "page": "Giant Herring",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Decoration Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Grasslands herbalist harvest",
+  "page": "Grasslands Herbalist Harvest",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Grausten",
+  "page": "Grausten",
+  "type": "material",
+  "source": "Building ruins and rock formations in Ashlands",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Greydwarf eye",
+  "page": "Greydwarf Eye",
+  "type": "material",
+  "source": "Greydwarf, Greydwarf brute, and Greydwarf shaman",
+  "usage": "Building, Crafting",
+  "weight": 0.2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Grouper",
+  "page": "Grouper",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Cooking Decoration",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Guck",
+  "page": "Guck",
+  "type": "material",
+  "source": "Abomination, Gucksack",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Hard antler",
+  "page": "Hard Antler",
+  "type": "material",
+  "source": "Eikthyr",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Hare meat",
+  "page": "Hare Meat",
+  "type": "material",
+  "source": "Hare",
+  "usage": "Cooking station, Food preparation table",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Hearty Mountain logger's stew",
+  "page": "Hearty Mountain Logger's Stew",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Wolf skewer",
+    "qty": 2
+   },
+   {
+    "item": "Onion soup",
+    "qty": 3
+   },
+   {
+    "item": "Carrot",
+    "qty": 4
+   },
+   {
+    "item": "Mountain peak pepper powder",
+    "qty": 1
+   }
+  ],
+  "health": 45,
+  "stamina": 45,
+  "eitr": null,
+  "duration": 3000,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Herbs of the hidden hills",
+  "page": "Herbs of the Hidden Hills",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Hildir's Chests",
+  "page": "Hildir's Chests",
+  "type": "misc",
+  "source": "Brenna (Brass), Geirrhafa (Silver), Zil (Bronze)",
+  "usage": "Unlocking Hildir's trades",
+  "weight": 200,
+  "stack": 1,
+  "teleport": false
+ },
+ {
+  "name": "Honey",
+  "page": "Honey",
+  "type": "food",
+  "source": "Beehive",
+  "usage": "Cooking, Eating",
+  "weight": 0.2,
+  "stack": 50,
+  "teleport": true,
+  "health": 8,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Honey glazed chicken",
+  "page": "Honey Glazed Chicken",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Uncooked honey glazed chicken",
+    "qty": 1
+   }
+  ],
+  "health": 80,
+  "stamina": 26,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Hook",
+  "page": "Hook",
+  "type": "material",
+  "source": "Loot chest",
+  "usage": "Crafting",
+  "weight": 5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Iolite",
+  "page": "Iolite",
+  "type": "material",
+  "source": "Charred Fortress",
+  "usage": "Crafting, Upgrading",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Iron",
+  "page": "Iron",
+  "type": "metal",
+  "source": "Smelter",
+  "usage": "Crafting, Building",
+  "weight": 12,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Scrap iron",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Iron nails",
+  "page": "Iron Nails",
+  "type": "material",
+  "source": "Forge",
+  "usage": "Building",
+  "weight": 0.5,
+  "stack": 100,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Iron",
+    "qty": 1
+   }
+  ],
+  "yield": 10
+ },
+ {
+  "name": "Iron ore",
+  "page": "Iron Ore",
+  "type": "ore",
+  "source": "Fishing, (Giant herring bonus drop)",
+  "usage": "Smelting via Smelter",
+  "weight": 10,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Iron pit",
+  "page": "Iron Pit",
+  "type": "material",
+  "source": "Hildir",
+  "usage": "Building",
+  "weight": 10,
+  "stack": 10,
+  "teleport": false
+ },
+ {
+  "name": "Iron Protection Idol",
+  "page": "Iron Protection Idol",
+  "type": "material",
+  "source": "Chests",
+  "usage": "Upgrading",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Ivy seeds",
+  "page": "Ivy Seeds",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Jade",
+  "page": "Jade",
+  "type": "material",
+  "source": "Charred Fortress",
+  "usage": "Crafting, Upgrading",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Jotun puffs",
+  "page": "Jotun Puffs",
+  "type": "food",
+  "source": "Gathered in Mistlands and farmable",
+  "usage": "Crafting, Eating, Farming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 25,
+  "stamina": 25,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick",
+  "biomes": "Mistlands"
+ },
+ {
+  "name": "Kale",
+  "page": "Kale",
+  "type": "food",
+  "source": "Farming Kale seeds",
+  "usage": "Crafting, Eating, Farming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 35,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick",
+  "biomes": "Meadows, Black Forest, Plains and Ashlands"
+ },
+ {
+  "name": "Kale Chips",
+  "page": "Kale Chips",
+  "type": "food",
+  "source": "Stone Oven",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Raw Kale Chips",
+    "qty": 1
+   }
+  ],
+  "health": 35,
+  "stamina": 105,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Kale seeds",
+  "page": "Kale seeds",
+  "type": "seed",
+  "source": "Kale plants in the Deep North",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Plains and Ashlands"
+ },
+ {
+  "name": "Kindled Ribs",
+  "page": "Kindled Ribs",
+  "type": "material",
+  "source": "Fader",
+  "usage": "Placeholder",
+  "weight": 1,
+  "stack": 9,
+  "teleport": null
+ },
+ {
+  "name": "Leather Scraps",
+  "page": "Leather Scraps",
+  "type": "material",
+  "source": "Boar, Bat, Muddy scrap piles",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Lightfoot Mead",
+  "page": "Lightfoot Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Lightfoot",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "-30% jump stamina cost; +20% jump height"
+ },
+ {
+  "name": "Linen Thread",
+  "page": "Linen Thread",
+  "type": "material",
+  "source": "Spinning wheel",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Flax",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Lingering Eitr Mead",
+  "page": "Lingering Eitr Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Lingering eitr",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": 25,
+  "duration": 300,
+  "healing": ""
+ },
+ {
+  "name": "Lingering Healing Mead",
+  "page": "Lingering Healing Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Lingering health",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": 25,
+  "stamina": null,
+  "eitr": null,
+  "duration": 300,
+  "healing": ""
+ },
+ {
+  "name": "Lingering stamina mead",
+  "page": "Lingering Stamina Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Lingering stamina",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 300,
+  "healing": ""
+ },
+ {
+  "name": "Lingonberries",
+  "page": "Lingonberries",
+  "type": "food",
+  "source": "Lingonberry bushes in the Deep North",
+  "usage": "Crafting, Eating, Taming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 35,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Lingonberry Juice",
+  "page": "Lingonberry Juice",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Lingonberries",
+    "qty": 5
+   },
+   {
+    "item": "Ice",
+    "qty": 5
+   }
+  ],
+  "health": 35,
+  "stamina": 105,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Love Potion",
+  "page": "Love Potion",
+  "type": "mead",
+  "source": "The Bog Witch",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 300,
+  "healing": ""
+ },
+ {
+  "name": "Lox Meat",
+  "page": "Lox Meat",
+  "type": "material",
+  "source": "Lox",
+  "usage": "Cooking, Taming",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Lox meat pie",
+  "page": "Lox Meat Pie",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Unbaked lox pie",
+    "qty": 1
+   }
+  ],
+  "health": 75,
+  "stamina": 24,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Lox Pelt",
+  "page": "Lox Pelt",
+  "type": "material",
+  "source": "Lox",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Lox Saddle",
+  "page": "Lox Saddle",
+  "type": "tool",
+  "source": "Workbench",
+  "usage": "Transport",
+  "weight": 10,
+  "stack": 1,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Leather scraps",
+    "qty": 10
+   },
+   {
+    "item": "Linen thread",
+    "qty": 20
+   },
+   {
+    "item": "Black metal",
+    "qty": 15
+   }
+  ]
+ },
+ {
+  "name": "Magecap",
+  "page": "Magecap",
+  "type": "food",
+  "source": "Gathered in Mistlands and farmable",
+  "usage": "Crafting, Eating",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 25,
+  "stamina": 25,
+  "eitr": 25,
+  "duration": 900,
+  "healing": "1 hp/tick",
+  "biomes": "Mistlands"
+ },
+ {
+  "name": "Magmafish",
+  "page": "Magmafish",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Decoration Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Majestic Carapace",
+  "page": "Majestic Carapace",
+  "type": "material",
+  "source": "The Queen",
+  "usage": "Building",
+  "weight": 1,
+  "stack": 30,
+  "teleport": true
+ },
+ {
+  "name": "Major healing mead",
+  "page": "Major Healing Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Major healing",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 10,
+  "healing": ""
+ },
+ {
+  "name": "Mandible",
+  "page": "Mandible",
+  "type": "material",
+  "source": "Seeker Soldier",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Marinated Greens",
+  "page": "Marinated Greens",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sap",
+    "qty": 3
+   },
+   {
+    "item": "Magecap",
+    "qty": 2
+   },
+   {
+    "item": "Fiddlehead",
+    "qty": 2
+   },
+   {
+    "item": "Smoke puff",
+    "qty": 2
+   }
+  ],
+  "health": 32,
+  "stamina": 16,
+  "eitr": 95,
+  "duration": 1800,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Mashed Meat",
+  "page": "Mashed Meat",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Asksvin tail",
+    "qty": 1
+   },
+   {
+    "item": "Volture meat",
+    "qty": 1
+   },
+   {
+    "item": "Fiddlehead",
+    "qty": 1
+   }
+  ],
+  "health": 100,
+  "stamina": 34,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "6 hp/tick"
+ },
+ {
+  "name": "Mead of Troll Endurance",
+  "page": "Mead of Troll Endurance",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Troll endurance",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 300,
+  "healing": "",
+  "effect": "+250.0 carry weight"
+ },
+ {
+  "name": "Meat In Bread",
+  "page": "Meat In Bread",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Moose meat",
+    "qty": 1
+   },
+   {
+    "item": "Kale",
+    "qty": 2
+   },
+   {
+    "item": "Oat Flour",
+    "qty": 1
+   },
+   {
+    "item": "Lingonberries",
+    "qty": 2
+   }
+  ],
+  "health": 110,
+  "stamina": 37,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "7 hp/tick"
+ },
+ {
+  "name": "Meat platter",
+  "page": "Meat Platter",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Uncooked meat platter",
+    "qty": 1
+   }
+  ],
+  "health": 80,
+  "stamina": 26,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Meatballs and Poteitr",
+  "page": "Meatballs and Poteitr",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Moose meat",
+    "qty": 1
+   },
+   {
+    "item": "Lingonberries",
+    "qty": 2
+   },
+   {
+    "item": "Poteitr",
+    "qty": 2
+   }
+  ],
+  "health": 35,
+  "stamina": 18,
+  "eitr": 105,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Medium healing mead",
+  "page": "Medium Healing Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Medium healing",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 10,
+  "healing": ""
+ },
+ {
+  "name": "Medium stamina mead",
+  "page": "Medium Stamina Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Medium stamina",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 2,
+  "healing": ""
+ },
+ {
+  "name": "Minced Meat Sauce",
+  "page": "Minced Meat Sauce",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Boar meat",
+    "qty": 1
+   },
+   {
+    "item": "Neck tail",
+    "qty": 1
+   },
+   {
+    "item": "Carrot",
+    "qty": 1
+   }
+  ],
+  "health": 40,
+  "stamina": 13,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Minor eitr mead",
+  "page": "Minor Eitr Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Minor eitr",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 10,
+  "healing": ""
+ },
+ {
+  "name": "Minor healing mead",
+  "page": "Minor Healing Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Minor healing",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 10,
+  "healing": ""
+ },
+ {
+  "name": "Minor stamina mead",
+  "page": "Minor Stamina Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Minor stamina",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 2,
+  "healing": ""
+ },
+ {
+  "name": "Misthare supreme",
+  "page": "Misthare Supreme",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Uncooked misthare supreme",
+    "qty": 1
+   }
+  ],
+  "health": 85,
+  "stamina": 28,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Molten Core",
+  "page": "Molten Core",
+  "type": "material",
+  "source": "Charred Fortress, Putrid Hole",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Moose Hide",
+  "page": "Moose Hide",
+  "type": "material",
+  "source": "Moose",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Morgen Heart",
+  "page": "Morgen Heart",
+  "type": "material",
+  "source": "Morgen",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Morgen sinew",
+  "page": "Morgen Sinew",
+  "type": "material",
+  "source": "Morgen",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Mountain peak pepper powder",
+  "page": "Mountain Peak Pepper Powder",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Muckshake",
+  "page": "Muckshake",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Ooze",
+    "qty": 1
+   },
+   {
+    "item": "Raspberries",
+    "qty": 2
+   },
+   {
+    "item": "Blueberries",
+    "qty": 2
+   }
+  ],
+  "health": 16,
+  "stamina": 50,
+  "eitr": null,
+  "duration": 1200,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Mushroom",
+  "page": "Mushroom",
+  "type": "food",
+  "source": "Meadows, Black Forest, Swamp",
+  "usage": "Building, Crafting, Eating, Taming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 15,
+  "stamina": 15,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Mushroom omelette",
+  "page": "Mushroom Omelette",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Egg",
+    "qty": 3
+   },
+   {
+    "item": "Jotun puffs",
+    "qty": 3
+   }
+  ],
+  "health": 28,
+  "stamina": 85,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Mushrooms galore á la Mistlands",
+  "page": "Mushrooms Galore á la Mistlands",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Misthare supreme",
+    "qty": 1
+   },
+   {
+    "item": "Cooked seeker meat",
+    "qty": 3
+   },
+   {
+    "item": "Yggdrasil porridge",
+    "qty": 1
+   },
+   {
+    "item": "Herbs of the hidden hills",
+    "qty": 1
+   }
+  ],
+  "health": 65,
+  "stamina": 65,
+  "eitr": 33,
+  "duration": 3000,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Neck Tail",
+  "page": "Neck Tail",
+  "type": "material",
+  "source": "Neck",
+  "usage": "Cauldron, Cooking station, Mead ketill",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Needle",
+  "page": "Needle",
+  "type": "material",
+  "source": "Deathsquito",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Northern Morning Fare",
+  "page": "Northern Morning Fare",
+  "type": "feast",
+  "source": "Food Preparation Table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Cooked moose meat",
+    "qty": 3
+   },
+   {
+    "item": "Poteitr",
+    "qty": 5
+   },
+   {
+    "item": "Oat Flour",
+    "qty": 2
+   },
+   {
+    "item": "Seasoning of the Gourd",
+    "qty": 1
+   }
+  ],
+  "health": 85,
+  "stamina": 85,
+  "eitr": 43,
+  "duration": 3000,
+  "healing": "7 hp/tick"
+ },
+ {
+  "name": "Northern salmon",
+  "page": "Northern Salmon",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Decoration Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Oat flour",
+  "page": "Oat Flour",
+  "type": "material",
+  "source": "Windmill",
+  "usage": "Crafting",
+  "weight": 0.2,
+  "stack": 50,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Oats",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Oat Milk",
+  "page": "Oat Milk",
+  "type": "food",
+  "source": "Mead Ketill",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Oats",
+    "qty": 5
+   },
+   {
+    "item": "Ice",
+    "qty": 5
+   }
+  ],
+  "health": 37,
+  "stamina": 110,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Oat seeds",
+  "page": "Oat Seeds",
+  "type": "seed",
+  "source": "Granary in Abandoned Villages in the Deep North",
+  "usage": "Farming, Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Plains and Ashlands"
+ },
+ {
+  "name": "Oatmeal",
+  "page": "Oatmeal",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Oats",
+    "qty": 2
+   },
+   {
+    "item": "Lingonberries",
+    "qty": 2
+   },
+   {
+    "item": "Oat Milk",
+    "qty": 1
+   }
+  ],
+  "health": 39,
+  "stamina": 115,
+  "eitr": 85,
+  "duration": 1800,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Oats",
+  "page": "Oats",
+  "type": "food",
+  "source": "Oat seeds via Windmill",
+  "usage": "Crafting, Eating",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Oat seeds",
+    "qty": 1
+   }
+  ],
+  "health": 33,
+  "stamina": 33,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Obsidian",
+  "page": "Obsidian",
+  "type": "material",
+  "source": "Obsidian deposit in the Mountain biome",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Onion",
+  "page": "Onion",
+  "type": "food",
+  "source": "Farming Onion seeds",
+  "usage": "Crafting, Eating, Farming, Taming",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true,
+  "health": 13,
+  "stamina": 40,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick",
+  "biomes": "Meadows, Black Forest and Plains"
+ },
+ {
+  "name": "Onion seeds",
+  "page": "Onion Seeds",
+  "type": "seed",
+  "source": "Found in huts or ruins in the Mountain",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, and Plains"
+ },
+ {
+  "name": "Onion soup",
+  "page": "Onion Soup",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Onion",
+    "qty": 3
+   }
+  ],
+  "health": 20,
+  "stamina": 60,
+  "eitr": null,
+  "duration": 1200,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Ooze",
+  "page": "Ooze",
+  "type": "material",
+  "source": "Blob, Oozer",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Oven Pancake",
+  "page": "Oven Pancake",
+  "type": "food",
+  "source": "Stone Oven",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Oven Pancake Batter",
+    "qty": 1
+   }
+  ],
+  "health": 37,
+  "stamina": 18,
+  "eitr": 105,
+  "duration": 1800,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Pancakes",
+  "page": "Pancakes",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Oat Milk",
+    "qty": 1
+   },
+   {
+    "item": "Oat Flour",
+    "qty": 2
+   },
+   {
+    "item": "Egg",
+    "qty": 2
+   },
+   {
+    "item": "Blueberries",
+    "qty": 2
+   }
+  ],
+  "health": 39,
+  "stamina": 115,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Perch",
+  "page": "Perch",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Decoration Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Pike",
+  "page": "Pike",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Decoration Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Pine Cone",
+  "page": "Pine Cone",
+  "type": "seed",
+  "source": "Pine",
+  "usage": "Building, Planting Pine trees",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, and Plains"
+ },
+ {
+  "name": "Plains pie picnic",
+  "page": "Plains Pie Picnic",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Bread",
+    "qty": 3
+   },
+   {
+    "item": "Lox meat pie",
+    "qty": 2
+   },
+   {
+    "item": "Cloudberries",
+    "qty": 5
+   },
+   {
+    "item": "Grasslands herbalist harvest",
+    "qty": 1
+   }
+  ],
+  "health": 55,
+  "stamina": 55,
+  "eitr": null,
+  "duration": 3000,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Poison resistance mead",
+  "page": "Poison Resistance Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Poison resistance",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "Very resistant vs. Poison"
+ },
+ {
+  "name": "Pot Shard",
+  "page": "Pot Shard",
+  "type": "material",
+  "source": "Ancient pot",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Poteitr",
+  "page": "Poteitr",
+  "type": "food",
+  "source": "Farming Seed Poteitr",
+  "usage": "Crafting, Eating, Farming",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true,
+  "health": 35,
+  "stamina": 35,
+  "eitr": 35,
+  "duration": 900,
+  "healing": "1 hp/tick",
+  "biomes": "Meadows, Black Forest, Plains and Ashlands"
+ },
+ {
+  "name": "Powdered dragon eggshells",
+  "page": "Powdered Dragon Eggshells",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Proustite Powder",
+  "page": "Proustite Powder",
+  "type": "material",
+  "source": "Lava Blob, Unstable lava rock",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Pufferfish",
+  "page": "Pufferfish",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Decoration Cooking",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Pungent pebbles",
+  "page": "Pungent Pebbles",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Queen bee",
+  "page": "Queen Bee",
+  "type": "material",
+  "source": "Bee Nests",
+  "usage": "Building",
+  "weight": 0.2,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Queen's Jam",
+  "page": "Queen's Jam",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Raspberries",
+    "qty": 8
+   },
+   {
+    "item": "Blueberries",
+    "qty": 6
+   }
+  ],
+  "yield": 4,
+  "health": 14,
+  "stamina": 40,
+  "eitr": null,
+  "duration": 1200,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Raspberries",
+  "page": "Raspberries",
+  "type": "food",
+  "source": "Raspberry bushes in Meadows",
+  "usage": "Building, Crafting, Eating, Taming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 7,
+  "stamina": 20,
+  "eitr": null,
+  "duration": 600,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Raw fish",
+  "page": "Raw Fish",
+  "type": "material",
+  "source": "Fishing rod, Food preparation table",
+  "usage": "Cooking",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Red jute",
+  "page": "Red Jute",
+  "type": "material",
+  "source": "Cultist",
+  "usage": "Building",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Refined Eitr",
+  "page": "Refined Eitr",
+  "type": "material",
+  "source": "Eitr refinery",
+  "usage": "Building, Crafting",
+  "weight": 5,
+  "stack": 30,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sap",
+    "qty": 1
+   },
+   {
+    "item": "Soft tissue",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Resin",
+  "page": "Resin",
+  "type": "material",
+  "source": "Birch Trees, Beech Trees, Fir Trees, Pine Trees, Oak Trees, Yggdrasil shoots, Greyling, Greydwarf, Greydwarf shaman, Greydwarf brute, Kvastur, Chest in Meadows, Barrel next to Greydwarf building spawns in Black Forest",
+  "usage": "Building, Crafting",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Roasted Crust Pie",
+  "page": "Roasted Crust Pie",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Uncooked roasted crust pie",
+    "qty": 1
+   }
+  ],
+  "yield": 1,
+  "health": 34,
+  "stamina": 100,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Root",
+  "page": "Root (item)",
+  "type": "material",
+  "source": "Abomination",
+  "usage": "Crafting",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Rotten meat",
+  "page": "Rotten Meat",
+  "type": "food",
+  "source": "Putrid Hole",
+  "usage": "Clearing active Food Buffs",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 15,
+  "healing": "",
+  "effect": "Feeling sick; You don't feel so well and can't hold your food down.; Health regen: -100%; Stamina regen: -100%; Movement speed: -50%"
+ },
+ {
+  "name": "Royal jelly",
+  "page": "Royal Jelly",
+  "type": "food",
+  "source": "Seeker Brood, piles in Infested Mines",
+  "usage": "Crafting, Eating",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 15,
+  "stamina": 15,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Ruby",
+  "page": "Ruby",
+  "type": "valuable",
+  "source": "Burial Chambers, Sunken Crypts, Chest",
+  "usage": "Building, Crafting, Selling to a Trader",
+  "weight": 0.1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Sailor's bounty",
+  "page": "Sailor's Bounty",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Cooked fish",
+    "qty": 5
+   },
+   {
+    "item": "Thistle",
+    "qty": 4
+   },
+   {
+    "item": "Cooked serpent meat",
+    "qty": 2
+   },
+   {
+    "item": "Seafarer's herbs",
+    "qty": 1
+   }
+  ],
+  "health": 45,
+  "stamina": 45,
+  "eitr": null,
+  "duration": 3000,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Salad",
+  "page": "Salad",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Jotun puffs",
+    "qty": 3
+   },
+   {
+    "item": "Onion",
+    "qty": 3
+   },
+   {
+    "item": "Cloudberries",
+    "qty": 3
+   }
+  ],
+  "yield": 3,
+  "health": 26,
+  "stamina": 80,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Sap",
+  "page": "Sap",
+  "type": "material",
+  "source": "Mistlands biome",
+  "usage": "Building, Crafting",
+  "weight": 0.2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Sausages",
+  "page": "Sausages",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating, Taming",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Entrails",
+    "qty": 4
+   },
+   {
+    "item": "Boar meat",
+    "qty": 1
+   },
+   {
+    "item": "Thistle",
+    "qty": 1
+   }
+  ],
+  "yield": 4,
+  "health": 55,
+  "stamina": 18,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Scale hide",
+  "page": "Scale Hide",
+  "type": "material",
+  "source": "Hare",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Scorching Medley",
+  "page": "Scorching Medley",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Jotun puffs",
+    "qty": 3
+   },
+   {
+    "item": "Onion",
+    "qty": 3
+   },
+   {
+    "item": "Fiddlehead",
+    "qty": 3
+   }
+  ],
+  "yield": 3,
+  "health": 32,
+  "stamina": 95,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Scrap iron",
+  "page": "Scrap Iron",
+  "type": "ore",
+  "source": "Muddy scrap pile, Sunken Crypts Chests, Oozers, Ancient sword, Ancient armor",
+  "usage": "Smelting",
+  "weight": 10,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Scythe handle",
+  "page": "Scythe Handle",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Seafarer's herbs",
+  "page": "Seafarer's Herbs",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Seal Meat Soup",
+  "page": "Seal Meat Soup",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Seal blubber",
+    "qty": 2
+   },
+   {
+    "item": "Kale",
+    "qty": 2
+   },
+   {
+    "item": "Ice",
+    "qty": 2
+   }
+  ],
+  "health": 110,
+  "stamina": 37,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "7 hp/tick"
+ },
+ {
+  "name": "Sealbreaker",
+  "page": "Sealbreaker",
+  "type": "misc",
+  "source": "Galdr table",
+  "usage": "Key",
+  "weight": 0.5,
+  "stack": 1,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sealbreaker fragment",
+    "qty": 9
+   }
+  ]
+ },
+ {
+  "name": "Sealbreaker fragment",
+  "page": "Sealbreaker Fragment",
+  "type": "material",
+  "source": "Infested Mines",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 9,
+  "teleport": true
+ },
+ {
+  "name": "Seed Poteitr",
+  "page": "Seed Poteitr",
+  "type": "seed",
+  "source": "Granary in Abandoned Villages in the Deep North",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Plains and Ashlands"
+ },
+ {
+  "name": "Seeker aspic",
+  "page": "Seeker Aspic",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Seeker meat",
+    "qty": 2
+   },
+   {
+    "item": "Magecap",
+    "qty": 2
+   },
+   {
+    "item": "Royal jelly",
+    "qty": 2
+   }
+  ],
+  "yield": 2,
+  "health": 28,
+  "stamina": 14,
+  "eitr": 85,
+  "duration": 1800,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Seeker Meat",
+  "page": "Seeker Meat",
+  "type": "material",
+  "source": "Seeker, Seeker Soldier",
+  "usage": "Cauldron, Iron cooking station, Food preparation table",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Serpent Meat",
+  "page": "Serpent Meat",
+  "type": "material",
+  "source": "Serpent",
+  "usage": "Iron cooking station",
+  "weight": 10,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Serpent scale",
+  "page": "Serpent Scale",
+  "type": "material",
+  "source": "Serpent",
+  "usage": "Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Serpent stew",
+  "page": "Serpent Stew",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mushroom",
+    "qty": 1
+   },
+   {
+    "item": "Cooked serpent meat",
+    "qty": 1
+   },
+   {
+    "item": "Honey",
+    "qty": 2
+   }
+  ],
+  "health": 80,
+  "stamina": 26,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Sharpening Stone",
+  "page": "Sharpening Stone",
+  "type": "material",
+  "source": "Stonecutter",
+  "usage": "Building",
+  "weight": 6,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Stone",
+    "qty": 5
+   }
+  ]
+ },
+ {
+  "name": "Shield core",
+  "page": "Shield Core",
+  "type": "material",
+  "source": "Artisan table",
+  "usage": "Building",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Black core",
+    "qty": 1
+   },
+   {
+    "item": "Surtling core",
+    "qty": 1
+   },
+   {
+    "item": "Ceramic plate",
+    "qty": 5
+   }
+  ]
+ },
+ {
+  "name": "Silver",
+  "page": "Silver",
+  "type": "metal",
+  "source": "Smelting",
+  "usage": "Crafting",
+  "weight": 14,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Silver ore",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Silver necklace",
+  "page": "Silver necklace",
+  "type": "valuable",
+  "source": "Stone Grave, Viking Graveyard, Chests",
+  "usage": "Building, Selling to a Trader",
+  "weight": 0.1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Silver ore",
+  "page": "Silver Ore",
+  "type": "ore",
+  "source": "Silver veins in Mountain biome",
+  "usage": "Smelting via Smelter",
+  "weight": 14,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Sizzling Berry Broth",
+  "page": "Sizzling Berry Broth",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sap",
+    "qty": 3
+   },
+   {
+    "item": "Fiddlehead",
+    "qty": 2
+   },
+   {
+    "item": "Vineberry cluster",
+    "qty": 2
+   }
+  ],
+  "yield": 1,
+  "health": 28,
+  "stamina": 14,
+  "eitr": 85,
+  "duration": 1500,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Smoke Puff",
+  "page": "Smoke Puff",
+  "type": "food",
+  "source": "Found in the Ashlands biome",
+  "usage": "Crafting, Eating, Taming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 15,
+  "stamina": 15,
+  "eitr": null,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Smoked Fish",
+  "page": "Smoked Fish",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Raw fish",
+    "qty": 1
+   },
+   {
+    "item": "Kale",
+    "qty": 1
+   },
+   {
+    "item": "Poteitr",
+    "qty": 1
+   }
+  ],
+  "health": 30,
+  "stamina": 16,
+  "eitr": 95,
+  "duration": 1500,
+  "healing": "5 hp/tick"
+ },
+ {
+  "name": "Smoked Moose Meat",
+  "page": "Smoked Moose Meat",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Moose meat",
+    "qty": 1
+   },
+   {
+    "item": "Kale",
+    "qty": 2
+   }
+  ],
+  "health": 105,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "7 hp/tick"
+ },
+ {
+  "name": "Sparkling Shroomshake",
+  "page": "Sparkling Shroomshake",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sap",
+    "qty": 4
+   },
+   {
+    "item": "Vineberry cluster",
+    "qty": 2
+   },
+   {
+    "item": "Smoke puff",
+    "qty": 2
+   },
+   {
+    "item": "Magecap",
+    "qty": 2
+   }
+  ],
+  "yield": 1,
+  "health": 30,
+  "stamina": 15,
+  "eitr": 90,
+  "duration": 1500,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Spicy Marmalade",
+  "page": "Spicy Marmalade",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Vineberry cluster",
+    "qty": 3
+   },
+   {
+    "item": "Honey",
+    "qty": 1
+   },
+   {
+    "item": "Fiddlehead",
+    "qty": 1
+   }
+  ],
+  "health": 30,
+  "stamina": 90,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "4 hp/tick"
+ },
+ {
+  "name": "Stone",
+  "page": "Stone",
+  "type": "material",
+  "source": "Stones, Greydwarf, Greydwarf brute, Stone Golem",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Stuffed mushroom",
+  "page": "Stuffed Mushroom",
+  "type": "food",
+  "source": "Stone oven",
+  "usage": "Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Uncooked stuffed mushroom",
+    "qty": 1
+   }
+  ],
+  "health": 25,
+  "stamina": 12,
+  "eitr": 75,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Sulfur",
+  "page": "Sulfur",
+  "type": "material",
+  "source": "Lava Blob",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Surtling core",
+  "page": "Surtling Core",
+  "type": "material",
+  "source": "Surtlings, Burial Chambers, Bonfires, Dvergr lanterns",
+  "usage": "Building, Crafting, Portals",
+  "weight": 5,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Swamp dweller's delight",
+  "page": "Swamp Dweller's Delight",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sausages",
+    "qty": 8
+   },
+   {
+    "item": "Bloodbag",
+    "qty": 4
+   },
+   {
+    "item": "Turnip stew",
+    "qty": 2
+   },
+   {
+    "item": "Woodland herb blend",
+    "qty": 1
+   }
+  ],
+  "health": 35,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 3000,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Swamp key",
+  "page": "Swamp Key",
+  "type": "misc",
+  "source": "The Elder",
+  "usage": "Unlock Sunken Crypts",
+  "weight": 0.1,
+  "stack": 1,
+  "teleport": true
+ },
+ {
+  "name": "Tar",
+  "page": "Tar",
+  "type": "material",
+  "source": "Growth",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Tasty mead",
+  "page": "Tasty Mead",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Tasty",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 10,
+  "healing": ""
+ },
+ {
+  "name": "Tetra",
+  "page": "Tetra",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Cooking Decoration",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Thistle",
+  "page": "Thistle",
+  "type": "material",
+  "source": "Gathered in the Black Forest and Swamp",
+  "usage": "Building, Crafting",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Thunder stone",
+  "page": "Thunder Stone",
+  "type": "material",
+  "source": "Haldor",
+  "usage": "Building",
+  "weight": 10,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Tin",
+  "page": "Tin",
+  "type": "metal",
+  "source": "Smelter",
+  "usage": "Building, Crafting",
+  "weight": 8,
+  "stack": 30,
+  "teleport": false,
+  "recipe": [
+   {
+    "item": "Tin ore",
+    "qty": 1
+   }
+  ]
+ },
+ {
+  "name": "Tin Ore",
+  "page": "Tin Ore",
+  "type": "ore",
+  "source": "Tin deposit",
+  "usage": "Crafting Tin",
+  "weight": 8,
+  "stack": 30,
+  "teleport": false
+ },
+ {
+  "name": "Toadstool",
+  "page": "Toadstool",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Clearing active Food Buffs, Material",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Tonic of Ratatosk",
+  "page": "Tonic of Ratatosk",
+  "type": "mead",
+  "source": "Fermenter",
+  "usage": "Drinking",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Mead base: Ratatosk",
+    "qty": 1
+   }
+  ],
+  "yield": 6,
+  "health": null,
+  "stamina": null,
+  "eitr": null,
+  "duration": 600,
+  "healing": "",
+  "effect": "+15% walking and running speed; +7.5% swimming speed"
+ },
+ {
+  "name": "Torn spirit",
+  "page": "Torn Spirit",
+  "type": "material",
+  "source": "Yagluth",
+  "usage": "Building",
+  "weight": 1,
+  "stack": 30,
+  "teleport": true
+ },
+ {
+  "name": "Troll hide",
+  "page": "Troll Hide",
+  "type": "material",
+  "source": "Troll, Trollfish bonus drop",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Trollfish",
+  "page": "Trollfish",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Cooking Crafting Decoration",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Tuna",
+  "page": "Tuna",
+  "type": "fish",
+  "source": "Fishing",
+  "usage": "Cooking Decoration",
+  "weight": null,
+  "stack": 10,
+  "teleport": true
+ },
+ {
+  "name": "Turnip",
+  "page": "Turnip",
+  "type": "material",
+  "source": "Turnip seeds",
+  "usage": "Building, Crafting, Farming, Taming",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Swamp, Plains and Mistlands"
+ },
+ {
+  "name": "Turnip seeds",
+  "page": "Turnip Seeds",
+  "type": "seed",
+  "source": "Turnip plants in the Swamp",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Swamp, Plains and Mistlands"
+ },
+ {
+  "name": "Turnip stew",
+  "page": "Turnip Stew",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Boar meat",
+    "qty": 1
+   },
+   {
+    "item": "Turnip",
+    "qty": 3
+   }
+  ],
+  "health": 18,
+  "stamina": 55,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Uncooked piquant pie",
+  "page": "Piquant Pie",
+  "type": "material",
+  "source": "Food preparation table",
+  "usage": "Crafting",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Vineberry cluster",
+    "qty": 2
+   },
+   {
+    "item": "Asksvin tail",
+    "qty": 2
+   },
+   {
+    "item": "Barley flour",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "name": "Vile Ribcage",
+  "page": "Vile Ribcage",
+  "type": "material",
+  "source": "Vile",
+  "usage": "Crafting",
+  "weight": 5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Vineberry Cluster",
+  "page": "Vineberry Cluster",
+  "type": "food",
+  "source": "Ashlands",
+  "usage": "Crafting, Eating, Farming",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 30,
+  "stamina": 30,
+  "eitr": 30,
+  "duration": 900,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Vineberry Seeds",
+  "page": "Vineberry Seeds",
+  "type": "seed",
+  "source": "Vineberry Clusters in the Ashlands",
+  "usage": "Farming",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true,
+  "biomes": "Meadows, Black Forest, Swamp, Plains, Mistlands and Ashlands"
+ },
+ {
+  "name": "Volture egg",
+  "page": "Volture egg",
+  "type": "material",
+  "source": "Volture",
+  "usage": "Cooking",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Volture Meat",
+  "page": "Volture Meat",
+  "type": "material",
+  "source": "Volture",
+  "usage": "Cauldron, Iron cooking station",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Whole roasted Meadow boar",
+  "page": "Whole Roasted Meadow Boar",
+  "type": "feast",
+  "source": "Food preparation table",
+  "usage": "Eating",
+  "weight": 10,
+  "stack": 5,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Cooked deer meat",
+    "qty": 2
+   },
+   {
+    "item": "Cooked boar meat",
+    "qty": 5
+   },
+   {
+    "item": "Dandelion",
+    "qty": 4
+   },
+   {
+    "item": "Woodland herb blend",
+    "qty": 1
+   }
+  ],
+  "health": 35,
+  "stamina": 35,
+  "eitr": null,
+  "duration": 3000,
+  "healing": "2 hp/tick"
+ },
+ {
+  "name": "Wisp",
+  "page": "Wisp",
+  "type": "material",
+  "source": "Wisp fountain",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Withered bone",
+  "page": "Withered Bone",
+  "type": "misc",
+  "source": "Muddy scrap piles, Sunken Crypts",
+  "usage": "Crafting, Summon Bonemass",
+  "weight": 1,
+  "stack": 30,
+  "teleport": true
+ },
+ {
+  "name": "Wolf fang",
+  "page": "Wolf Fang",
+  "type": "material",
+  "source": "Wolf, Fenring, Ulv",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Wolf jerky",
+  "page": "Wolf Jerky",
+  "type": "food",
+  "source": "Cauldron (level 3)",
+  "usage": "Eating",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Wolf meat",
+    "qty": 1
+   },
+   {
+    "item": "Honey",
+    "qty": 1
+   }
+  ],
+  "yield": 2,
+  "health": 33,
+  "stamina": 33,
+  "eitr": null,
+  "duration": 1800,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Wolf meat",
+  "page": "Wolf Meat",
+  "type": "material",
+  "source": "Wolf",
+  "usage": "Cauldron, Cooking station",
+  "weight": 1,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Wolf pelt",
+  "page": "Wolf Pelt",
+  "type": "material",
+  "source": "Wolf",
+  "usage": "Building, Crafting",
+  "weight": 1,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Wolf skewer",
+  "page": "Wolf Skewer",
+  "type": "food",
+  "source": "Cauldron (level 3)",
+  "usage": "Crafting, Eating",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Wolf meat",
+    "qty": 1
+   },
+   {
+    "item": "Mushroom",
+    "qty": 2
+   },
+   {
+    "item": "Onion",
+    "qty": 1
+   }
+  ],
+  "health": 65,
+  "stamina": 21,
+  "eitr": null,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Wood",
+  "page": "Wood",
+  "type": "wood",
+  "source": "Bushes, Greydwarfs, Trees",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Wooden Battle Idol",
+  "page": "Wooden Battle Idol",
+  "type": "material",
+  "source": "Chests",
+  "usage": "Upgrading",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Wooden Protection Idol",
+  "page": "Wooden Protection Idol",
+  "type": "material",
+  "source": "Chests",
+  "usage": "Upgrading",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true
+ },
+ {
+  "name": "Woodland herb blend",
+  "page": "Woodland Herb Blend",
+  "type": "material",
+  "source": "The Bog Witch",
+  "usage": "Crafting",
+  "weight": 0.1,
+  "stack": 100,
+  "teleport": true
+ },
+ {
+  "name": "Writhan Roots",
+  "page": "Writhan Roots",
+  "type": "material",
+  "source": "Writhan",
+  "usage": "Building, Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Yellow mushroom",
+  "page": "Yellow Mushroom",
+  "type": "food",
+  "source": "Burial Chambers, Troll Cave, Sunken Crypts",
+  "usage": "Crafting, Eating",
+  "weight": 0.1,
+  "stack": 50,
+  "teleport": true,
+  "health": 10,
+  "stamina": 30,
+  "eitr": null,
+  "duration": 600,
+  "healing": "1 hp/tick"
+ },
+ {
+  "name": "Yggdrasil porridge",
+  "page": "Yggdrasil Porridge",
+  "type": "food",
+  "source": "Cauldron",
+  "usage": "Crafting, Eating",
+  "weight": 1,
+  "stack": 10,
+  "teleport": true,
+  "recipe": [
+   {
+    "item": "Sap",
+    "qty": 4
+   },
+   {
+    "item": "Barley",
+    "qty": 3
+   },
+   {
+    "item": "Royal jelly",
+    "qty": 2
+   }
+  ],
+  "health": 27,
+  "stamina": 13,
+  "eitr": 80,
+  "duration": 1500,
+  "healing": "3 hp/tick"
+ },
+ {
+  "name": "Yggdrasil wood",
+  "page": "Yggdrasil Wood",
+  "type": "wood",
+  "source": "Yggdrasil shoot in Mistlands biomes",
+  "usage": "Building, Crafting",
+  "weight": 2,
+  "stack": 50,
+  "teleport": true
+ },
+ {
+  "name": "Ymir flesh",
+  "page": "Ymir Flesh",
+  "type": "material",
+  "source": "Haldor",
+  "usage": "Crafting",
+  "weight": 0.3,
+  "stack": 50,
+  "teleport": true
+ }
+]

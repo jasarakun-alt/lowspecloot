@@ -1,0 +1,3037 @@
+[
+ {
+  "name": "Ajarakan Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1950,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 480,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1300,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Jewel",
+  "kind": "Ore",
+  "rarity": 4,
+  "value": 864,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Jewel+",
+  "kind": "Ore",
+  "rarity": 6,
+  "value": 2340,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Marrow",
+  "kind": "Monster part",
+  "rarity": 5,
+  "value": 2880,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Medulla",
+  "kind": "Monster part",
+  "rarity": 7,
+  "value": 7800,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Ridge",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 960,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Ridge+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 2600,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 480,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1300,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 720,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Ajarakan Tail",
+  "kind": "Tail",
+  "rarity": 4,
+  "value": 960,
+  "droppedBy": [
+   "Ajarakan"
+  ]
+ },
+ {
+  "name": "Arkveld Armorplate",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 4500,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Arkveld Calloushell",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 6000,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Arkveld Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 3000,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Arkveld Gem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 18000,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Arkveld Horn+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 6600,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Arkveld Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 3000,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Arkveld Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 6000,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Balahara Black Pearl",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 3000,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1530,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 320,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1020,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 320,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1020,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 480,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Skull",
+  "kind": "Head",
+  "rarity": 4,
+  "value": 576,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Skull+",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 1836,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Balahara Tail",
+  "kind": "Tail",
+  "rarity": 4,
+  "value": 640,
+  "droppedBy": [
+   "Balahara"
+  ]
+ },
+ {
+  "name": "Beast Gem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 4000,
+  "droppedBy": [
+   "Blangonga",
+   "Congalala",
+   "Doshaguma",
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Bird Wyvern Gem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 4000,
+  "droppedBy": [
+   "Gypceros",
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Blackember Mass",
+  "kind": "Question Mark",
+  "rarity": 6,
+  "value": 6400,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "Blango Pelt+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Blango"
+  ]
+ },
+ {
+  "name": "Blangonga Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1320,
+  "droppedBy": [
+   "Blangonga"
+  ]
+ },
+ {
+  "name": "Blangonga Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1980,
+  "droppedBy": [
+   "Blangonga"
+  ]
+ },
+ {
+  "name": "Blangonga Pelt+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1320,
+  "droppedBy": [
+   "Blangonga"
+  ]
+ },
+ {
+  "name": "Blangonga Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 2640,
+  "droppedBy": [
+   "Blangonga"
+  ]
+ },
+ {
+  "name": "Blangonga Whisker",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 2904,
+  "droppedBy": [
+   "Blangonga"
+  ]
+ },
+ {
+  "name": "Bubblefoam+",
+  "kind": "Chemical",
+  "rarity": 6,
+  "value": 3150,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Bulaqchi Carapace",
+  "kind": "Insect part",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Bulaqchi"
+  ]
+ },
+ {
+  "name": "Bulaqchi Shell",
+  "kind": "Insect part",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Bulaqchi"
+  ]
+ },
+ {
+  "name": "Chatacabra Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1700,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 200,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 850,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 300,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1275,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Jaw",
+  "kind": "Head",
+  "rarity": 4,
+  "value": 360,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Jaw+",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 1530,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 200,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 850,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Chatacabra Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 400,
+  "droppedBy": [
+   "Chatacabra"
+  ]
+ },
+ {
+  "name": "Comaqchi Carapace",
+  "kind": "Insect part",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Comaqchi"
+  ]
+ },
+ {
+  "name": "Comaqchi Shell",
+  "kind": "Insect part",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Comaqchi"
+  ]
+ },
+ {
+  "name": "Conga Pelt",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Conga"
+  ]
+ },
+ {
+  "name": "Conga Pelt+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Conga"
+  ]
+ },
+ {
+  "name": "Congalala Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 280,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 930,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 420,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1395,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Fang",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 504,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1395,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Pelt",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 280,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Congalala Pelt+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 930,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Doshaguma Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 380,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1300,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 684,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 2340,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Fang",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 836,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 2860,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Fur",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 380,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Fur+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1300,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 570,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Doshaguma Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1950,
+  "droppedBy": [
+   "Doshaguma"
+  ]
+ },
+ {
+  "name": "Faux Whitegleam Orb",
+  "kind": "Gem",
+  "rarity": 4,
+  "value": 19200,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "G. Doshaguma Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 500,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "G. Doshaguma Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1500,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "G. Ebony Odogaron Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 540,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "G. Ebony Odogaron Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1660,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "G. Rathalos Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 560,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "G. Rathalos Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1700,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Giant Beak",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 1940,
+  "droppedBy": [
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Gogmazios Certificate S",
+  "kind": "Ticket",
+  "rarity": 7,
+  "value": 3400,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Gogmazios Fiberwing",
+  "kind": "Wing",
+  "rarity": 7,
+  "value": 6800,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Gogmazios Fortalice",
+  "kind": "Shell",
+  "rarity": 7,
+  "value": 5100,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Gogmazios Lacerator",
+  "kind": "Claw",
+  "rarity": 7,
+  "value": 6120,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Gogmazios Rampart",
+  "kind": "Scale",
+  "rarity": 7,
+  "value": 3400,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Gogmazios Shredders",
+  "kind": "Claw",
+  "rarity": 7,
+  "value": 6120,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Gogmazios Thorntail",
+  "kind": "Tail",
+  "rarity": 7,
+  "value": 7480,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Golden Corneum",
+  "kind": "Ore",
+  "rarity": 4,
+  "value": 870,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Golden Corneum+",
+  "kind": "Ore",
+  "rarity": 6,
+  "value": 2730,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Gore Magala Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 3450,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2300,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Feeler+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 5060,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Nyctgem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 13800,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Ripclaw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4140,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 2330,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 4600,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gore Magala Wing+",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 4140,
+  "droppedBy": [
+   "Gore Magala"
+  ]
+ },
+ {
+  "name": "Gravios Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1460,
+  "droppedBy": [
+   "Gravios"
+  ]
+ },
+ {
+  "name": "Gravios Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1460,
+  "droppedBy": [
+   "Gravios"
+  ]
+ },
+ {
+  "name": "Gravios Medulla",
+  "kind": "Monster part",
+  "rarity": 7,
+  "value": 8760,
+  "droppedBy": [
+   "Gravios"
+  ]
+ },
+ {
+  "name": "Gravios Pleura+",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 2920,
+  "droppedBy": [
+   "Gravios"
+  ]
+ },
+ {
+  "name": "Gravios Skull",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 3212,
+  "droppedBy": [
+   "Gravios"
+  ]
+ },
+ {
+  "name": "Gravios Wing",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 2190,
+  "droppedBy": [
+   "Gravios"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 900,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 2700,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Fang",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1100,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3300,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Fur",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 500,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Fur+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1500,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 750,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Doshaguma Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 2250,
+  "droppedBy": [
+   "Guardian Doshaguma"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 972,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 2988,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Fang",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1188,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3652,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Gem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 9960,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Plate",
+  "kind": "Plate",
+  "rarity": 5,
+  "value": 3240,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 540,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1660,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Sinew",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 810,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Sinew+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 2490,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Ebony Tail",
+  "kind": "Tail",
+  "rarity": 4,
+  "value": 1080,
+  "droppedBy": [
+   "Guardian Ebony Odogaron"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1600,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 2800,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Gem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 9600,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Nosebone+",
+  "kind": "Bone",
+  "rarity": 6,
+  "value": 3520,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Pelt+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 2400,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1600,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Fulgur Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 3200,
+  "droppedBy": [
+   "Guardian Fulgur Anjanath"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 2550,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Plate",
+  "kind": "Plate",
+  "rarity": 5,
+  "value": 3360,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Ruby",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 10200,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 560,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1700,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 840,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Tail",
+  "kind": "Tail",
+  "rarity": 4,
+  "value": 1120,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Webbing",
+  "kind": "Wing",
+  "rarity": 4,
+  "value": 1008,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Rathalos Wing",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 3060,
+  "droppedBy": [
+   "Guardian Rathalos"
+  ]
+ },
+ {
+  "name": "Guardian Seikret Feather",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 250,
+  "droppedBy": [
+   "Guardian Seikret"
+  ]
+ },
+ {
+  "name": "Guardian Seikret Feather+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 650,
+  "droppedBy": [
+   "Guardian Seikret"
+  ]
+ },
+ {
+  "name": "Gypceros Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 950,
+  "droppedBy": [
+   "Gypceros"
+  ]
+ },
+ {
+  "name": "Gypceros Head",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 2090,
+  "droppedBy": [
+   "Gypceros"
+  ]
+ },
+ {
+  "name": "Gypceros Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 1900,
+  "droppedBy": [
+   "Gypceros"
+  ]
+ },
+ {
+  "name": "Gypceros Wing",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 1450,
+  "droppedBy": [
+   "Gypceros"
+  ]
+ },
+ {
+  "name": "Heavy Drakesbone Oil",
+  "kind": "Chemical",
+  "rarity": 7,
+  "value": 5100,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "Herbivore Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Ceratonoth"
+  ]
+ },
+ {
+  "name": "Herbivore Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Ceratonoth"
+  ]
+ },
+ {
+  "name": "Hirabami Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 440,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1140,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 660,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1710,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 440,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1140,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Tail Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 880,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Tail Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 2280,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Webbing",
+  "kind": "Webbing",
+  "rarity": 4,
+  "value": 792,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Hirabami Webbing+",
+  "kind": "Webbing",
+  "rarity": 6,
+  "value": 2052,
+  "droppedBy": [
+   "Hirabami"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 3450,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2300,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4600,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Horn",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 5060,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Icegem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 13800,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Iceplate",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 4140,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 2300,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Jin Dahaad Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 5060,
+  "droppedBy": [
+   "Jin Dahaad"
+  ]
+ },
+ {
+  "name": "Kranodath Skull",
+  "kind": "Head",
+  "rarity": 4,
+  "value": 200,
+  "droppedBy": [
+   "Kranodath"
+  ]
+ },
+ {
+  "name": "Kranodath Skull+",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Kranodath"
+  ]
+ },
+ {
+  "name": "Kut-Ku Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1455,
+  "droppedBy": [
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Kut-Ku Ear",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 2134,
+  "droppedBy": [
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Kut-Ku Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 970,
+  "droppedBy": [
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Kut-Ku Wing",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 1746,
+  "droppedBy": [
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Lagiacrus Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2200,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4400,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 3300,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Horn+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4400,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Sapphire",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 13200,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 2200,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Shockspike",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 3960,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lagiacrus Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 4840,
+  "droppedBy": [
+   "Lagiacrus"
+  ]
+ },
+ {
+  "name": "Lala Barina Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1350,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 250,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 900,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 500,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1620,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Floret",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 250,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Floret+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 900,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Mucus",
+  "kind": "Chemical",
+  "rarity": 4,
+  "value": 450,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Mucus+",
+  "kind": "Chemical",
+  "rarity": 6,
+  "value": 1350,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 375,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Stinger",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 550,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Lala Barina Stinger+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 1800,
+  "droppedBy": [
+   "Lala Barina"
+  ]
+ },
+ {
+  "name": "Mizutsune Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1750,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Mizutsune Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3500,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Mizutsune Fin+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 3500,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Mizutsune Purplefur+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 3550,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Mizutsune Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1750,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Mizutsune Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 3850,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Mizutsune Water Orb",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 10500,
+  "droppedBy": [
+   "Mizutsune"
+  ]
+ },
+ {
+  "name": "Nerscylla Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1650,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 400,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1100,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Chelicera",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 720,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 600,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1100,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Shear",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1980,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 400,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Spike",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 800,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nerscylla Spike+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 2200,
+  "droppedBy": [
+   "Nerscylla"
+  ]
+ },
+ {
+  "name": "Nu Udra Cerebrospinal Fluid",
+  "kind": "Chemical",
+  "rarity": 5,
+  "value": 4080,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 680,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2480,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Flamegem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 14880,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 680,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 2480,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Horn",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1496,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Horn+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 5456,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Oilmucus",
+  "kind": "Chemical",
+  "rarity": 4,
+  "value": 1224,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Oilmucus+",
+  "kind": "Chemical",
+  "rarity": 6,
+  "value": 4464,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Spike",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1020,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Spike+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3720,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Tentacle",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 1360,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Nu Udra Tentacle+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 4960,
+  "droppedBy": [
+   "Nu Udra"
+  ]
+ },
+ {
+  "name": "Omega Axle",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 6400,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Omega Data 1.0",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 3200,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Omega Lens",
+  "kind": "Bone",
+  "rarity": 6,
+  "value": 6400,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Omega Nodule",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 19200,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Omega Pedal",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 5760,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Omega Screw",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3200,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Omega Spring",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4800,
+  "droppedBy": [
+   "Omega Planetes"
+  ]
+ },
+ {
+  "name": "Piragill Fin",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Piragill"
+  ]
+ },
+ {
+  "name": "Piragill Fin+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Piragill"
+  ]
+ },
+ {
+  "name": "Quematrice Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 220,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 870,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Crest",
+  "kind": "Head",
+  "rarity": 4,
+  "value": 484,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Crest+",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 1914,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 330,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1305,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Igniter",
+  "kind": "Chemical",
+  "rarity": 4,
+  "value": 396,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Igniter+",
+  "kind": "Chemical",
+  "rarity": 6,
+  "value": 1566,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 220,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 870,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Quematrice Tail",
+  "kind": "Tail",
+  "rarity": 4,
+  "value": 440,
+  "droppedBy": [
+   "Quematrice"
+  ]
+ },
+ {
+  "name": "Rath Medulla",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 3036,
+  "droppedBy": [
+   "Rathalos",
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rathalos Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 2070,
+  "droppedBy": [
+   "Rathalos"
+  ]
+ },
+ {
+  "name": "Rathalos Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1380,
+  "droppedBy": [
+   "Rathalos"
+  ]
+ },
+ {
+  "name": "Rathalos Ruby",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 8280,
+  "droppedBy": [
+   "Rathalos"
+  ]
+ },
+ {
+  "name": "Rathalos Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1380,
+  "droppedBy": [
+   "Rathalos"
+  ]
+ },
+ {
+  "name": "Rathalos Tail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 2760,
+  "droppedBy": [
+   "Rathalos"
+  ]
+ },
+ {
+  "name": "Rathalos Wing",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 2484,
+  "droppedBy": [
+   "Rathalos"
+  ]
+ },
+ {
+  "name": "Rathian Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 1800,
+  "droppedBy": [
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rathian Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1200,
+  "droppedBy": [
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rathian Ruby",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 7200,
+  "droppedBy": [
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rathian Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 1200,
+  "droppedBy": [
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rathian Spike+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 2400,
+  "droppedBy": [
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rathian Webbing",
+  "kind": "Wing",
+  "rarity": 6,
+  "value": 2160,
+  "droppedBy": [
+   "Rathian"
+  ]
+ },
+ {
+  "name": "Rey Dau Boltgem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 14400,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Bolthorn",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 5280,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Carapace",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 3600,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 620,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2400,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Fulgurtalon",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4800,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Plate",
+  "kind": "Plate",
+  "rarity": 5,
+  "value": 3720,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 620,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 2400,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Shell",
+  "kind": "Shell",
+  "rarity": 4,
+  "value": 930,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Tail",
+  "kind": "Tail",
+  "rarity": 4,
+  "value": 1240,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Thunderhorn",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1364,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rey Dau Wingtalon",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1116,
+  "droppedBy": [
+   "Rey Dau"
+  ]
+ },
+ {
+  "name": "Rompopolo Beak",
+  "kind": "Head",
+  "rarity": 4,
+  "value": 792,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Beak+",
+  "kind": "Head",
+  "rarity": 6,
+  "value": 2178,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 360,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 990,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 540,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 1485,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 360,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rompopolo Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 990,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Rubbery Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 880,
+  "droppedBy": [
+   "Gypceros"
+  ]
+ },
+ {
+  "name": "Rubbery Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 950,
+  "droppedBy": [
+   "Gypceros"
+  ]
+ },
+ {
+  "name": "Seregios Airblade",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 3300,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Breacher",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4400,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Carver",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3960,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2200,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Dissenter",
+  "kind": "Plate",
+  "rarity": 7,
+  "value": 13200,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Impaler",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 4840,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Scraper",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4400,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Seregios Slavescale",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 2200,
+  "droppedBy": [
+   "Seregios"
+  ]
+ },
+ {
+  "name": "Spotted Poison Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 648,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Spotted Poison Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1782,
+  "droppedBy": [
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Talioth Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Talioth"
+  ]
+ },
+ {
+  "name": "Talioth Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Talioth"
+  ]
+ },
+ {
+  "name": "Uth Duna Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 600,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 2350,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Cilia",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 1080,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Cilia+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 4230,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1200,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 4700,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 900,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 3525,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Plate",
+  "kind": "Plate",
+  "rarity": 5,
+  "value": 3600,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Scale",
+  "kind": "Scale",
+  "rarity": 4,
+  "value": 600,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Scale+",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 2350,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Tentacle",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 1200,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Tentacle+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 4700,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Uth Duna Watergem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 14100,
+  "droppedBy": [
+   "Uth Duna"
+  ]
+ },
+ {
+  "name": "Vespoid Carapace",
+  "kind": "Insect part",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Vespoid"
+  ]
+ },
+ {
+  "name": "Vespoid Innerwing",
+  "kind": "Webbing",
+  "rarity": 6,
+  "value": 637,
+  "droppedBy": [
+   "Vespoid"
+  ]
+ },
+ {
+  "name": "Vespoid Shell",
+  "kind": "Insect part",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Vespoid"
+  ]
+ },
+ {
+  "name": "Vespoid Wing",
+  "kind": "Webbing",
+  "rarity": 4,
+  "value": 150,
+  "droppedBy": [
+   "Vespoid"
+  ]
+ },
+ {
+  "name": "Vibrant Pelt",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 616,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Vibrant Pelt+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 2046,
+  "droppedBy": [
+   "Congalala"
+  ]
+ },
+ {
+  "name": "Wartorn Dragongem",
+  "kind": "Gem",
+  "rarity": 8,
+  "value": 20400,
+  "droppedBy": [
+   "Gogmazios"
+  ]
+ },
+ {
+  "name": "White Arkveld Pelt",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 5400,
+  "droppedBy": [
+   "Arkveld"
+  ]
+ },
+ {
+  "name": "Wingdrake Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 100,
+  "droppedBy": [
+   "Baunos",
+   "Harpios"
+  ]
+ },
+ {
+  "name": "Wingdrake Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 425,
+  "droppedBy": [
+   "Baunos",
+   "Harpios"
+  ]
+ },
+ {
+  "name": "Wyvern Gem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 4000,
+  "droppedBy": [
+   "Balahara",
+   "Gravios",
+   "Hirabami",
+   "Quematrice",
+   "Rompopolo"
+  ]
+ },
+ {
+  "name": "Xu Wu Cerebrospinal Fluid",
+  "kind": "Chemical",
+  "rarity": 5,
+  "value": 3480,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Certificate",
+  "kind": "Ticket",
+  "rarity": 4,
+  "value": 580,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 1820,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Claw",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1044,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Claw+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3276,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Fang",
+  "kind": "Claw",
+  "rarity": 4,
+  "value": 1276,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Fang+",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 3640,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Hide",
+  "kind": "Hide",
+  "rarity": 4,
+  "value": 580,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Hide+",
+  "kind": "Hide",
+  "rarity": 6,
+  "value": 1820,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Tentacle",
+  "kind": "Monster part",
+  "rarity": 4,
+  "value": 1160,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Tentacle+",
+  "kind": "Monster part",
+  "rarity": 6,
+  "value": 4004,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Xu Wu Umbragem",
+  "kind": "Gem",
+  "rarity": 7,
+  "value": 10920,
+  "droppedBy": [
+   "Xu Wu"
+  ]
+ },
+ {
+  "name": "Yian Kut-Ku Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 970,
+  "droppedBy": [
+   "Yian Kut-Ku"
+  ]
+ },
+ {
+  "name": "Zoh Shia Certificate S",
+  "kind": "Ticket",
+  "rarity": 6,
+  "value": 3200,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "Zoh Shia Crystalhorn",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 6400,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "Zoh Shia Crystalscale",
+  "kind": "Scale",
+  "rarity": 6,
+  "value": 3200,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "Zoh Shia Crystaltail",
+  "kind": "Tail",
+  "rarity": 6,
+  "value": 7040,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "Zoh Shia Layershell",
+  "kind": "Shell",
+  "rarity": 6,
+  "value": 4800,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ },
+ {
+  "name": "Zoh Shia Stakeclaw",
+  "kind": "Claw",
+  "rarity": 6,
+  "value": 5760,
+  "droppedBy": [
+   "Zoh Shia"
+  ]
+ }
+]

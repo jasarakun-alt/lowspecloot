@@ -1,0 +1,7403 @@
+[
+ {
+  "name": "Abyssal Wing Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Renewal",
+   "Brutal",
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Abysswalker",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Shroud Damage",
+   "Health Leech",
+   "Magic Shroud Damage",
+   "Blunt Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Acid Cleaver",
+  "type": "One-handed Sword",
+  "perks": [
+   "Poison Damage",
+   "Vicious",
+   "Poison Damage",
+   "Precise",
+   "Primal"
+  ],
+  "sources": [
+   "Scavenger Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Adorned Drakling Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Mana Leech",
+   "Piercing Damage",
+   "Magic Shock Damage",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Aerostriker",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Brutal",
+   "Magic Shock Damage",
+   "Scrounging"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Amber Bow",
+  "type": "Bow",
+  "perks": [
+   "Precise",
+   "Piercing Damage",
+   "Piercing Damage",
+   "Reaping",
+   "Brutal"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ancestral Star",
+  "type": "Two-handed Club",
+  "perks": [
+   "Precise",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage",
+   "Retaliation"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ancient Drak Wand",
+  "type": "Wand",
+  "perks": [
+   "Mana Leech",
+   "Precise",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Ruthless"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Androme's Wand",
+  "type": "Wand",
+  "perks": [
+   "Precise",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Antler Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Renewal",
+   "Piercing Damage",
+   "Precise",
+   "Headseeker"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Apex Machete",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage",
+   "Ruthless",
+   "Stalking"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Apprentice Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Ice Damage",
+   "Renewal",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Arsonist's Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Fire Damage",
+   "Precise",
+   "Reaping",
+   "Magic Fire Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ascendant Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Magic Ice Damage",
+   "Brutal",
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ashwood Wand",
+  "type": "Wand",
+  "perks": [
+   "Health Leech",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Astral Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Poison Damage",
+   "Venomous Blades",
+   "Poison Damage",
+   "Precise",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Aurora Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Precise",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Avalanche Starter",
+  "type": "Bow",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Axe Of Deimos",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Renewal",
+   "Magic Ice Damage",
+   "Brutal",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Axe Of Phobos",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Magic Ice Damage",
+   "Renewal",
+   "Magic Ice Damage",
+   "Brutal",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Banebringer",
+  "type": "Bow",
+  "perks": [
+   "Brutal",
+   "Magic Ice Damage",
+   "Headseeker",
+   "Magic Ice Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Barbarian Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Renewal",
+   "Precise",
+   "Cutting Damage",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Baroness Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Vicious",
+   "Precise",
+   "Piercing Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Battering Ram Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Brutal",
+   "Health Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Batwing Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Ice Damage",
+   "Cutting Damage",
+   "Vicious",
+   "Health Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Beastmaster Shaman Staff",
+  "type": "Staff",
+  "perks": [
+   "Healer",
+   "Mana Currents",
+   "Precise",
+   "Stalking",
+   "Healer"
+  ],
+  "sources": [
+   "Vukah Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blackened Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Nebulous"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blazing Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blessed Club",
+  "type": "Two-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Retaliation",
+   "Sacred"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blink Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Venomous Blades",
+   "Poison Damage",
+   "Mana Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blizzard Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Ice Damage",
+   "Brutal",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blood Omen Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Precise",
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Blunt Knives",
+  "type": "Daggers",
+  "perks": [
+   "Blunt Damage",
+   "Sneaky",
+   "Sneaky",
+   "Precise",
+   "Blunt Armor"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bonebreaker",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Merciless",
+   "Precise"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bonescourge Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Merciless",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Boreal Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Magic Ice Damage",
+   "Renewal",
+   "Cutting Damage",
+   "Brutal",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bow",
+  "type": "Bow",
+  "perks": [],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bow Of The Serpent",
+  "type": "Bow",
+  "perks": [
+   "Poison Damage",
+   "Poison Damage",
+   "Precise",
+   "Brutal",
+   "Brutal"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bow Of The Twin Moons",
+  "type": "Bow",
+  "perks": [
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Breaching Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Brutal",
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bright Hope Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Precise",
+   "Health Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bright Morningstar",
+  "type": "One-handed Club",
+  "perks": [
+   "Piercing Damage",
+   "Magic Shock Damage",
+   "Renewal",
+   "Magic Shock Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Brisk Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Piercing Damage",
+   "Reaping",
+   "Brutal",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bronze Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Vicious",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Bronze-engraved Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Renewal",
+   "Cleansing"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Broodmother's Eye",
+  "type": "Daggers",
+  "perks": [
+   "Venomous Blades",
+   "Poison Damage",
+   "Opportunistic",
+   "Ruthless",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Calescent Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Magic Fire Damage",
+   "Precise",
+   "Merciless",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Candlelight Wand",
+  "type": "Wand",
+  "perks": [
+   "Health Leech",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Celestial Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Precise",
+   "Brutal"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Champion's Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Precise",
+   "Health Leech"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Chieftain's Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Brutal",
+   "Magic Shock Damage",
+   "Ruthless",
+   "Magic Shock Damage",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Chimerical Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Shroud Damage",
+   "Health Leech",
+   "Magic Shroud Damage",
+   "Merciless",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Circus Knives",
+  "type": "Daggers",
+  "perks": [
+   "Sneaky",
+   "Cutting Damage",
+   "Sneaky",
+   "Brutal",
+   "Brutal"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Claravinta's Seedling Swinger",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Magic Ice Damage",
+   "Merciless",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Clearwater Staff",
+  "type": "Staff",
+  "perks": [
+   "Mana Currents",
+   "Magic Fire Damage",
+   "Healer",
+   "Magic Fire Damage",
+   "Healer"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Club",
+  "type": "One-handed Club",
+  "perks": [],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Club of Defiance",
+  "type": "Two-handed Club",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Retaliation",
+   "Health Leech",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Coalescent Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Precise",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Composite Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage",
+   "Headseeker",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Constantio's Constructeer, V1.0",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Constantio's Constructeer, V2.0",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Magic Ice Damage",
+   "Brutal",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Copperblade Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Poison Damage",
+   "Cutting Damage",
+   "Vicious",
+   "Poison Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Corrosive Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Poison Damage",
+   "Venomous Blades",
+   "Poison Damage",
+   "Sneaky",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Cracklewood Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Crackling Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Renewal",
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Crown Crusher",
+  "type": "One-handed Club",
+  "perks": [
+   "Magic Shroud Damage",
+   "Merciless",
+   "Magic Shroud Damage",
+   "Retaliation",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Cryptic Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Renewal",
+   "Renewal"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Crystal Knives",
+  "type": "Daggers",
+  "perks": [
+   "Venomous Blades",
+   "Vicious",
+   "Poison Damage",
+   "Health Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Crystalwater Staff",
+  "type": "Staff",
+  "perks": [
+   "Mana Currents",
+   "Magic Fire Damage",
+   "Healer",
+   "Mana Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Curse Bringer Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Precise",
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Cyclone Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Renewal",
+   "Cutting Damage",
+   "Health Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Daggers",
+  "type": "Daggers",
+  "perks": [],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Daggers Of Liquid Light",
+  "type": "Daggers",
+  "perks": [
+   "Vicious",
+   "Precise",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dark Cleaver",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Magic Shroud Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dark Morningstar",
+  "type": "One-handed Club",
+  "perks": [
+   "Piercing Damage",
+   "Magic Shroud Damage",
+   "Renewal",
+   "Magic Shroud Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dark Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Currents",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Thundery"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Darkwood Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Magic Ice Damage",
+   "Renewal",
+   "Magic Ice Damage",
+   "Brutal",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Darya's Remorse",
+  "type": "Wand",
+  "perks": [
+   "Magic Shroud Damage",
+   "Precise",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Magic Shroud Damage"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Darya's Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Currents",
+   "Magic Shock Damage",
+   "Precise",
+   "Thundery"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Darya's Wand",
+  "type": "Wand",
+  "perks": [
+   "Retaliation",
+   "Health Leech",
+   "Retaliation",
+   "Mana Leech",
+   "Retaliation"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Death Gazer Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Opportunistic",
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Ruthless"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Deceiving Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Mana Currents",
+   "Magic Ice Damage",
+   "Glacial"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Deeproot Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Poison Damage",
+   "Health Leech",
+   "Poison Damage",
+   "Precise",
+   "Brutal"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Devilish Bow",
+  "type": "Bow",
+  "perks": [
+   "Poison Damage",
+   "Precise",
+   "Poison Damage",
+   "Reaping",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dimweald Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Precise",
+   "Cutting Damage",
+   "Renewal",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dimweald Hammer",
+  "type": "One-handed Club",
+  "perks": [
+   "Brutal",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Draconian Bow",
+  "type": "Bow",
+  "perks": [
+   "Vicious",
+   "Magic Fire Damage",
+   "Brutal",
+   "Headseeker",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dragon Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Renewal",
+   "Precise"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dragon's Wing",
+  "type": "Bow",
+  "perks": [
+   "Magic Fire Damage",
+   "Stamina Leech",
+   "Magic Fire Damage",
+   "Stamina Leech",
+   "Dragon's Strength"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dragoncore Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Fire Damage",
+   "Brutal",
+   "Precise",
+   "Magic Fire Damage",
+   "Blazing"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dragonsbane",
+  "type": "One-handed Axe",
+  "perks": [
+   "Health Leech",
+   "Brutal",
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Drak Whistle Bow",
+  "type": "Bow",
+  "perks": [
+   "Reaping",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Opportunistic"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Drak'Dal Chieftain Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Merciless",
+   "Ruthless",
+   "Blunt Damage",
+   "Opportunistic",
+   "Stalking"
+  ],
+  "sources": [
+   "Drak Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Drak'Dal Spine",
+  "type": "One-handed Sword",
+  "perks": [
+   "Renewal",
+   "Cutting Damage",
+   "Retaliation",
+   "Cutting Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Drakling Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Mana Leech",
+   "Piercing Damage",
+   "Merciless",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Dreadbane",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Brutal",
+   "Magic Shroud Damage",
+   "Blunt Damage",
+   "Stalking",
+   "Stalking"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Eclipsed Blade",
+  "type": "One-handed Sword",
+  "perks": [
+   "Precise",
+   "Magic Shroud Damage",
+   "Health Leech",
+   "Magic Shroud Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Elder's Staff",
+  "type": "Staff",
+  "perks": [
+   "Mana Currents",
+   "Magic Ice Damage",
+   "Brutal",
+   "Magic Ice Damage",
+   "Glacial"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Eldermere's Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Precise",
+   "Glacial"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Electric Initialiser",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Precise"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Elm's Eye Wand",
+  "type": "Wand",
+  "perks": [
+   "Brutal",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Precise",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Enflamed Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Renewal",
+   "Magic Fire Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Enhanced Spiked Club",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Renewal",
+   "Piercing Damage",
+   "Renewal",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Enshrouded Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Shroud Damage",
+   "Health Leech",
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Executioner's Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Brutal",
+   "Precise",
+   "Brutal"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Explorer's Machete",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Ruthless",
+   "Stalking"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Extinguished Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Renewal",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ezramin's Courage",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Ice Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Merciless",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Falk Fall Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Venomous Blades",
+   "Poison Damage",
+   "Merciless",
+   "Poison Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fallen Wing Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Renewal",
+   "Brutal",
+   "Cutting Damage",
+   "Magic Shroud Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fang Blade",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Mana Leech",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fearsome Club",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Merciless",
+   "Magic Shock Damage",
+   "Merciless",
+   "Brutal"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Feathered Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Magic Shroud Damage",
+   "Merciless",
+   "Magic Shroud Damage",
+   "Merciless",
+   "Scrounging"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Black Knight Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Magic Shroud Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Broad Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shroud Damage",
+   "Cutting Damage",
+   "Magic Shroud Damage",
+   "Retaliation",
+   "Scrounging"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Marksman Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Shroud Damage",
+   "Headseeker",
+   "Reaping",
+   "Magic Shroud Damage",
+   "Scrounging"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Scout Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Shroud Damage",
+   "Vicious",
+   "Magic Shroud Damage",
+   "Vicious",
+   "Scrounging"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Sentinel Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Brutal",
+   "Piercing Damage",
+   "Reaping",
+   "Precise"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Striker Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Precise",
+   "Renewal",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fell Thunderbrute Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Scrounging"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fenrig's Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Health Leech",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Final Gambit",
+  "type": "One-handed Axe",
+  "perks": [
+   "Health Leech",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Magic Shroud Damage",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fine Copperblade Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Health Leech",
+   "Cutting Damage",
+   "Health Leech",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Firebird's Claw",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Magic Fire Damage",
+   "Health Leech",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fireblood",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Fire Damage",
+   "Retaliation",
+   "Blunt Damage",
+   "Magic Fire Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Firefeather Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Fire Damage",
+   "Health Leech",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Flail Of Misery",
+  "type": "Two-handed Club",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Renewal",
+   "Health Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Revelwood"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fleshgrinder",
+  "type": "One-handed Club",
+  "perks": [
+   "Brutal",
+   "Piercing Damage",
+   "Health Leech",
+   "Renewal",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fool's Demise",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Blunt Damage",
+   "Precise",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Fool's Errand",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Precise",
+   "Blunt Damage",
+   "Brutal",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Forest Longbow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage",
+   "Brutal",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Forked Tongue",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Health Leech",
+   "Magic Shroud Damage",
+   "Cutting Damage",
+   "Precise",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Forsaken",
+  "type": "Bow",
+  "perks": [
+   "Magic Ice Damage",
+   "Brutal",
+   "Precise",
+   "Magic Ice Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Freshblood Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Health Leech",
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Frost Smasher",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Frost Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Ice Damage",
+   "Renewal",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Frostwing Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Vicious",
+   "Health Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Frozen Core Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Gleaming Staff",
+  "type": "Staff",
+  "perks": [
+   "Health Leech",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Blazing"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Goat Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Magic Ice Damage",
+   "Brutal",
+   "Health Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Golden Recruit Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Health Leech",
+   "Cutting Damage",
+   "Renewal",
+   "Cutting Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Golden War Hero Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Health Leech",
+   "Magic Fire Damage",
+   "Renewal",
+   "Magic Fire Damage",
+   "Cleansing"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Goldlaced Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Merciless",
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Gorestriker",
+  "type": "One-handed Club",
+  "perks": [
+   "Magic Ice Damage",
+   "Blunt Damage",
+   "Magic Ice Damage",
+   "Renewal",
+   "Retaliation"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Graven Idol Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Merciless",
+   "Cutting Damage",
+   "Merciless",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Great Mace",
+  "type": "Two-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Precise",
+   "Renewal",
+   "Health Leech",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Greater Golden Twinflame Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Renewal",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Precise",
+   "All Cut Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Greater Thunderblast Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Brutal",
+   "Magic Shock Damage",
+   "Cutting Damage",
+   "Magic Shock Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Greatsword Of Embers",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Fire Damage",
+   "Retaliation",
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Greatsword Of Rivalry",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Ice Damage",
+   "Merciless",
+   "Cutting Damage",
+   "Merciless",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Greatsword Of The Motherflame",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Fire Damage",
+   "Retaliation",
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Greatsword Of The Old Order",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Grey Blades",
+  "type": "Daggers",
+  "perks": [
+   "Venomous Blades",
+   "Vicious",
+   "Piercing Damage",
+   "Health Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Guard Of The North Sword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Brutal",
+   "Magic Shock Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Guillotine",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Hailscourge",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Ice Damage",
+   "Piercing Damage",
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Hair Splitter",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Vicious",
+   "Precise",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Half-Light Halos",
+  "type": "Daggers",
+  "perks": [
+   "Vicious",
+   "Magic Shroud Damage",
+   "Precise",
+   "Magic Shroud Damage",
+   "Vicious"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Hammer Of The Piercing Gaze",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Shroud Damage",
+   "Renewal",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Health Leech"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Hatchet",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Brutal",
+   "Renewal",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Head Pounder",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Brutal",
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Helix",
+  "type": "Wand",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Mana Currents",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Hopeful Glimmer",
+  "type": "Staff",
+  "perks": [
+   "Health Leech",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Blazing"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Horn Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Horned Beast Bow",
+  "type": "Bow",
+  "perks": [
+   "Poison Damage",
+   "Vicious",
+   "Poison Damage",
+   "Reaping",
+   "Vicious"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Horned Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Retaliation",
+   "Precise",
+   "Retaliation",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Hunter's Bow",
+  "type": "Bow",
+  "perks": [
+   "Poison Damage",
+   "Vicious",
+   "Reaping",
+   "Health Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ice Beam Wand",
+  "type": "Wand",
+  "perks": [
+   "Brutal",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Precise",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ice-Coated Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Icefang Blade",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Icicle Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Precise",
+   "Magic Ice Damage",
+   "Piercing Damage",
+   "Magic Ice Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ignited Bow",
+  "type": "Bow",
+  "perks": [
+   "Precise",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Reaping",
+   "Brutal"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ignited Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Brutal",
+   "Merciless",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Infernal Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Mana Currents",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Iron Claw Club",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ironheart Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Renewal",
+   "Scrounging"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Jagged Obsidian Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Opportunistic",
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Ruthless"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Jezmina's Apotheosis",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Magic Fire Damage",
+   "Health Leech",
+   "Brutal"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lesser Golden Twinflame Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Sneaky",
+   "Vicious",
+   "Renewal",
+   "Sneaky",
+   "Vicious"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lightforged Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Merciless",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lightforged Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Piercing Damage",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lightning Shaman Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Currents",
+   "Magic Shock Damage",
+   "Precise",
+   "Thundery"
+  ],
+  "sources": [
+   "Vukah Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lorekeeper's Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Mana Leech",
+   "Precise",
+   "Magic Ice Damage",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lucent Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Vicious",
+   "Magic Ice Damage",
+   "Brutal",
+   "Magic Ice Damage",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lumenshade Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Magic Shroud Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Luminary Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Mana Currents",
+   "Glacial"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Luminous Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Brutal",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lunar Tides Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Precise",
+   "Magic Ice Damage",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Lupa's Scalper",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage",
+   "Vicious",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Mace of Denial",
+  "type": "One-handed Club",
+  "perks": [
+   "Merciless",
+   "Magic Ice Damage",
+   "Blunt Damage",
+   "Retaliation",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Mace of Wrath",
+  "type": "One-handed Club",
+  "perks": [
+   "Merciless",
+   "Magic Ice Damage",
+   "Magic Ice Damage",
+   "Retaliation",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Mace-like Club",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Merciless",
+   "Blunt Damage",
+   "Merciless",
+   "Merciless"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Magmatic Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Fire Damage",
+   "Precise",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Major Arcana",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Makeshift Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Merciless",
+   "Piercing Damage",
+   "Merciless",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Manathor's Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Mana Leech",
+   "Precise",
+   "Magic Ice Damage",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Mandible Crusher",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Massive Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Renewal",
+   "Blunt Damage",
+   "Brutal",
+   "Health Leech"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Masterful Mace",
+  "type": "Two-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage",
+   "Health Leech",
+   "Brutal"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Meat Chopper",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Merciless",
+   "Brutal"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Megalodon Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Ice Damage",
+   "Brutal",
+   "Merciless",
+   "Ophidian",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Metalstar Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Merciless",
+   "Piercing Damage",
+   "Blunt Damage",
+   "Merciless",
+   "Retaliation"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Minor Arcana",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Mana Leech",
+   "Cutting Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Mirage",
+  "type": "Staff",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Glacial"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Misfortune Mace",
+  "type": "Two-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Molten Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Magic Fire Damage",
+   "Precise",
+   "Merciless",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Moon Rock Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Precise",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Health Leech",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Morningdew Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Precise",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Mythic Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Precise",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "New Moon Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Brutal",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Retaliation",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Nightfall",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Merciless",
+   "Mana Leech",
+   "Piercing Damage",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Nightnebula",
+  "type": "Daggers",
+  "perks": [
+   "Magic Shroud Damage",
+   "Merciless",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Nightwind Bow",
+  "type": "Bow",
+  "perks": [
+   "Vicious",
+   "Magic Shroud Damage",
+   "Headseeker",
+   "Magic Shroud Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Noble Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Renewal",
+   "Cutting Damage",
+   "Retaliation",
+   "Health Leech",
+   "Retaliation"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Nocturnal Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Vicious",
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Nova",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Fire Damage",
+   "Merciless",
+   "Retaliation",
+   "Health Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Oath Breaker",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ony's Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Precise",
+   "Magic Fire Damage",
+   "Blazing"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Oracle's Everblue",
+  "type": "Staff",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Precise",
+   "Nebulous"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ornate Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Precise",
+   "Health Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ornate Wood Bow",
+  "type": "Bow",
+  "perks": [
+   "Poison Damage",
+   "Poison Damage",
+   "Reaping",
+   "Health Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Parade Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Retaliation",
+   "Piercing Damage",
+   "Retaliation",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Phoenix Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Fire Damage",
+   "Dragon's Strength",
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Pine Shortbow",
+  "type": "Bow",
+  "perks": [
+   "Renewal",
+   "Headseeker",
+   "Piercing Damage",
+   "Piercing Damage",
+   "Stamina Leech"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Polymath's Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Brutal",
+   "Magic Fire Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Princely Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Merciless",
+   "Cutting Damage",
+   "Merciless",
+   "Cutting Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Protector Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Brutal",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Retaliation",
+   "Merciless"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Proto Matter-Bender",
+  "type": "Wand",
+  "perks": [
+   "Blunt Damage",
+   "Precise",
+   "Blunt Damage",
+   "Precise",
+   "Blunt Damage"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Proud Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Merciless",
+   "Retaliation",
+   "Piercing Damage",
+   "Merciless",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Provisional Scythe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Piercing Damage",
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage",
+   "Cleansing"
+  ],
+  "sources": [
+   "Scavenger Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Pyreblade",
+  "type": "One-handed Sword",
+  "perks": [
+   "Piercing Damage",
+   "Magic Fire Damage",
+   "Retaliation",
+   "Magic Fire Damage",
+   "Cleansing"
+  ],
+  "sources": [
+   "Scavenger Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Pyreheart Blade",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Precise",
+   "Health Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rattlesnake Bow",
+  "type": "Bow",
+  "perks": [
+   "Reaping",
+   "Ruthless",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Opportunistic"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Reaper's Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Precise",
+   "Brutal",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Recent Drak Wand",
+  "type": "Wand",
+  "perks": [
+   "Mana Leech",
+   "Precise",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Ruthless"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Resin Torch",
+  "type": "One-handed",
+  "perks": [],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ritual Tempest Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage",
+   "Brutal",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Root Staff",
+  "type": "Staff",
+  "perks": [
+   "Mana Currents",
+   "Precise",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rotblood",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Shroud Damage",
+   "Renewal",
+   "Poison Damage",
+   "Brutal",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Ruffian's Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Health Leech",
+   "Precise",
+   "Health Leech"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rune Apprentice's Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Cutting Damage",
+   "Magic Shock Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rune Master's Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shock Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rusty Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Blunt Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rusty Short Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shroud Damage",
+   "Vicious",
+   "Magic Shroud Damage",
+   "Sneaky",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Rusty Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Blunt Damage",
+   "Vicious",
+   "Blunt Damage",
+   "Vicious",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sacrificial Vukah Dagger",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Health Leech",
+   "Venomous Blades",
+   "Poison Damage",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sacrilegious Steelsword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Blunt Damage",
+   "Precise",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sandstorm Swiftblades",
+  "type": "Daggers",
+  "perks": [
+   "Poison Damage",
+   "Venomous Blades",
+   "Poison Damage",
+   "Vicious",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Scavenger Miner Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Vicious",
+   "Piercing Damage",
+   "Vicious",
+   "Piercing Damage",
+   "Cleansing"
+  ],
+  "sources": [
+   "Scavenger Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Scholar's Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Renewal",
+   "Magic Fire Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Scorching Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Scrap Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Piercing Damage",
+   "Cleansing",
+   "Piercing Damage",
+   "Precise"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Scrappy Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Renewal",
+   "Precise",
+   "Renewal",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Scrappy Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shadowbane",
+  "type": "Bow",
+  "perks": [
+   "Magic Shroud Damage",
+   "Magic Shroud Damage",
+   "Reaping",
+   "Magic Shroud Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sharktooth Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Merciless",
+   "Ophidian",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shellbreaker Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Venomous Blades",
+   "Poison Damage",
+   "Opportunistic",
+   "Ruthless",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shepherd's Lightning",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Magic Shock Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shepherd's Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage",
+   "Mana Currents",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shivering Skeans",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Magic Ice Damage",
+   "Vicious",
+   "Precise",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shivs",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Merciless",
+   "Piercing Damage",
+   "Merciless",
+   "Renewal"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shocking Ice Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Magic Ice Damage",
+   "Magic Shock Damage",
+   "Renewal",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Short Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Piercing Damage",
+   "Stalking",
+   "Piercing Damage",
+   "Health Leech",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Vukah Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shroud Vessel's Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Shroud Damage",
+   "Precise",
+   "Cutting Damage",
+   "Precise",
+   "Magic Shroud Damage"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shroud Weaver",
+  "type": "Staff",
+  "perks": [
+   "Magic Shroud Damage",
+   "Brutal",
+   "Mana Currents",
+   "Magic Shroud Damage",
+   "Nebulous"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shroudbinder Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Brutal",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sickle Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Silver Haze",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage",
+   "Mana Leech",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Silver Storm",
+  "type": "Wand",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage",
+   "Brutal",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Silvernight Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Precise",
+   "Cutting Damage",
+   "Brutal",
+   "Health Leech",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Silvershot Bow",
+  "type": "Bow",
+  "perks": [
+   "Blunt Damage",
+   "Precise",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sinister Crescent Staff",
+  "type": "Staff",
+  "perks": [
+   "Blunt Damage",
+   "Precise",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Skull Splitter Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Shock Damage",
+   "Merciless",
+   "Cutting Damage",
+   "Merciless",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sleek Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Vicious",
+   "Vicious",
+   "Precise",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Snakespine Wand",
+  "type": "Wand",
+  "perks": [
+   "Blunt Damage",
+   "Mana Leech",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Snowflake Splicer",
+  "type": "Bow",
+  "perks": [
+   "Magic Ice Damage",
+   "Precise",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Solar Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Retaliation",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Soldier's Broadsword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shroud Damage",
+   "Cutting Damage",
+   "Magic Shroud Damage",
+   "Precise",
+   "Scrounging"
+  ],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Solstice Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Vicious",
+   "Precise",
+   "Piercing Damage",
+   "Precise",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Soothsayer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Blunt Damage",
+   "Health Leech",
+   "Blunt Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spearfisher Bow",
+  "type": "Bow",
+  "perks": [
+   "Poison Damage",
+   "Stalking",
+   "Poison Damage",
+   "Ophidian",
+   "Poison Damage"
+  ],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spiked Bow",
+  "type": "Bow",
+  "perks": [
+   "Precise",
+   "Piercing Damage",
+   "Piercing Damage",
+   "Reaping",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spiked Club",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spiked Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Cutting Damage",
+   "Retaliation",
+   "Precise",
+   "Retaliation",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spine Of Dalszul",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Retaliation",
+   "Cutting Damage",
+   "Mana Leech"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spine Splinter",
+  "type": "Two-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Merciless",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spinechill Axe",
+  "type": "Two-handed Axe",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Spiritual Cane",
+  "type": "Staff",
+  "perks": [
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff",
+  "type": "Staff",
+  "perks": [],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff of Guidance",
+  "type": "Staff",
+  "perks": [
+   "Magic Fire Damage",
+   "Precise",
+   "Magic Fire Damage",
+   "Brutal",
+   "Blazing"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff Of Reeds",
+  "type": "Staff",
+  "perks": [
+   "Necromancer",
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Nebulous"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff Of The Moor",
+  "type": "Staff",
+  "perks": [
+   "Necromancer",
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Nebulous"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff of the Ram",
+  "type": "Staff",
+  "perks": [
+   "Magic Ice Damage",
+   "Mana Currents",
+   "Magic Ice Damage",
+   "Precise",
+   "Thundery"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff Of The Serpent",
+  "type": "Staff",
+  "perks": [
+   "Poison Damage",
+   "Mana Currents",
+   "Poison Damage",
+   "Mana Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Staff of the Taurus",
+  "type": "Staff",
+  "perks": [
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Precise",
+   "Thundery"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Starborn Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Merciless",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Starry Seedrattle",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Merciless",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Steel Moon Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Brutal",
+   "Renewal",
+   "Precise",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Stellar Wand",
+  "type": "Wand",
+  "perks": [
+   "Precise",
+   "Magic Ice Damage",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Stonewrought Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Brutal",
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Stormbound Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Opportunistic",
+   "Mana Currents",
+   "Ruthless",
+   "Thundery"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Summit Greatsword",
+  "type": "Two-handed Greatsword",
+  "perks": [
+   "Magic Ice Damage",
+   "Vicious",
+   "Cutting Damage",
+   "Vicious",
+   "Magic Ice Damage"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sun Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Merciless",
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sun Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Magic Fire Damage",
+   "Piercing Damage",
+   "Magic Fire Damage",
+   "Stamina Leech",
+   "Health Leech"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sunbeam",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Merciless",
+   "Retaliation",
+   "Health Leech",
+   "Cutting Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sunset Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Retaliation",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sword of Radiance",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Retaliation",
+   "Precise",
+   "Retaliation"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Sword Of The Serpent",
+  "type": "One-handed Sword",
+  "perks": [
+   "Cutting Damage",
+   "Vicious",
+   "Poison Damage",
+   "Vicious",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Tainted Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Cutting Damage",
+   "Brutal",
+   "Cutting Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Talion's Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Shock Damage",
+   "Health Leech",
+   "Magic Shock Damage",
+   "Stamina Leech",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Tarred Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Brutal",
+   "Piercing Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Temple Keeper's Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Piercing Damage",
+   "Dragon's Strength",
+   "Precise",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "The Henchman",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Vicious",
+   "Magic Fire Damage",
+   "Blunt Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "The Hennihilator",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Blunt Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "The Needles",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Thunderbolt Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage",
+   "Precise",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Tomb Raider's Bow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Vicious",
+   "Dragon's Strength",
+   "Precise",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Torch",
+  "type": "One-handed",
+  "perks": [],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Torchlight Staff",
+  "type": "Staff",
+  "perks": [
+   "Magic Fire Damage",
+   "Brutal",
+   "Magic Fire Damage",
+   "Magic Fire Damage",
+   "Blazing"
+  ],
+  "sources": [
+   "Albaneve Summits",
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Totem Wand",
+  "type": "Wand",
+  "perks": [
+   "Renewal",
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Totemhead Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Brutal",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Totempole Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Brutal",
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Traitor's Bow",
+  "type": "Bow",
+  "perks": [
+   "Magic Ice Damage",
+   "Brutal",
+   "Mana Leech",
+   "Magic Ice Damage",
+   "Precise"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Tribal Hammer",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Brutal",
+   "Blunt Damage",
+   "Ruthless",
+   "Magic Shock Damage",
+   "Magic Shock Damage"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Twin Soul Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Health Leech",
+   "Blunt Damage",
+   "Merciless",
+   "Blunt Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Twisting Wand",
+  "type": "Wand",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Mana Currents",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Undergrowth Staff",
+  "type": "Staff",
+  "perks": [
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Brutal",
+   "Magic Fire Damage",
+   "Blazing"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Valor Heart Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Precise",
+   "Merciless",
+   "Piercing Damage",
+   "Merciless",
+   "Retaliation"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Vaporous Staff",
+  "type": "Staff",
+  "perks": [
+   "Poison Damage",
+   "Health Leech",
+   "Mana Leech",
+   "Precise",
+   "Stalking"
+  ],
+  "sources": [
+   "Vukah Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Veilrift Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Blunt Damage",
+   "Brutal",
+   "Blunt Damage",
+   "Sacred",
+   "All Blunt Damage"
+  ],
+  "sources": [
+   "Hollow Halls Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Venomkiss",
+  "type": "Daggers",
+  "perks": [
+   "Poison Damage",
+   "Venomous Blades",
+   "Poison Damage",
+   "Sneaky",
+   "Sneaky"
+  ],
+  "sources": [
+   "Kindlewastes",
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Vesztah's Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Health Leech",
+   "Magic Shock Damage",
+   "Blunt Damage",
+   "Magic Shock Damage",
+   "Health Leech"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Violet Storm",
+  "type": "Staff",
+  "perks": [
+   "Magic Shock Damage",
+   "Opportunistic",
+   "Magic Shock Damage",
+   "Ruthless",
+   "Thundery"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Fishing",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Voidcaller",
+  "type": "Wand",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Precise",
+   "Magic Shroud Damage"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wailing Blade",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Fire Damage",
+   "Cutting Damage",
+   "Magic Fire Damage",
+   "Renewal",
+   "Magic Fire Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wand",
+  "type": "Wand",
+  "perks": [],
+  "sources": [
+   "Craftable"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wand Of Bloodflow",
+  "type": "Wand",
+  "perks": [
+   "Renewal",
+   "Magic Fire Damage",
+   "Mana Leech",
+   "Magic Fire Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Veilwater Basin",
+   "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wax Torch",
+  "type": "One-handed",
+  "perks": [],
+  "sources": [],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "White Wolf Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Magic Shroud Damage",
+   "Mana Leech",
+   "Magic Shroud Damage",
+   "Health Leech",
+   "Precise"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wildheart Seekers",
+  "type": "Daggers",
+  "perks": [
+   "Venomous Blades",
+   "Poison Damage",
+   "Merciless",
+   "Poison Damage",
+   "Merciless"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wildwood Shortbow",
+  "type": "Bow",
+  "perks": [
+   "Renewal",
+   "Headseeker",
+   "Piercing Damage",
+   "Piercing Damage",
+   "Stamina Leech"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Winged Shadow",
+  "type": "Bow",
+  "perks": [
+   "Magic Shroud Damage",
+   "Precise",
+   "Headseeker",
+   "Magic Shroud Damage",
+   "Dragon's Strength"
+  ],
+  "sources": [
+   "Shroud Lair Loot"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wolf Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Piercing Damage",
+   "Vicious",
+   "Precise",
+   "Piercing Damage",
+   "Vicious"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wolf Pack Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Cutting Damage",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wolf's Claw",
+  "type": "One-handed Axe",
+  "perks": [
+   "Cutting Damage",
+   "Precise",
+   "Cutting Damage",
+   "Brutal",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wolf's Hydra",
+  "type": "One-handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Merciless",
+   "Blunt Damage",
+   "Merciless",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wolf's Maw",
+  "type": "One-handed Sword",
+  "perks": [
+   "Blunt Damage",
+   "Piercing Damage",
+   "Merciless",
+   "Precise",
+   "Brutal"
+  ],
+  "sources": [
+   "Revelwood",
+   "Nomad Highlands",
+   "Kindlewastes"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wolf's Snarl Longbow",
+  "type": "Bow",
+  "perks": [
+   "Piercing Damage",
+   "Precise",
+   "Piercing Damage",
+   "Brutal",
+   "Piercing Damage"
+  ],
+  "sources": [
+   "Springlands",
+   "Revelwood",
+   "Nomad Highlands",
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Wooden Tooth",
+  "type": "Two-handed Hammer",
+  "perks": [
+   "Blunt Damage",
+   "Blunt Damage",
+   "Health Leech",
+   "Renewal",
+   "Precise"
+  ],
+  "sources": [
+   "Nomad Highlands",
+   "Kindlewastes",
+   "Albaneve Summits"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ }
+]
