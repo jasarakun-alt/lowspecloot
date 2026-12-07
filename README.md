@@ -1,5 +1,7 @@
 # LowSpecLoot – igričarska stran z oglasi
 
+**Živa stran:** https://jasarakun-alt.github.io/lowspecloot/ (GitHub Pages, samodejno osveževanje vsake 3 ure)
+
 Angleška stran: sledilnik brezplačnih iger + PC orodja + vodiči. Ideja, raziskava in načrt: **docs/IDEJA-IN-NACRT.md**.
 
 ## Ogled na svojem računalniku
@@ -38,6 +40,12 @@ Kopiraj obstoječi `.md` v `content/posts/`, spremeni glavo (title, description,
 
 ## Objava
 
-Najlažje Cloudflare Pages (brezplačno). Datoteka `.github/workflows/deploy.yml` stran samodejno osveži vsake 3 ure. Lahko tudi Hostinger – naloži vsebino mape `dist/`.
+Stran je na GitHub Pages: vsaka sprememba, ki jo pošlješ na GitHub (`git push`), se objavi v ~1 minuti. Seznam brezplačnih iger se osveži sam vsake 3 ure.
 
-Brez zunanjih knjižnic – potreben je samo Node.js 18+.
+**Ko kupiš domeno:** v `site.json` spremeni `url` na novo domeno in `base` na `""`, v nastavitvah repozitorija (Settings → Pages) vpiši domeno, pri ponudniku domene pa dodaj DNS zapis, ki ga GitHub pokaže.
+
+**Discord obvestila (neobvezno):** v Discord kanalu ustvari webhook (Nastavitve kanala → Integracije → Webhooki) in ga dodaj v GitHub kot skrivnost `DISCORD_WEBHOOK_URL` (Settings → Secrets and variables → Actions).
+
+**Nov članek na spletu:** dodaj `.md` v `content/posts/`, nato `git add -A && git commit -m "nov članek" && git push`.
+
+Brez zunanjih knjižnic – potreben je samo Node.js 18+. Slika za deljenje: `python3 scripts/make-og.py`.

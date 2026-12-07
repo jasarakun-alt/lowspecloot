@@ -1,6 +1,8 @@
 # LowSpecLoot – ideja, raziskava in načrt
 
-*Pripravljeno 7. 12. 2026. „LowSpecLoot" je delovno ime – pred nakupom domene preveri, ali je ime (in .com/.gg) prosto.*
+*Pripravljeno 7. 12. 2026. Ime LowSpecLoot (LootRadar je bil zaseden). lowspecloot.com je bila 7. 12. prosta – še ni kupljena.*
+
+**Stanje 7. 12. 2026:** stran živa na https://jasarakun-alt.github.io/lowspecloot/ · 15 člankov · sledilnik brezplačnih iger (EN + SL) · PC tier · Discord obvestila pripravljena (manjka webhook) · AdSense še ne (pogoj: lastna domena).
 
 ## 1. Ideja v enem stavku
 
