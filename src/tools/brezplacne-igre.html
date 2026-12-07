@@ -1,0 +1,46 @@
+<!--META{"lang":"sl","title":"Brezplačne igre ta teden (Epic, Steam, GOG …)","description":"Vse igre, ki jih lahko ta trenutek prevzameš in obdržiš zastonj – Epic Games Store, Steam, GOG, itch.io in drugi. Seznam se osveži večkrat na dan."}-->
+<div class="tool-bar" id="filters"></div>
+<p class="note" id="updated">Nalagam …</p>
+<h2 class="sec">Zastonj zdaj</h2>
+<div class="fg-list" id="active"></div>
+<div id="up-wrap" hidden><h2 class="sec" style="margin-top:36px">Naslednje na Epicu</h2><div class="fg-list" id="upcoming"></div></div>
+<p class="note" style="margin-top:28px">Podatki: Epic Games Store in <a href="https://www.gamerpower.com" rel="noopener" target="_blank">GamerPower</a>. Pred prevzemom preveri stran trgovine – ponudba se lahko konča prej. Nekaterih regionalnih ponudb morda ne zajamemo.</p>
+<script>
+(async () => {
+  const NAMES = { all: 'Vse', epic: 'Epic', steam: 'Steam', gog: 'GOG', prime: 'Prime Gaming', itch: 'itch.io', ubisoft: 'Ubisoft', indiegala: 'IndieGala', mobile: 'Mobilno', vr: 'VR', battlenet: 'Battle.net', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', other: 'Drugo' };
+  const $ = id => document.getElementById(id);
+  let data;
+  try { data = await (await fetch('/data/free-games.json', { cache: 'no-cache' })).json(); }
+  catch (e) { $('updated').textContent = 'Seznama ni bilo mogoče naložiti. Poskusi čez minuto.'; return; }
+  const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const left = end => {
+    if (!end) return 'Brez roka';
+    const ms = new Date(end) - Date.now(); if (ms <= 0) return 'Končano';
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24;
+    return d ? `še ${d} d ${h} h` : `še ${h} h`;
+  };
+  const starts = s => `Zastonj od ${new Date(s).toLocaleDateString('sl-SI', { weekday: 'short', day: 'numeric', month: 'short' })}`;
+  const card = g => `<article class="fg ${g.status}">
+    ${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
+    <div class="fg-b"><div class="row"><span class="plat">${esc(NAMES[g.platform] || g.platform)}</span>${g.worth ? `<s>${esc(g.worth)}</s>` : ''}</div>
+    <h3>${esc(g.title)}</h3>
+    <div class="row"><span class="timer">${g.status === 'upcoming' ? starts(g.start) : left(g.end)}</span></div>
+    ${g.status === 'active' ? `<a class="btn" href="${esc(g.url)}" target="_blank" rel="noopener nofollow sponsored">Prevzemi zastonj →</a>` : ''}
+    </div></article>`;
+  const games = data.games.filter(g => g.status === 'upcoming' || !g.end || new Date(g.end) > Date.now());
+  const plats = ['all', ...new Set(games.filter(g => g.status === 'active').map(g => g.platform))];
+  let cur = new URLSearchParams(location.search).get('platform') || 'all';
+  const render = () => {
+    $('filters').innerHTML = plats.map(p => `<button class="chip ${p === cur ? 'on' : ''}" data-p="${p}">${NAMES[p] || p} (${p === 'all' ? games.filter(g => g.status === 'active').length : games.filter(g => g.status === 'active' && g.platform === p).length})</button>`).join('');
+    const act = games.filter(g => g.status === 'active' && (cur === 'all' || g.platform === cur));
+    $('active').innerHTML = act.map(card).join('') || '<p>Na tej platformi trenutno ni brezplačnih iger.</p>';
+    const up = games.filter(g => g.status === 'upcoming');
+    $('up-wrap').hidden = !up.length; $('upcoming').innerHTML = up.map(card).join('');
+  };
+  $('filters').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (!b) return; cur = b.dataset.p; history.replaceState(null, '', cur === 'all' ? location.pathname : `?platform=${cur}`); render(); });
+  $('updated').textContent = `Zadnje preverjanje: ${new Date(data.updated).toLocaleString('sl-SI', { dateStyle: 'medium', timeStyle: 'short' })}`;
+  render();
+})();
+</script>
+
+<div class="prose" style="margin-top:28px"><h2>Kako prevzamem igro?</h2><p>Klikni gumb, prijavi se v trgovino (Epic, Steam, GOG …) in izberi <strong>Pridobi / Get</strong>. Igra ostane v tvoji knjižnici za vedno, tudi ko akcija poteče. Epic nove igre doda vsak četrtek ob 17.00 (po slovenskem času), decembra pa vsak dan.</p><p>Več v angleščini: <a href="/how-to-get-free-pc-games-every-week/">celoten vodnik za brezplačne igre</a>.</p></div>

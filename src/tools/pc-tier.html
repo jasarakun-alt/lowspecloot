@@ -1,0 +1,53 @@
+<!--META{"title":"PC tier checker: what settings can your PC handle?","description":"Pick your graphics card, CPU and RAM and get a quick tier rating plus the settings and resolution to start with in new games. A rough guide, not a benchmark."}-->
+<form class="form" id="f" onsubmit="return false">
+  <label>Graphics card (GPU)<select id="gpu"></select></label>
+  <label>Processor (CPU)<select id="cpu"></select></label>
+  <label>RAM<select id="ram"><option value="0">8 GB or less</option><option value="1" selected>16 GB</option><option value="2">32 GB or more</option></select></label>
+</form>
+<div class="result" id="res" hidden></div>
+<p class="note">This is a rough grouping by GPU generation and class, to give you a starting point. Real performance depends on the game, drivers, cooling and resolution. Always check the official system requirements on the store page.</p>
+<script>
+(() => {
+  // tier: 0 = entry/very low, 1 = low, 2 = mid, 3 = high, 4 = enthusiast
+  const GPU = {
+    'Integrated graphics (Intel UHD / Iris Xe)': 0, 'AMD Radeon 680M / 780M (integrated)': 1,
+    'NVIDIA GTX 960 / 970 / 1050 / 1050 Ti': 0, 'NVIDIA GTX 1060 / 1650 / 1650 Super': 1, 'NVIDIA GTX 1070 / 1660 / 1660 Super / 1660 Ti': 1,
+    'NVIDIA GTX 1080 / 1080 Ti': 2, 'NVIDIA RTX 2060 / 3050': 2, 'NVIDIA RTX 2070 / 2080 / 3060': 2, 'NVIDIA RTX 3060 Ti / 3070 / 4060': 3,
+    'NVIDIA RTX 3080 / 4060 Ti / 4070 / 5060 / 5060 Ti': 3, 'NVIDIA RTX 3090 / 4070 Super / 4070 Ti / 5070': 3, 'NVIDIA RTX 4080 / 4090 / 5070 Ti / 5080 / 5090': 4,
+    'AMD RX 470 / 480 / 570 / 580 / 590': 1, 'AMD RX 5500 XT / 6500 XT': 1, 'AMD RX 5600 XT / 5700 / 5700 XT / 6600': 2, 'AMD RX 6600 XT / 6650 XT / 7600': 2,
+    'AMD RX 6700 XT / 6750 XT / 7700 XT': 3, 'AMD RX 6800 / 6800 XT / 7800 XT / 9060 XT': 3, 'AMD RX 6900 XT / 7900 GRE / 9070': 3, 'AMD RX 7900 XT / 7900 XTX / 9070 XT': 4,
+    'Intel Arc A380': 0, 'Intel Arc A750 / A770 / B570 / B580': 2
+  };
+  const CPU = {
+    'Older 4-core (Intel i5 4th–7th gen, AMD FX, Ryzen 1000)': 0, 'Intel i5 8th–10th gen / Ryzen 5 2600–3600': 1,
+    'Intel i5 11th–12th gen / Ryzen 5 5600': 2, 'Intel i5 13th–14th gen, Core Ultra 5 / Ryzen 5 7600 / 9600': 3,
+    'Intel i7/i9 12th gen or newer, Core Ultra 7/9 / Ryzen 7 5800X3D, 7800X3D, 9800X3D, Ryzen 9': 4
+  };
+  const TIERS = [
+    { name: 'Entry', color: '#ff5d8f', res: '720p–900p', preset: 'Low', up: 'FSR/XeSS "Performance", 30 fps cap', tip: 'Older and indie games will run well. For new AAA games, check the minimum requirements first: many will not run or will be unplayable.' },
+    { name: 'Low', color: '#ffb35d', res: '1080p', preset: 'Low–Medium', up: 'FSR/XeSS/DLSS "Quality" or "Balanced"', tip: 'Most games from before 2023 run fine at 1080p medium. In new releases, turn down shadows, volumetric fog and crowds first – they cost the most.' },
+    { name: 'Mid', color: '#ffd166', res: '1080p (1440p in lighter games)', preset: 'Medium–High', up: 'DLSS/FSR "Quality"', tip: 'The sweet spot. Keep textures high if your card has 8 GB+ VRAM, and skip ray tracing in heavy games.' },
+    { name: 'High', color: '#7cf29a', res: '1440p', preset: 'High', up: 'DLSS/FSR "Quality", frame generation optional', tip: 'You can try light ray tracing. If fps dips, lower ray-traced reflections before anything else.' },
+    { name: 'Enthusiast', color: '#5dd3ff', res: '1440p high refresh or 4K', preset: 'Ultra', up: 'DLSS/FSR "Quality" at 4K, frame generation for high refresh', tip: 'Max it out. At 4K, upscaling still gives you a big fps boost for little visual cost.' }
+  ];
+  const fill = (el, obj, pick) => { el.innerHTML = Object.keys(obj).map(k => `<option ${k === pick ? 'selected' : ''}>${k}</option>`).join(''); };
+  const g = document.getElementById('gpu'), c = document.getElementById('cpu'), r = document.getElementById('ram'), out = document.getElementById('res');
+  fill(g, GPU, 'NVIDIA GTX 1060 / 1650 / 1650 Super'); fill(c, CPU, 'Intel i5 8th–10th gen / Ryzen 5 2600–3600');
+  const calc = () => {
+    const gt = GPU[g.value], ct = CPU[c.value], rt = +r.value;
+    let t = gt;                      // GPU vodi
+    if (ct < gt - 1) t = ct + 1;     // šibek CPU omeji
+    if (rt === 0 && t > 1) t -= 1;   // 8 GB RAM omeji
+    const T = TIERS[t];
+    const warn = [];
+    if (ct < gt - 1) warn.push('Your CPU is likely to hold your GPU back, especially in big open-world games.');
+    if (rt === 0) warn.push('8 GB of RAM is below the minimum for most new games. 16 GB is the cheapest upgrade with the biggest effect.');
+    out.hidden = false;
+    out.style.borderColor = T.color;
+    out.innerHTML = `<span class="pill" style="color:${T.color}">Your PC tier</span><h2 style="color:${T.color}">${T.name}</h2>
+      <table><tr><th>Start at</th><td>${T.res}</td></tr><tr><th>Preset</th><td>${T.preset}</td></tr><tr><th>Upscaling</th><td>${T.up}</td></tr></table>
+      <p>${T.tip}</p>${warn.map(w => `<p>⚠️ ${w}</p>`).join('')}`;
+  };
+  [g, c, r].forEach(el => el.addEventListener('change', calc)); calc();
+})();
+</script>

@@ -1,0 +1,44 @@
+<!--META{"title":"Free games this week (Epic, Steam, GOG, Prime)","description":"Every game you can claim and keep for free right now, on Epic Games Store, Steam, GOG, Prime Gaming, itch.io and more. Updated several times a day."}-->
+<div class="tool-bar" id="filters"></div>
+<p class="note" id="updated">Loading…</p>
+<h2 class="sec">Free right now</h2>
+<div class="fg-list" id="active"></div>
+<div id="up-wrap" hidden><h2 class="sec" style="margin-top:36px">Coming next on Epic</h2><div class="fg-list" id="upcoming"></div></div>
+<p class="note" style="margin-top:28px">Data: Epic Games Store and <a href="https://www.gamerpower.com" rel="noopener" target="_blank">GamerPower</a>. Always check the store page before claiming: offers can end early. We may not catch every regional offer.</p>
+<script>
+(async () => {
+  const NAMES = { all: 'All', epic: 'Epic', steam: 'Steam', gog: 'GOG', prime: 'Prime Gaming', itch: 'itch.io', ubisoft: 'Ubisoft', indiegala: 'IndieGala', mobile: 'Mobile', vr: 'VR', battlenet: 'Battle.net', ea: 'EA', xbox: 'Xbox', playstation: 'PlayStation', other: 'Other' };
+  const $ = id => document.getElementById(id);
+  let data;
+  try { data = await (await fetch('/data/free-games.json', { cache: 'no-cache' })).json(); }
+  catch (e) { $('updated').textContent = 'Could not load the list. Try again in a minute.'; return; }
+  const esc = s => String(s || '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+  const left = end => {
+    if (!end) return 'No end date';
+    const ms = new Date(end) - Date.now(); if (ms <= 0) return 'Ended';
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24;
+    return d ? `${d}d ${h}h left` : `${h}h left`;
+  };
+  const starts = s => `Free from ${new Date(s).toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' })}`;
+  const card = g => `<article class="fg ${g.status}">
+    ${g.image ? `<img src="${esc(g.image)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}
+    <div class="fg-b"><div class="row"><span class="plat">${esc(NAMES[g.platform] || g.platform)}</span>${g.worth ? `<s>${esc(g.worth)}</s>` : ''}</div>
+    <h3>${esc(g.title)}</h3>
+    <div class="row"><span class="timer">${g.status === 'upcoming' ? starts(g.start) : left(g.end)}</span></div>
+    ${g.status === 'active' ? `<a class="btn" href="${esc(g.url)}" target="_blank" rel="noopener nofollow sponsored">Claim it free →</a>` : ''}
+    </div></article>`;
+  const games = data.games.filter(g => g.status === 'upcoming' || !g.end || new Date(g.end) > Date.now());
+  const plats = ['all', ...new Set(games.filter(g => g.status === 'active').map(g => g.platform))];
+  let cur = new URLSearchParams(location.search).get('platform') || 'all';
+  const render = () => {
+    $('filters').innerHTML = plats.map(p => `<button class="chip ${p === cur ? 'on' : ''}" data-p="${p}">${NAMES[p] || p} (${p === 'all' ? games.filter(g => g.status === 'active').length : games.filter(g => g.status === 'active' && g.platform === p).length})</button>`).join('');
+    const act = games.filter(g => g.status === 'active' && (cur === 'all' || g.platform === cur));
+    $('active').innerHTML = act.map(card).join('') || '<p>Nothing free on this platform right now.</p>';
+    const up = games.filter(g => g.status === 'upcoming');
+    $('up-wrap').hidden = !up.length; $('upcoming').innerHTML = up.map(card).join('');
+  };
+  $('filters').addEventListener('click', e => { const b = e.target.closest('[data-p]'); if (!b) return; cur = b.dataset.p; history.replaceState(null, '', cur === 'all' ? location.pathname : `?platform=${cur}`); render(); });
+  $('updated').textContent = `Last checked: ${new Date(data.updated).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' })}`;
+  render();
+})();
+</script>

@@ -1,0 +1,27 @@
+# Samodejno: vsake 3 ure osveži brezplačne igre, pošlje Discord obvestilo (če je nastavljeno) in objavi stran na GitHub Pages.
+name: Build & deploy
+on:
+  push: { branches: [main] }
+  schedule: [{ cron: '15 */3 * * *' }]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency: { group: pages, cancel-in-progress: true }
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: '${{ steps.d.outputs.page_url }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/fetch-free-games.js
+      - run: node scripts/notify-discord.js
+        env: { DISCORD_WEBHOOK_URL: '${{ secrets.DISCORD_WEBHOOK_URL }}' }
+      - run: node build.js
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: dist }
+      - id: d
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,181 @@
+{
+ "updated": "2026-12-07T00:07:14.754Z",
+ "games": [
+  {
+   "title": "Strange Antiquities",
+   "platform": "epic",
+   "source": "Epic Games Store",
+   "url": "https://store.epicgames.com/en-US/p/strange-antiquities-e37660",
+   "image": "https://cdn1.epicgames.com/spt-assets/d0e3b7c3690c485ca7a435d298262ab2/strange-antiquities-1kl5s.png",
+   "worth": "$17.99",
+   "start": "2026-12-03T16:00:00.000Z",
+   "end": "2026-12-10T16:00:00.000Z",
+   "status": "active"
+  },
+  {
+   "title": "Mystery Game 1 - Holiday Sale 2026",
+   "platform": "epic",
+   "source": "Epic Games Store",
+   "url": "https://store.epicgames.com/en-US/p/[]",
+   "image": "https://cdn1.epicgames.com/offer/d5241c76f178492ea1540fce45616757/free-games-teaser-2560x1440_2560x1440-22f2e717cf57489bb6d4ec544532dcf5",
+   "worth": "0",
+   "start": "2026-12-10T16:00:00.000Z",
+   "end": "2026-12-17T16:00:00.000Z",
+   "status": "upcoming"
+  },
+  {
+   "title": "Die Young",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/die-young",
+   "image": "https://www.gamerpower.com/offers/1b/61aa6ac241369.jpg",
+   "worth": "$19.99",
+   "start": "2026-12-03T13:09:24.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Hidden around the World",
+   "platform": "mobile",
+   "source": "Android, iOS",
+   "url": "https://www.gamerpower.com/open/hidden-around-the-world-mobile-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b119473de1d9.jpg",
+   "worth": "$2.99",
+   "start": "2026-12-03T11:10:27.000Z",
+   "end": "2026-12-10T23:59:00.000Z",
+   "status": "active"
+  },
+  {
+   "title": "Rulebound",
+   "platform": "itch",
+   "source": "PC, Itch.io",
+   "url": "https://www.gamerpower.com/open/rulebound-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6b0a0de4276dc.jpg",
+   "worth": "$6.99",
+   "start": "2026-11-27T18:10:28.000Z",
+   "end": "2026-12-31T23:59:00.000Z",
+   "status": "active"
+  },
+  {
+   "title": "Mysterious House",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/mysterious-house-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68fcca241e9d0.jpg",
+   "worth": "$0.99",
+   "start": "2026-11-27T08:53:52.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "My Darkest Witch",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/my-darkest-witch-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69061997da81d.jpg",
+   "worth": "$4.99",
+   "start": "2026-10-30T13:33:46.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "ANCIENT EVIL",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/ancient-evil-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69024dade7c16.jpg",
+   "worth": "$4.99",
+   "start": "2026-10-26T11:04:23.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Last Room",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/last-room-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68f91bd81c328.jpg",
+   "worth": "$29.99",
+   "start": "2026-10-19T11:58:10.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Best Plumber",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/best-plumber-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68f40b259de93.jpg",
+   "worth": "$29.99",
+   "start": "2026-09-25T13:41:01.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Battle Ram",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/battle-ram-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68efabd65f913.jpg",
+   "worth": "$29.99",
+   "start": "2026-09-02T09:51:31.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Leaper",
+   "platform": "indiegala",
+   "source": "PC, DRM-Free",
+   "url": "https://www.gamerpower.com/open/leaper-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/68e6513c31514.jpg",
+   "worth": "$4.99",
+   "start": "2026-08-26T07:55:48.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Dwarven Realms (Steam) Key",
+   "platform": "other",
+   "source": "PC, Steam",
+   "url": "https://www.gamerpower.com/open/dwarven-realms-steam-key-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/6a59119a8eb8d.jpg",
+   "worth": "$9.99",
+   "start": "2026-07-16T13:15:06.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "GigaBash",
+   "platform": "other",
+   "source": "PC",
+   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/69567c4ee0fa3.jpg",
+   "worth": "$24.99",
+   "start": "2026-01-01T08:53:18.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Sharknado VR",
+   "platform": "vr",
+   "source": "VR",
+   "url": "https://www.gamerpower.com/open/sharknado-vr-rift-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/689aece93310e.jpg",
+   "worth": "$1.99",
+   "start": "2025-08-12T03:27:37.000Z",
+   "end": null,
+   "status": "active"
+  },
+  {
+   "title": "Dual Chroma: Academy Carols",
+   "platform": "itch",
+   "source": "PC, Itch.io, DRM-Free",
+   "url": "https://www.gamerpower.com/open/dual-chroma-academy-carols-itch-io-giveaway",
+   "image": "https://www.gamerpower.com/offers/1b/63c6f67bb9c8b.jpg",
+   "worth": "$2.00",
+   "start": "2023-01-17T20:26:51.000Z",
+   "end": null,
+   "status": "active"
+  }
+ ]
+}

@@ -1,0 +1,89 @@
+{
+  "name": "LowSpecLoot",
+  "tagline": "Free games and honest PC tips for normal PCs",
+  "description": "LowSpecLoot tracks every free game on Epic, Steam, GOG and more, and tells you how to run new releases on the PC you actually have.",
+  "heroTitle": "Never miss a free game again.",
+  "heroText": "A live tracker for this week's free games, honest low-spec PC tips and straight answers about the big releases — GTA VI, Fable, Metro 2039 and more.",
+  "heroLinks": [
+    {
+      "label": "Free games this week",
+      "url": "/free-games/"
+    },
+    {
+      "label": "Check your PC tier",
+      "url": "/pc-tier/"
+    }
+  ],
+  "url": "https://jasarakun-alt.github.io/lowspecloot",
+  "lang": "en",
+  "author": "LowSpecLoot team",
+  "logoSvg": "<svg width=\"28\" height=\"28\" viewBox=\"0 0 32 32\" aria-hidden=\"true\"><rect x=\"4\" y=\"12\" width=\"24\" height=\"15\" rx=\"3\" fill=\"#1d2450\" stroke=\"#7cf29a\" stroke-width=\"2.2\"/><path d=\"M4 15c0-5 5-9 12-9s12 4 12 9\" fill=\"none\" stroke=\"#7cf29a\" stroke-width=\"2.2\"/><rect x=\"13\" y=\"14\" width=\"6\" height=\"7\" rx=\"1.5\" fill=\"#ffd166\"/><path d=\"M8 24h4M20 24h4\" stroke=\"#ffd166\" stroke-width=\"2\" stroke-linecap=\"round\" opacity=\".7\"/></svg>",
+  "nav": [
+    {
+      "label": "Free games",
+      "url": "/free-games/"
+    },
+    {
+      "label": "PC tier",
+      "url": "/pc-tier/"
+    },
+    {
+      "label": "Guides",
+      "url": "/category/guides/"
+    },
+    {
+      "label": "PC performance",
+      "url": "/category/pc-performance/"
+    },
+    {
+      "label": "News",
+      "url": "/category/news/"
+    }
+  ],
+  "footer": [
+    {
+      "label": "About",
+      "url": "/about/"
+    },
+    {
+      "label": "Privacy & cookies",
+      "url": "/privacy/"
+    },
+    {
+      "label": "Contact",
+      "url": "/contact/"
+    },
+    {
+      "label": "🇸🇮 Brezplačne igre",
+      "url": "/brezplacne-igre/"
+    }
+  ],
+  "categories": {
+    "free-games": "Free games",
+    "guides": "Guides",
+    "pc-performance": "PC performance",
+    "news": "News"
+  },
+  "tools": [
+    {
+      "label": "🎁 Free games this week",
+      "url": "/free-games/"
+    },
+    {
+      "label": "🖥️ PC tier checker",
+      "url": "/pc-tier/"
+    }
+  ],
+  "ads": {
+    "adsenseClient": "",
+    "showPlaceholders": true,
+    "slots": {
+      "header": "",
+      "in-article": "",
+      "after-article": "",
+      "sidebar": ""
+    }
+  },
+  "analytics": "",
+  "base": "/lowspecloot"
+}
