@@ -1,5 +1,6 @@
 {
  "news": [
+  "674013973523202364",
   "677391039676285467",
   "677390404958552117",
   "677389771217044116",
@@ -8,75 +9,74 @@
   "670629296167978388",
   "698775523599320162",
   "695397189431592456",
-  "695396555568448503",
-  "695395286786244641"
+  "695396555568448503"
  ],
  "revisions": {
   "Breeding": {
-   "revid": 48139,
-   "timestamp": "2026-12-07T23:48:45.942Z",
+   "revid": 48155,
+   "timestamp": "2026-12-15T00:51:56.134Z",
    "comment": ""
   },
   "Passive Skills": {
    "revid": 45137,
-   "timestamp": "2026-12-07T23:48:46.625Z",
+   "timestamp": "2026-12-15T00:51:56.830Z",
    "comment": ""
   },
   "Cakes": {
    "revid": 44417,
-   "timestamp": "2026-12-07T23:48:47.327Z",
+   "timestamp": "2026-12-15T00:51:57.530Z",
    "comment": ""
   },
   "Pal Surgery Table": {
    "revid": 39110,
-   "timestamp": "2026-12-07T23:48:48.032Z",
+   "timestamp": "2026-12-15T00:51:58.236Z",
    "comment": ""
   },
   "Artisan": {
    "revid": 45687,
-   "timestamp": "2026-12-07T23:48:48.733Z",
+   "timestamp": "2026-12-15T00:51:58.925Z",
    "comment": ""
   },
   "Serious": {
    "revid": 45698,
-   "timestamp": "2026-12-07T23:48:49.425Z",
+   "timestamp": "2026-12-15T00:51:59.628Z",
    "comment": ""
   },
   "Legend": {
    "revid": 45841,
-   "timestamp": "2026-12-07T23:48:50.125Z",
+   "timestamp": "2026-12-15T00:52:00.329Z",
    "comment": ""
   },
   "Musclehead": {
    "revid": 45697,
-   "timestamp": "2026-12-07T23:48:50.823Z",
+   "timestamp": "2026-12-15T00:52:01.025Z",
    "comment": ""
   },
   "Remarkable Craftsmanship": {
    "revid": 45734,
-   "timestamp": "2026-12-07T23:48:51.524Z",
+   "timestamp": "2026-12-15T00:52:01.723Z",
    "comment": ""
   },
   "Serenity": {
    "revid": 45685,
-   "timestamp": "2026-12-07T23:48:52.222Z",
+   "timestamp": "2026-12-15T00:52:02.423Z",
    "comment": ""
   },
   "Philanthropist": {
    "revid": 45849,
-   "timestamp": "2026-12-07T23:48:52.920Z",
+   "timestamp": "2026-12-15T00:52:03.122Z",
    "comment": ""
   },
   "Insomnia": {
    "revid": 45703,
-   "timestamp": "2026-12-07T23:48:53.627Z",
+   "timestamp": "2026-12-15T00:52:03.821Z",
    "comment": ""
   },
   "Pal Eggs": {
    "revid": 46975,
-   "timestamp": "2026-12-07T23:48:54.338Z",
+   "timestamp": "2026-12-15T00:52:04.527Z",
    "comment": ""
   }
  },
- "lastRun": "2026-12-07T23:48:54.338Z"
+ "lastRun": "2026-12-15T00:52:04.527Z"
 }

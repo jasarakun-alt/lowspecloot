@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-15",
  "games": {
   "baldurs-gate-3": {
    "dataChanges": 0,
@@ -8,28 +8,30 @@
    "errors": []
   },
   "enshrouded": {
-   "dataChanges": 0,
-   "news": 0,
-   "wikiChanges": 0,
+   "dataChanges": 2,
+   "news": 1,
+   "wikiChanges": 1,
    "errors": []
   },
   "fields-of-mistria": {
-   "dataChanges": 0,
+   "dataChanges": 1,
    "news": 0,
-   "wikiChanges": 0,
+   "wikiChanges": 1,
    "errors": []
   },
   "monster-hunter-wilds": {
    "dataChanges": 0,
-   "news": 0,
+   "news": 1,
    "wikiChanges": 0,
    "errors": []
   },
   "palworld": {
    "dataChanges": 0,
-   "news": 0,
-   "wikiChanges": 0,
-   "errors": []
+   "news": 1,
+   "wikiChanges": 1,
+   "errors": [
+    "podatki: Pal Jolthog Cryst: infobox ni najden"
+   ]
   },
   "rimworld": {
    "dataChanges": 0,
@@ -49,17 +51,129 @@
   },
   "subnautica-2": {
    "dataChanges": 0,
-   "news": 0,
+   "news": 1,
    "wikiChanges": 0,
    "errors": []
   },
   "valheim": {
-   "dataChanges": 0,
+   "dataChanges": 2,
    "news": 0,
-   "wikiChanges": 0,
+   "wikiChanges": 2,
    "errors": []
   }
  },
- "guidesToReview": [],
- "changed": false
+ "guidesToReview": [
+  {
+   "game": "enshrouded",
+   "file": "enshrouded-crafting-stations-explained.md",
+   "why": [
+    "podatki recipes.json so se spremenili",
+    "nova posodobitev igre",
+    "wiki stran „Crafting\" spremenjena"
+   ]
+  },
+  {
+   "game": "enshrouded",
+   "file": "enshrouded-flame-altar-base-guide.md",
+   "why": [
+    "podatki recipes.json so se spremenili",
+    "nova posodobitev igre"
+   ]
+  },
+  {
+   "game": "enshrouded",
+   "file": "enshrouded-skill-points-and-attributes.md",
+   "why": [
+    "nova posodobitev igre"
+   ]
+  },
+  {
+   "game": "fields-of-mistria",
+   "file": "fields-of-mistria-gift-guide.md",
+   "why": [
+    "podatki villagers.json so se spremenili",
+    "wiki stran „Friendship\" spremenjena"
+   ]
+  },
+  {
+   "game": "fields-of-mistria",
+   "file": "fields-of-mistria-fishing-guide.md",
+   "why": [
+    "wiki stran „Friendship\" spremenjena"
+   ]
+  },
+  {
+   "game": "palworld",
+   "file": "best-pals-to-breed-early.md",
+   "why": [
+    "wiki stran „Breeding\" spremenjena"
+   ]
+  },
+  {
+   "game": "palworld",
+   "file": "breed-perfect-pals-passive-skills.md",
+   "why": [
+    "wiki stran „Breeding\" spremenjena"
+   ]
+  },
+  {
+   "game": "palworld",
+   "file": "how-breeding-works.md",
+   "why": [
+    "wiki stran „Breeding\" spremenjena"
+   ]
+  },
+  {
+   "game": "palworld",
+   "file": "side-by-side-update.md",
+   "why": [
+    "wiki stran „Breeding\" spremenjena"
+   ]
+  },
+  {
+   "game": "subnautica-2",
+   "file": "subnautica-2-base-building-costs.md",
+   "why": [
+    "nova posodobitev igre"
+   ]
+  },
+  {
+   "game": "subnautica-2",
+   "file": "subnautica-2-crafting-recipes.md",
+   "why": [
+    "nova posodobitev igre"
+   ]
+  },
+  {
+   "game": "subnautica-2",
+   "file": "subnautica-2-resource-locations.md",
+   "why": [
+    "nova posodobitev igre"
+   ]
+  },
+  {
+   "game": "valheim",
+   "file": "valheim-best-food-by-biome.md",
+   "why": [
+    "podatki items.json so se spremenili"
+   ]
+  },
+  {
+   "game": "valheim",
+   "file": "valheim-crafting-progression.md",
+   "why": [
+    "podatki items.json so se spremenili",
+    "podatki gear.json so se spremenili",
+    "wiki stran „Iron Armor\" spremenjena"
+   ]
+  },
+  {
+   "game": "valheim",
+   "file": "valheim-boss-order-and-weaknesses.md",
+   "why": [
+    "wiki stran „Boss\" spremenjena"
+   ]
+  }
+ ],
+ "changed": true
 }

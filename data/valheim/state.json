@@ -79,10 +79,10 @@
    "user": "RealisticDotterel589"
   },
   "Boss": {
-   "revid": 52299,
-   "timestamp": "2026-11-09T20:01:32Z",
-   "comment": "outlined 1.0 enemies, but I don't know all of the stats and stuff yet.",
-   "user": "AwesomeLapwing922"
+   "revid": 52364,
+   "timestamp": "2026-12-08T08:36:16Z",
+   "comment": "/* Deep North */",
+   "user": "WarmheartedBadger311"
   },
   "Biomes": {
    "revid": 52330,
@@ -121,11 +121,11 @@
    "user": "OndaroBot"
   },
   "Iron Armor": {
-   "revid": 47081,
-   "timestamp": "2026-03-22T14:11:16Z",
-   "comment": "",
-   "user": "Cuikui"
+   "revid": 52391,
+   "timestamp": "2026-12-10T08:54:54Z",
+   "comment": "Update values",
+   "user": "PlNG"
   }
  },
- "lastRun": "2026-12-07T23:49:11.868Z"
+ "lastRun": "2026-12-15T00:52:22.375Z"
 }

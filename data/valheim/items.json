@@ -2987,6 +2987,16 @@
   "teleport": true
  },
  {
+  "name": "Petrified Tissue",
+  "page": "Petrified Tissue",
+  "type": "material",
+  "source": "",
+  "usage": "Smelt to make Bloodgold",
+  "weight": 14,
+  "stack": 30,
+  "teleport": false
+ },
+ {
   "name": "Pike",
   "page": "Pike",
   "type": "fish",
@@ -3504,6 +3514,16 @@
   "eitr": null,
   "duration": 1800,
   "healing": "7 hp/tick"
+ },
+ {
+  "name": "Seal Pelt",
+  "page": "Seal pelt",
+  "type": "material",
+  "source": "Seal",
+  "usage": "Crafting",
+  "weight": 0.5,
+  "stack": 50,
+  "teleport": true
  },
  {
   "name": "Sealbreaker",

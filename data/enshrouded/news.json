@@ -1,5 +1,12 @@
 [
  {
+  "id": "687524796634759180",
+  "title": "Changelog for Hotfix #8: v1.0.2.4",
+  "url": "https://store.steampowered.com/news/app/1203620/view/687524796634759180",
+  "date": "2026-12-09T10:13:44.000Z",
+  "summary": "Changelog for Hotfix 1.0.2.4 Version is: 1321983 Changelog Reduced cases where pets blocked the path of players in the base. There are still some remaining issues that will be addressed in a future update, such as when pets are standing on "
+ },
+ {
   "id": "694279538276827673",
   "title": "Changelog for Hotfix #7: v1.0.2.3",
   "url": "https://store.steampowered.com/news/app/1203620/view/694279538276827673",
@@ -47,12 +54,5 @@
   "url": "https://store.steampowered.com/news/app/1203620/view/694277000588690058",
   "date": "2026-11-04T14:30:26.000Z",
   "summary": "Changelog for Hotfix #5 1.0.1.2 Version is: 1287369 Changelog Recipes that are pinned stay pinned. It wasn't a big thing but it annoyed a lot of people. Thank you for the (numerous!) messages letting us know! Fixed a rare water crash. Takin"
- },
- {
-  "id": "694276363007298573",
-  "title": "New Drops - Through Adversity, to the Stars",
-  "url": "https://store.steampowered.com/news/app/1203620/view/694276363007298573",
-  "date": "2026-11-03T14:10:20.000Z",
-  "summary": "Greetings, Flameborn! As is the tradition, with every update comes a new vanity outfit! As the nights get longer (if you're on the correct side of the planet, sorry players from down under), we get more time to stay in, look at the stars, a"
  }
 ]

@@ -152,7 +152,6 @@
    "Snail",
    "Snowball Beetle",
    "Snug Bug",
-   "Sod",
    "Speedy Snail",
    "Spirit Mushroom",
    "Spirit Mushroom Tea",
@@ -1710,7 +1709,6 @@
    "Snow Fish",
    "Snowball Beetle",
    "Snug Bug",
-   "Sod",
    "Speedy Snail",
    "Spicy Corn",
    "Spicy Crab Sushi",
@@ -1893,7 +1891,6 @@
    "Snail",
    "Snowball Beetle",
    "Snug Bug",
-   "Sod",
    "Speedy Snail",
    "Strawhopper",
    "Strobe Firefly",
@@ -2464,7 +2461,11 @@
    "Worm"
   ],
   "hates": [
-   "Sod"
+   "Archaeology",
+   "Barn",
+   "Capybara",
+   "Controls",
+   "Pet"
   ],
   "banned": []
  },
@@ -3237,7 +3238,6 @@
    "Oregano",
    "Oyster Mushroom",
    "Parchment Moth",
-   "Peat",
    "Perfect Diamond",
    "Perfect Emerald",
    "Perfect Pink Diamond",
@@ -3302,7 +3302,6 @@
    "Snowball Beetle",
    "Snowdrop Anemone",
    "Snug Bug",
-   "Sod",
    "Speedy Snail",
    "Spell Fruit",
    "Spirit Mushroom",
@@ -3982,7 +3981,6 @@
    "Snail",
    "Snowball Beetle",
    "Snug Bug",
-   "Sod",
    "Speedy Snail",
    "Strawhopper",
    "Strobe Firefly",

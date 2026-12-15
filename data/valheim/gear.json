@@ -4980,7 +4980,7 @@
    [
     {
      "item": "Iron",
-     "qty": 15
+     "qty": 20
     }
    ]
   ],
@@ -5025,7 +5025,7 @@
    [
     {
      "item": "Iron",
-     "qty": 15
+     "qty": 20
     }
    ]
   ],
@@ -5127,11 +5127,11 @@
    [
     {
      "item": "Corewood",
-     "qty": 3
+     "qty": 4
     },
     {
      "item": "Iron",
-     "qty": 30
+     "qty": 40
     }
    ]
   ],
@@ -5176,7 +5176,7 @@
    [
     {
      "item": "Iron",
-     "qty": 15
+     "qty": 20
     }
    ]
   ],
@@ -8992,11 +8992,11 @@
    [
     {
      "item": "Troll hide",
-     "qty": 15
+     "qty": 20
     },
     {
      "item": "Bone fragments",
-     "qty": 15
+     "qty": 20
     }
    ]
   ],

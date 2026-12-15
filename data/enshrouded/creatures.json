@@ -4657,264 +4657,19 @@
   ]
  },
  {
-  "name": "Scavenger Gorger Matron",
-  "faction": "Scavenger",
-  "type": "",
-  "health": "",
-  "regions": [
-   "Springlands",
-   "Revelwood",
-   "Nomad Highlands",
-   "Kindlewastes"
-  ],
-  "drops": [
-   {
-    "item": "Legendary Runes",
-    "qty": "Varies",
-    "note": "Drop"
-   },
-   {
-    "item": "Metal Scraps",
-    "qty": "Varies",
-    "note": "Drop"
-   },
-   {
-    "item": "Scavenger Matron Helmet",
-    "qty": "Varies",
-    "note": "Drop"
-   },
-   {
-    "item": "Almanac of Plants and Seedlings",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Baroness Daggers",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Bronze Sword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Chimerical Greatsword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Elder's Staff",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Elm's Eye Wand",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Forest Longbow",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Frozen Core Wand",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Greatsword Of The Old Order",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Misfortune Mace",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Princely Greatsword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Shepherd's Staff",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Shivering Skeans",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Shivs",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Silver Haze",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Stonewrought Sword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Stormshield",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Tarred Bow",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   }
-  ]
- },
- {
-  "name": "Scavenger Grizzler Matron",
-  "faction": "Scavenger",
-  "type": "",
-  "health": "",
-  "regions": [
-   "Revelwood",
-   "Nomad Highlands",
-   "Kindlewastes",
-   "Albaneve Summits"
-  ],
-  "drops": [
-   {
-    "item": "Legendary Runes",
-    "qty": "Varies",
-    "note": "Drop"
-   },
-   {
-    "item": "Metal Scraps",
-    "qty": "Varies",
-    "note": "Drop"
-   },
-   {
-    "item": "Scavenger Matron Helmet",
-    "qty": "Varies",
-    "note": "Drop"
-   },
-   {
-    "item": "Aurora Sword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Cyclone Axe",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Devilish Bow",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Elm's Eye Wand",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Fireblood",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Gem of Retaliation",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Greatsword Of Rivalry",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Invisible Barrier Ward",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Makeshift Daggers",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Nightnebula",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Nightwind Bow",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Ornate Greatsword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Princely Greatsword",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Scholar's Wand",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Shepherd's Staff",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Silver Haze",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Staff of the Taurus",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Valiant Shield",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   },
-   {
-    "item": "Wolf Daggers",
-    "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
-   }
-  ]
- },
- {
   "name": "Scavenger Matron",
   "faction": "Scavenger",
   "type": "",
   "health": "",
   "regions": [
    "Springlands",
-   "Revelwood",
    "Nomad Highlands",
-   "Kindlewastes",
    "Albaneve Summits"
   ],
   "drops": [
    {
     "item": "Scavenger Matron Helmet",
-    "qty": "1",
+    "qty": "2",
     "note": "Drop"
    },
    {
@@ -4930,167 +4685,167 @@
    {
     "item": "Almanac of Plants and Seedlings",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Aurora Sword",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Baroness Daggers",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Bronze Sword",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Chimerical Greatsword",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Cyclone Axe",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Devilish Bow",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Elder's Staff",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Elm's Eye Wand",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Fireblood",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Forest Longbow",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Frozen Core Wand",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Gem of Retaliation",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Greatsword Of Rivalry",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Greatsword Of The Old Order",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Invisible Barrier Ward",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Makeshift Daggers",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Misfortune Mace",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Nightnebula",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Nightwind Bow",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Ornate Greatsword",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Princely Greatsword",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Scholar's Wand",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Shepherd's Staff",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Shivering Skeans",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Shivs",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Silver Haze",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Staff of the Taurus",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Stonewrought Sword",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Stormshield",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Tarred Bow",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Valiant Shield",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    },
    {
     "item": "Wolf Daggers",
     "qty": "Varies",
-    "note": "Drop (conditional; some variants)"
+    "note": "Drop (Conditional)"
    }
   ]
  },
