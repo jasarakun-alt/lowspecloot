@@ -28,6 +28,18 @@
   "description": "Increased damage against Fell"
  },
  {
+  "name": "Critical Strike Chance",
+  "description": ""
+ },
+ {
+  "name": "Critical Strike Damage",
+  "description": ""
+ },
+ {
+  "name": "Cut Damage",
+  "description": ""
+ },
+ {
   "name": "Cutting Damage",
   "description": "Adds Cutting Damage equal to 10% of base damage"
  },
@@ -150,6 +162,10 @@
  {
   "name": "Thundery",
   "description": "Increases all Magic Shock Damage"
+ },
+ {
+  "name": "Totem Mastery",
+  "description": ""
  },
  {
   "name": "Venomous Blades",

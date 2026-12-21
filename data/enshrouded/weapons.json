@@ -126,6 +126,26 @@
   "overcharge": ""
  },
  {
+  "name": "Ambergris Bow",
+  "type": "Bow",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Piercing Damage",
+   "Poison Damage",
+   "Ruthless"
+  ],
+  "sources": [
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
   "name": "Ancestral Star",
   "type": "Two-handed Club",
   "perks": [
@@ -199,9 +219,9 @@
    "Headseeker"
   ],
   "sources": [
-   "Nomad Highlands",
    "Kindlewastes",
-   "Albaneve Summits"
+   "Albaneve Summits",
+   "Veilwater Basin"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -264,10 +284,27 @@
    "Brutal"
   ],
   "sources": [
-   "Revelwood",
-   "Nomad Highlands",
    "Kindlewastes",
-   "Fishing"
+   "Albaneve Summits",
+   "Veilwater Basin"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Artificer's Harpoon-Hammer",
+  "type": "Two-Handed Club",
+  "perks": [
+   "Piercing Damage",
+   "Critical Strike Damage",
+   "Critical Strike Damage"
+  ],
+  "sources": [
+   "Scavenger Enemy Drop"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -373,7 +410,6 @@
   "sources": [
    "Albaneve Summits",
    "Veilwater Basin",
-   "Fishing",
    "Cinder's Cradle"
   ],
   "attackSpeed": "",
@@ -460,6 +496,26 @@
    "Springlands",
    "Revelwood",
    "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Barnacle Breaker",
+  "type": "Two-Handed Greatsword",
+  "perks": [
+   "Renewal",
+   "Poison Damage",
+   "Cut Damage",
+   "Ruthless",
+   "Opportunistic"
+  ],
+  "sources": [
+   "Fishing"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -819,7 +875,6 @@
    "Brutal"
   ],
   "sources": [
-   "Fishing",
    "Cinder's Cradle"
   ],
   "attackSpeed": "",
@@ -839,7 +894,10 @@
    "Precise",
    "Piercing Damage"
   ],
-  "sources": [],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
   "attackSpeed": "",
   "parryPower": "",
   "drawSpeed": "",
@@ -1938,7 +1996,6 @@
   ],
   "sources": [
    "Veilwater Basin",
-   "Fishing",
    "Cinder's Cradle"
   ],
   "attackSpeed": "",
@@ -2482,7 +2539,9 @@
    "Reaping",
    "Precise"
   ],
-  "sources": [],
+  "sources": [
+   "Fell Enemy Drop"
+  ],
   "attackSpeed": "",
   "parryPower": "",
   "drawSpeed": "",
@@ -2800,8 +2859,7 @@
   "sources": [
    "Kindlewastes",
    "Albaneve Summits",
-   "Veilwater Basin",
-   "Fishing"
+   "Veilwater Basin"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -3788,6 +3846,45 @@
   "sources": [
    "Craftable",
    "Lore Weapon"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Keelripper Daggers",
+  "type": "Daggers",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Venomous Blades",
+   "Poison Damage",
+   "Ruthless"
+  ],
+  "sources": [
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Kelpforest Axe",
+  "type": "Two-Handed Axe",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Poison Damage",
+   "Cut Damage"
+  ],
+  "sources": [
+   "Fishing"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -5293,6 +5390,24 @@
   "overcharge": ""
  },
  {
+  "name": "Scatterbomb Bat",
+  "type": "Two-Handed Club",
+  "perks": [
+   "Blunt Damage",
+   "Health Leech",
+   "Critical Strike Chance"
+  ],
+  "sources": [
+   "Scavenger Enemy Drop"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
   "name": "Scavenger Miner Axe",
   "type": "One-handed Axe",
   "perks": [
@@ -5414,6 +5529,26 @@
   "overcharge": ""
  },
  {
+  "name": "Seabed Sword",
+  "type": "One-handed Sword",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Cut Damage",
+   "Ruthless",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
   "name": "Shadowbane",
   "type": "Bow",
   "perks": [
@@ -5426,8 +5561,7 @@
   "sources": [
    "Nomad Highlands",
    "Kindlewastes",
-   "Albaneve Summits",
-   "Fishing"
+   "Albaneve Summits"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -5458,6 +5592,26 @@
   "overcharge": ""
  },
  {
+  "name": "Shellblade Axe",
+  "type": "One-handed Axe",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Cut Damage",
+   "Ruthless",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
   "name": "Shellbreaker Daggers",
   "type": "Daggers",
   "perks": [
@@ -5470,6 +5624,46 @@
   "sources": [
    "Veilwater Basin",
    "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shellburst Mace",
+  "type": "One-handed Club",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Blunt Damage",
+   "Ruthless",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Fishing"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shellcrown Staff",
+  "type": "Staff",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Mana Leech",
+   "Ruthless",
+   "Totem Mastery"
+  ],
+  "sources": [
+   "Fishing"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -5579,6 +5773,25 @@
   ],
   "sources": [
    "Nomad Highlands"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Shorecast Wand",
+  "type": "Wand",
+  "perks": [
+   "Renewal",
+   "Opportunistic",
+   "Mana Leech",
+   "Poison Damage"
+  ],
+  "sources": [
+   "Fishing"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -5975,7 +6188,10 @@
    "Ophidian",
    "Poison Damage"
   ],
-  "sources": [],
+  "sources": [
+   "Craftable",
+   "Lore Weapon"
+  ],
   "attackSpeed": "",
   "parryPower": "",
   "drawSpeed": "",
@@ -6277,6 +6493,25 @@
   ],
   "sources": [
    "Cinder's Cradle"
+  ],
+  "attackSpeed": "",
+  "parryPower": "",
+  "drawSpeed": "",
+  "arrowSpeed": "",
+  "manaRegen": "",
+  "overcharge": ""
+ },
+ {
+  "name": "Starfish Swinger",
+  "type": "One-handed Axe",
+  "perks": [
+   "Renewal",
+   "Ruthless",
+   "Poison Damage",
+   "Blunt Damage"
+  ],
+  "sources": [
+   "Fishing"
   ],
   "attackSpeed": "",
   "parryPower": "",
@@ -7368,8 +7603,7 @@
   "sources": [
    "Springlands",
    "Revelwood",
-   "Nomad Highlands",
-   "Fishing"
+   "Nomad Highlands"
   ],
   "attackSpeed": "",
   "parryPower": "",

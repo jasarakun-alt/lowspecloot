@@ -1,5 +1,6 @@
 {
  "news": [
+  "392539724814746036",
   "509604049186719430",
   "519731440617783386",
   "568143233911096621",
@@ -8,150 +9,149 @@
   "538855872766412727",
   "574882869963392186",
   "505076981068464467",
-  "538851441440195256",
-  "538849539213231622"
+  "538851441440195256"
  ],
  "revisions": {
   "Gloves of Dexterity": {
    "revid": 418968,
-   "timestamp": "2026-12-15T00:45:05.677Z",
+   "timestamp": "2026-12-21T14:25:51.598Z",
    "comment": ""
   },
   "Gauntlets of Hill Giant Strength": {
    "revid": 418818,
-   "timestamp": "2026-12-15T00:45:06.378Z",
+   "timestamp": "2026-12-21T14:25:52.298Z",
    "comment": ""
   },
   "Amulet of Greater Health": {
    "revid": 415915,
-   "timestamp": "2026-12-15T00:45:07.078Z",
+   "timestamp": "2026-12-21T14:25:52.999Z",
    "comment": ""
   },
   "Headband of Intellect": {
    "revid": 419386,
-   "timestamp": "2026-12-15T00:45:07.779Z",
+   "timestamp": "2026-12-21T14:25:53.699Z",
    "comment": ""
   },
   "Warped Headband of Intellect": {
    "revid": 424764,
-   "timestamp": "2026-12-15T00:45:08.476Z",
+   "timestamp": "2026-12-21T14:25:54.402Z",
    "comment": ""
   },
   "Handmaiden's Mace": {
    "revid": 419304,
-   "timestamp": "2026-12-15T00:45:09.236Z",
+   "timestamp": "2026-12-21T14:25:55.160Z",
    "comment": ""
   },
   "Khalid's Gift": {
    "revid": 428980,
-   "timestamp": "2026-12-15T00:45:09.875Z",
+   "timestamp": "2026-12-21T14:25:55.800Z",
    "comment": ""
   },
   "Dwarven Splintmail": {
    "revid": 426153,
-   "timestamp": "2026-12-15T00:45:10.575Z",
+   "timestamp": "2026-12-21T14:25:56.501Z",
    "comment": ""
   },
   "Harmonium Halberd": {
    "revid": 432467,
-   "timestamp": "2026-12-15T00:45:11.276Z",
+   "timestamp": "2026-12-21T14:25:57.201Z",
    "comment": ""
   },
   "Ring of Protection": {
    "revid": 422390,
-   "timestamp": "2026-12-15T00:45:11.975Z",
+   "timestamp": "2026-12-21T14:25:57.900Z",
    "comment": ""
   },
   "Bracers of Defence": {
    "revid": 416721,
-   "timestamp": "2026-12-15T00:45:12.677Z",
+   "timestamp": "2026-12-21T14:25:58.600Z",
    "comment": ""
   },
   "Haste Helm": {
    "revid": 419356,
-   "timestamp": "2026-12-15T00:45:13.375Z",
+   "timestamp": "2026-12-21T14:25:59.298Z",
    "comment": ""
   },
   "Sussur Dagger": {
    "revid": 438507,
-   "timestamp": "2026-12-15T00:45:14.075Z",
+   "timestamp": "2026-12-21T14:25:59.999Z",
    "comment": ""
   },
   "Hide Armour +2": {
    "revid": 419508,
-   "timestamp": "2026-12-15T00:45:14.774Z",
+   "timestamp": "2026-12-21T14:26:00.699Z",
    "comment": ""
   },
   "Swiresy Shoes": {
    "revid": 423786,
-   "timestamp": "2026-12-15T00:45:15.472Z",
+   "timestamp": "2026-12-21T14:26:01.398Z",
    "comment": ""
   },
   "Potent Robe": {
    "revid": 433848,
-   "timestamp": "2026-12-15T00:45:16.175Z",
+   "timestamp": "2026-12-21T14:26:02.098Z",
    "comment": ""
   },
   "Ring of Evasion": {
    "revid": 422376,
-   "timestamp": "2026-12-15T00:45:16.872Z",
+   "timestamp": "2026-12-21T14:26:02.797Z",
    "comment": ""
   },
   "The Protecty Sparkswall": {
    "revid": 424085,
-   "timestamp": "2026-12-15T00:45:17.572Z",
+   "timestamp": "2026-12-21T14:26:03.496Z",
    "comment": ""
   },
   "Wondrous Gloves": {
    "revid": 424969,
-   "timestamp": "2026-12-15T00:45:18.272Z",
+   "timestamp": "2026-12-21T14:26:04.196Z",
    "comment": ""
   },
   "Sentient Amulet": {
    "revid": 240189,
-   "timestamp": "2026-12-15T00:45:18.974Z",
+   "timestamp": "2026-12-21T14:26:04.896Z",
    "comment": ""
   },
   "Helm of Balduran": {
    "revid": 432390,
-   "timestamp": "2026-12-15T00:45:19.670Z",
+   "timestamp": "2026-12-21T14:26:05.597Z",
    "comment": ""
   },
   "Balduran's Giantslayer": {
    "revid": 434066,
-   "timestamp": "2026-12-15T00:45:20.371Z",
+   "timestamp": "2026-12-21T14:26:06.366Z",
    "comment": ""
   },
   "Helldusk Armour": {
    "revid": 448940,
-   "timestamp": "2026-12-15T00:45:21.072Z",
+   "timestamp": "2026-12-21T14:26:06.998Z",
    "comment": ""
   },
   "Markoheshkir": {
    "revid": 420819,
-   "timestamp": "2026-12-15T00:45:21.771Z",
+   "timestamp": "2026-12-21T14:26:07.699Z",
    "comment": ""
   },
   "Nyrulna": {
    "revid": 449225,
-   "timestamp": "2026-12-15T00:45:22.474Z",
+   "timestamp": "2026-12-21T14:26:08.400Z",
    "comment": ""
   },
   "Gontr Mael": {
    "revid": 419048,
-   "timestamp": "2026-12-15T00:45:23.172Z",
+   "timestamp": "2026-12-21T14:26:09.100Z",
    "comment": ""
   },
   "Viconia's Walking Fortress": {
    "revid": 428774,
-   "timestamp": "2026-12-15T00:45:23.871Z",
+   "timestamp": "2026-12-21T14:26:09.800Z",
    "comment": ""
   },
   "Mask of the Shapeshifter": {
    "revid": 449531,
-   "timestamp": "2026-12-15T00:45:24.571Z",
+   "timestamp": "2026-12-21T14:26:10.501Z",
    "comment": ""
   }
  },
- "lastRun": "2026-12-15T00:45:24.571Z"
+ "lastRun": "2026-12-21T14:26:10.501Z"
 }

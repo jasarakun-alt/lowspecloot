@@ -1,37 +1,35 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-21",
  "games": {
   "baldurs-gate-3": {
    "dataChanges": 0,
-   "news": 0,
+   "news": 1,
    "wikiChanges": 0,
    "errors": []
   },
   "enshrouded": {
-   "dataChanges": 2,
-   "news": 1,
+   "dataChanges": 4,
+   "news": 3,
    "wikiChanges": 1,
    "errors": []
   },
   "fields-of-mistria": {
-   "dataChanges": 1,
-   "news": 0,
-   "wikiChanges": 1,
+   "dataChanges": 3,
+   "news": 1,
+   "wikiChanges": 0,
    "errors": []
   },
   "monster-hunter-wilds": {
    "dataChanges": 0,
-   "news": 1,
+   "news": 0,
    "wikiChanges": 0,
    "errors": []
   },
   "palworld": {
    "dataChanges": 0,
-   "news": 1,
+   "news": 4,
    "wikiChanges": 1,
-   "errors": [
-    "podatki: Pal Jolthog Cryst: infobox ni najden"
-   ]
+   "errors": []
   },
   "rimworld": {
    "dataChanges": 0,
@@ -56,9 +54,9 @@
    "errors": []
   },
   "valheim": {
-   "dataChanges": 2,
-   "news": 0,
-   "wikiChanges": 2,
+   "dataChanges": 0,
+   "news": 1,
+   "wikiChanges": 0,
    "errors": []
   }
  },
@@ -84,6 +82,8 @@
    "game": "enshrouded",
    "file": "enshrouded-skill-points-and-attributes.md",
    "why": [
+    "podatki weapons.json so se spremenili",
+    "podatki perks.json so se spremenili",
     "nova posodobitev igre"
    ]
   },
@@ -92,86 +92,53 @@
    "file": "fields-of-mistria-gift-guide.md",
    "why": [
     "podatki villagers.json so se spremenili",
-    "wiki stran „Friendship\" spremenjena"
+    "nova posodobitev igre"
+   ]
+  },
+  {
+   "game": "fields-of-mistria",
+   "file": "fields-of-mistria-best-crops-by-season.md",
+   "why": [
+    "podatki crops.json so se spremenili",
+    "nova posodobitev igre"
    ]
   },
   {
    "game": "fields-of-mistria",
    "file": "fields-of-mistria-fishing-guide.md",
    "why": [
-    "wiki stran „Friendship\" spremenjena"
+    "podatki fish.json so se spremenili",
+    "nova posodobitev igre"
    ]
   },
   {
    "game": "palworld",
    "file": "best-pals-to-breed-early.md",
    "why": [
-    "wiki stran „Breeding\" spremenjena"
+    "nova posodobitev igre"
    ]
   },
   {
    "game": "palworld",
    "file": "breed-perfect-pals-passive-skills.md",
    "why": [
-    "wiki stran „Breeding\" spremenjena"
+    "nova posodobitev igre",
+    "wiki stran „Pal Surgery Table\" spremenjena"
    ]
   },
   {
    "game": "palworld",
    "file": "how-breeding-works.md",
    "why": [
-    "wiki stran „Breeding\" spremenjena"
+    "nova posodobitev igre",
+    "wiki stran „Pal Surgery Table\" spremenjena"
    ]
   },
   {
    "game": "palworld",
    "file": "side-by-side-update.md",
    "why": [
-    "wiki stran „Breeding\" spremenjena"
-   ]
-  },
-  {
-   "game": "subnautica-2",
-   "file": "subnautica-2-base-building-costs.md",
-   "why": [
     "nova posodobitev igre"
-   ]
-  },
-  {
-   "game": "subnautica-2",
-   "file": "subnautica-2-crafting-recipes.md",
-   "why": [
-    "nova posodobitev igre"
-   ]
-  },
-  {
-   "game": "subnautica-2",
-   "file": "subnautica-2-resource-locations.md",
-   "why": [
-    "nova posodobitev igre"
-   ]
-  },
-  {
-   "game": "valheim",
-   "file": "valheim-best-food-by-biome.md",
-   "why": [
-    "podatki items.json so se spremenili"
-   ]
-  },
-  {
-   "game": "valheim",
-   "file": "valheim-crafting-progression.md",
-   "why": [
-    "podatki items.json so se spremenili",
-    "podatki gear.json so se spremenili",
-    "wiki stran „Iron Armor\" spremenjena"
-   ]
-  },
-  {
-   "game": "valheim",
-   "file": "valheim-boss-order-and-weaknesses.md",
-   "why": [
-    "wiki stran „Boss\" spremenjena"
    ]
   }
  ],

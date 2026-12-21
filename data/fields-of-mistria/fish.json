@@ -141,6 +141,20 @@
   "description": "A common small Fish Trap crustacean. Has a striking blue color."
  },
  {
+  "name": "Blue Gill",
+  "rarity": "Common",
+  "size": "Small",
+  "weather": "Any weather",
+  "location": "River",
+  "seasons": [
+   "Spring"
+  ],
+  "sellPrice": 40,
+  "fishing": true,
+  "diving": false,
+  "description": "A common small river fish found in spring."
+ },
+ {
   "name": "Bluefish",
   "rarity": "Common",
   "size": "Large",
@@ -153,20 +167,6 @@
   "fishing": true,
   "diving": false,
   "description": "A common large pond fish found on rainy days in fall."
- },
- {
-  "name": "Bluegill",
-  "rarity": "Common",
-  "size": "Small",
-  "weather": "Any weather",
-  "location": "River",
-  "seasons": [
-   "Spring"
-  ],
-  "sellPrice": 40,
-  "fishing": true,
-  "diving": false,
-  "description": "A common small river fish found in spring."
  },
  {
   "name": "Bonito",
@@ -595,7 +595,7 @@
   "description": "A common medium Deep Earth fish. Doesn't seem to have a mouth, so who knows what it eats."
  },
  {
-  "name": "Emerald Horned Charger",
+  "name": "Emerald-horned Charger",
   "rarity": "Rare",
   "size": "Large",
   "weather": "Any weather",

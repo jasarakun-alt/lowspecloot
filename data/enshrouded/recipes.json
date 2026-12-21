@@ -1,5 +1,250 @@
 [
  {
+  "name": "'Afro' Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "'Braid' Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "'Cowlick' Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "'Hanfu Ponytail' Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "'Slick Fade' Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "\"Afro\" Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "\"Braid\" Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "\"Cowlick\" Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "\"Hanfu Ponytail\" Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "\"Slick Fade\" Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "A Distant Star",
   "recipes": [
    {
@@ -679,7 +924,7 @@
   ]
  },
  {
-  "name": "Aloe Plant Pot",
+  "name": "Aloe Plant",
   "recipes": [
    {
     "qty": 4,
@@ -911,7 +1156,7 @@
   ]
  },
  {
-  "name": "Alpine Rose Pot",
+  "name": "Alpine Rose",
   "recipes": [
    {
     "qty": 4,
@@ -1130,7 +1375,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1141,6 +1386,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1152,7 +1410,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1163,6 +1421,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1174,7 +1445,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1188,6 +1459,19 @@
       "qty": 1
      }
     ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
+      "qty": 1
+     }
+    ]
    }
   ]
  },
@@ -1196,7 +1480,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1207,6 +1491,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1262,9 +1559,22 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt",
+      "qty": 10
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
     "time": "Instant",
     "ingredients": [
      {
@@ -1280,9 +1590,22 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt",
+      "qty": 10
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
     "time": "Instant",
     "ingredients": [
      {
@@ -1298,9 +1621,22 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt",
+      "qty": 10
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
     "time": "Instant",
     "ingredients": [
      {
@@ -1316,9 +1652,22 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt",
+      "qty": 10
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
     "time": "Instant",
     "ingredients": [
      {
@@ -1334,7 +1683,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1345,6 +1694,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1374,7 +1736,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "",
     "time": "Instant",
@@ -1385,6 +1747,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1584,7 +1959,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1595,6 +1970,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1606,7 +1994,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1617,6 +2005,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -1628,7 +2029,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1642,6 +2043,19 @@
       "qty": 1
      }
     ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
+      "qty": 1
+     }
+    ]
    }
   ]
  },
@@ -1650,7 +2064,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -1661,6 +2075,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
       "qty": 1
      }
     ]
@@ -2764,7 +3191,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -2778,6 +3205,19 @@
       "qty": 2
      }
     ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
+      "qty": 2
+     }
+    ]
    }
   ]
  },
@@ -2786,7 +3226,7 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
+    "crafter": "",
     "station": "Decoration Workbench",
     "station2": "Masonry Tools",
     "time": "Instant",
@@ -2797,6 +3237,19 @@
      },
      {
       "name": "Celestium Bars",
+      "qty": 2
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
       "qty": 2
      }
     ]
@@ -2930,7 +3383,7 @@
   ]
  },
  {
-  "name": "Aureolin Plant Pot",
+  "name": "Aureolin Plant",
   "recipes": [
    {
     "qty": 4,
@@ -3374,27 +3827,6 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Masonry Tools",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Paper Reed",
-      "qty": 4
-     },
-     {
-      "name": "String",
-      "qty": 4
-     },
-     {
-      "name": "Bamboo Logs",
-      "qty": 8
-     }
-    ]
-   },
-   {
-    "qty": 1,
-    "crafter": "",
     "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
@@ -3410,27 +3842,6 @@
  {
   "name": "Bamboo Cage II",
   "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Masonry Tools",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Paper Reed",
-      "qty": 4
-     },
-     {
-      "name": "String",
-      "qty": 4
-     },
-     {
-      "name": "Bamboo Logs",
-      "qty": 10
-     }
-    ]
-   },
    {
     "qty": 1,
     "crafter": "",
@@ -3478,31 +3889,6 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Masonry Tools",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Paper Reed",
-      "qty": 4
-     },
-     {
-      "name": "String",
-      "qty": 4
-     },
-     {
-      "name": "Palm Leaves",
-      "qty": 4
-     },
-     {
-      "name": "Bamboo Logs",
-      "qty": 6
-     }
-    ]
-   },
-   {
-    "qty": 1,
-    "crafter": "",
     "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
@@ -3521,31 +3907,6 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Masonry Tools",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Paper Reed",
-      "qty": 4
-     },
-     {
-      "name": "String",
-      "qty": 4
-     },
-     {
-      "name": "Palm Leaves",
-      "qty": 4
-     },
-     {
-      "name": "Bamboo Logs",
-      "qty": 8
-     }
-    ]
-   },
-   {
-    "qty": 1,
-    "crafter": "",
     "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
@@ -3561,23 +3922,6 @@
  {
   "name": "Bamboo Crate I",
   "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Masonry Tools",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Bamboo Logs",
-      "qty": 4
-     },
-     {
-      "name": "String",
-      "qty": 4
-     }
-    ]
-   },
    {
     "qty": 1,
     "crafter": "",
@@ -3776,7 +4120,7 @@
   ]
  },
  {
-  "name": "Bamboo Plant Pot",
+  "name": "Bamboo Plant",
   "recipes": [
    {
     "qty": 4,
@@ -3954,7 +4298,7 @@
   ]
  },
  {
-  "name": "Banana Plant Pot",
+  "name": "Banana Plant",
   "recipes": [
    {
     "qty": 4,
@@ -4059,6 +4403,37 @@
   ]
  },
  {
+  "name": "Barber's Favorite Wig Head",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "Table Saw",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Any Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Basalt Dust",
   "recipes": [
    {
@@ -4106,7 +4481,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw",
@@ -4124,7 +4499,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw",
@@ -4142,7 +4517,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw",
@@ -4160,7 +4535,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw",
@@ -4178,7 +4553,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw",
@@ -4196,7 +4571,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw",
@@ -4486,11 +4861,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Lump of Clay",
+      "name": "Indigo Plant",
       "qty": 2
      },
      {
-      "name": "Indigo Plant",
+      "name": "Lump of Clay",
       "qty": 2
      },
      {
@@ -4671,7 +5046,7 @@
     "crafter": "",
     "station": "Decoration Workbench",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Lump of Clay x10, Wood Logs x5, Limestone",
@@ -4712,6 +5087,45 @@
      {
       "name": "Limestone",
       "qty": 8
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Big Decorated Tree",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Bard",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Evergreen Tree Seedling",
+      "qty": 1
+     },
+     {
+      "name": "Candle",
+      "qty": 3
+     },
+     {
+      "name": "Flintstone",
+      "qty": 3
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "Bard",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Evergreen Tree Seedling x1, Candle x3, Flintstone",
+      "qty": 3
      }
     ]
    }
@@ -5039,21 +5453,8 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Collector",
-    "station": "Decoration Workbench",
-    "station2": "Masonry Tools",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Limestone",
-      "qty": 15
-     }
-    ]
-   },
-   {
-    "qty": 1,
     "crafter": "",
-    "station": "Collector + Decoration Workbench + Masonry Tools",
+    "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -5096,6 +5497,24 @@
      {
       "name": "Wood Planks x10, Nails x4, Metal Sheets",
       "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Big Wooden Crate",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Wood Planks x5, Nails",
+      "qty": 3
      }
     ]
    }
@@ -5572,6 +5991,24 @@
  },
  {
   "name": "Blackmire Statue V",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Blackmire Stone",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Blackmire Statue VI",
   "recipes": [
    {
     "qty": 1,
@@ -6349,6 +6786,23 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Ectoplasm Shard",
+      "qty": 20
+     },
+     {
+      "name": "Giant Bones",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 100,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
       "name": "Ectoplasm Shard x20, Giant Bones",
       "qty": 1
      }
@@ -6367,6 +6821,23 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Ectoplasm Crystal",
+      "qty": 20
+     },
+     {
+      "name": "Giant Bones",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 100,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
       "name": "Ectoplasm Crystal x20, Giant Bones",
       "qty": 1
      }
@@ -6377,6 +6848,23 @@
  {
   "name": "Bonestorm V",
   "recipes": [
+   {
+    "qty": 100,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Ectoplasm Cluster",
+      "qty": 20
+     },
+     {
+      "name": "Icy Giant Bones",
+      "qty": 1
+     }
+    ]
+   },
    {
     "qty": 100,
     "crafter": "Collector",
@@ -7122,6 +7610,24 @@
   ]
  },
  {
+  "name": "Brittlebush Plant",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Large Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Broken Hollow Halls Banner",
   "recipes": [
    {
@@ -7162,36 +7668,6 @@
     "ingredients": [
      {
       "name": "Charcoal x15, Iron Bars x15, Torn Cloth x50, Mint Mushroom Meat x4, Saffron",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Bronze Ancient S.P.D.R. Construct Trophy",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Hunter",
-    "station": "Table Saw",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     },
-     {
-      "name": "Ancient S.P.D.R. Construct Eye",
-      "qty": 2
-     },
-     {
-      "name": "Bronze Bars",
-      "qty": 1
-     },
-     {
-      "name": "Nails",
       "qty": 2
      }
     ]
@@ -7245,11 +7721,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Charcoal",
+      "name": "Bronze Bars",
       "qty": 4
      },
      {
-      "name": "Bronze Bars",
+      "name": "Charcoal",
       "qty": 4
      }
     ]
@@ -7257,7 +7733,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench + Smelter",
+    "station": "Decoration Workbench + Smelter + Forge",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -7280,16 +7756,16 @@
     "time": "4:00",
     "ingredients": [
      {
-      "name": "Copper Bars",
-      "qty": 7
-     },
-     {
       "name": "Tin Bars",
       "qty": 3
      },
      {
       "name": "Charcoal",
       "qty": 10
+     },
+     {
+      "name": "Copper Bars",
+      "qty": 7
      }
     ]
    },
@@ -7384,11 +7860,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Bronze Bars",
+      "name": "Charcoal",
       "qty": 1
      },
      {
-      "name": "Charcoal",
+      "name": "Bronze Bars",
       "qty": 1
      }
     ]
@@ -7409,156 +7885,6 @@
   ]
  },
  {
-  "name": "Bronze Cyclops Trophy",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Hunter",
-    "station": "Table Saw",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     },
-     {
-      "name": "Cyclops Head",
-      "qty": 2
-     },
-     {
-      "name": "Bronze Bars",
-      "qty": 1
-     },
-     {
-      "name": "Nails",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Bronze Direwolf Trophy",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Hunter",
-    "station": "Table Saw",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     },
-     {
-      "name": "Direwolf Head",
-      "qty": 2
-     },
-     {
-      "name": "Bronze Bars",
-      "qty": 1
-     },
-     {
-      "name": "Nails",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Bronze Fell Crimson Critter Queen Trophy",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Hunter",
-    "station": "Table Saw",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     },
-     {
-      "name": "Fell Crimson Critter Queen Head",
-      "qty": 2
-     },
-     {
-      "name": "Bronze Bars",
-      "qty": 1
-     },
-     {
-      "name": "Nails",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Bronze Fell Critter Queen Trophy",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Hunter",
-    "station": "Table Saw",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     },
-     {
-      "name": "Fell Critter Queen Head",
-      "qty": 2
-     },
-     {
-      "name": "Bronze Bars",
-      "qty": 1
-     },
-     {
-      "name": "Nails",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Bronze Fell Cyclops Trophy",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Hunter",
-    "station": "Table Saw",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     },
-     {
-      "name": "Fell Cyclops Head",
-      "qty": 2
-     },
-     {
-      "name": "Bronze Bars",
-      "qty": 1
-     },
-     {
-      "name": "Nails",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Bronze Jug",
   "recipes": [
    {
@@ -7569,11 +7895,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Bronze Bars",
+      "name": "Charcoal",
       "qty": 1
      },
      {
-      "name": "Charcoal",
+      "name": "Bronze Bars",
       "qty": 1
      }
     ]
@@ -7797,6 +8123,42 @@
   ]
  },
  {
+  "name": "Cactus Plant (Large Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Large Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Cactus Plant (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Cactus Seedling",
   "recipes": [
    {
@@ -7819,7 +8181,7 @@
   ]
  },
  {
-  "name": "Calla Luna Plant Pot",
+  "name": "Calla Luna Plant",
   "recipes": [
    {
     "qty": 4,
@@ -8073,7 +8435,7 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Tropical Wood",
+      "name": "Bamboo Logs",
       "qty": 3
      }
     ]
@@ -8455,6 +8817,111 @@
   ]
  },
  {
+  "name": "Celestium Bowl",
+  "recipes": [
+   {
+    "qty": 3,
+    "crafter": "Collector",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars",
+      "qty": 1
+     },
+     {
+      "name": "Charcoal",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 3,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Celestium Cup",
+  "recipes": [
+   {
+    "qty": 5,
+    "crafter": "Collector",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars",
+      "qty": 1
+     },
+     {
+      "name": "Charcoal",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 5,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Celestium Jug",
+  "recipes": [
+   {
+    "qty": 2,
+    "crafter": "Collector",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars",
+      "qty": 1
+     },
+     {
+      "name": "Charcoal",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 2,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Celestium Pickaxe",
   "recipes": [
    {
@@ -8467,6 +8934,41 @@
      {
       "name": "Basalt x2, Celestium Bars x2, Gold Bars",
       "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Celestium Platter",
+  "recipes": [
+   {
+    "qty": 3,
+    "crafter": "Collector",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars",
+      "qty": 1
+     },
+     {
+      "name": "Charcoal",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 3,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Celestium Bars x1, Charcoal",
+      "qty": 1
      }
     ]
    }
@@ -8633,7 +9135,7 @@
   ]
  },
  {
-  "name": "Chamomile Plant Pot",
+  "name": "Chamomile Plant",
   "recipes": [
    {
     "qty": 4,
@@ -8937,11 +9439,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Wood Logs",
+      "name": "Lump of Clay",
       "qty": 1
      },
      {
-      "name": "Lump of Clay",
+      "name": "Wood Logs",
       "qty": 1
      }
     ]
@@ -9007,11 +9509,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Wood Logs",
+      "name": "Lump of Clay",
       "qty": 1
      },
      {
-      "name": "Lump of Clay",
+      "name": "Wood Logs",
       "qty": 1
      }
     ]
@@ -9042,11 +9544,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Lump of Clay",
+      "name": "Wood Logs",
       "qty": 1
      },
      {
-      "name": "Wood Logs",
+      "name": "Lump of Clay",
       "qty": 1
      }
     ]
@@ -9074,7 +9576,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Any Wood",
@@ -9099,7 +9601,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x2, Torn Cloth x1, String x1, Any Wood",
@@ -9117,10 +9619,14 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
-      "name": "Any Wood",
+      "name": "Lump of Clay",
+      "qty": 2
+     },
+     {
+      "name": "Torn Cloth",
       "qty": 1
      },
      {
@@ -9128,12 +9634,8 @@
       "qty": 1
      },
      {
-      "name": "Torn Cloth",
+      "name": "Any Wood",
       "qty": 1
-     },
-     {
-      "name": "Lump of Clay",
-      "qty": 2
      }
     ]
    },
@@ -9142,7 +9644,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x2, Torn Cloth x1, String x1, Any Wood",
@@ -9160,15 +9662,15 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
-     {
-      "name": "Any Wood",
-      "qty": 1
-     },
      {
       "name": "Lump of Clay",
       "qty": 2
+     },
+     {
+      "name": "Any Wood",
+      "qty": 1
      }
     ]
    },
@@ -9177,7 +9679,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x2, Any Wood",
@@ -9195,14 +9697,14 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
-      "name": "Any Wood",
+      "name": "Lump of Clay",
       "qty": 2
      },
      {
-      "name": "Lump of Clay",
+      "name": "Any Wood",
       "qty": 2
      }
     ]
@@ -9212,7 +9714,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x2, Any Wood",
@@ -9265,7 +9767,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Any Wood",
@@ -9282,7 +9784,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -9300,7 +9802,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Any Wood",
@@ -9317,7 +9819,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -9335,14 +9837,14 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
-      "name": "Lump of Clay",
+      "name": "Any Wood",
       "qty": 1
      },
      {
-      "name": "Any Wood",
+      "name": "Lump of Clay",
       "qty": 1
      }
     ]
@@ -9352,7 +9854,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -9370,7 +9872,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay",
@@ -9387,7 +9889,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -9405,7 +9907,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay",
@@ -9422,7 +9924,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -9440,7 +9942,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay",
@@ -9457,7 +9959,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "1:00",
+    "time": "60s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -9620,6 +10122,24 @@
      },
      {
       "name": "Fertilised Farm Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Coconut Plant",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Large Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -10142,7 +10662,7 @@
     "ingredients": [
      {
       "name": "Copper Bars x2, Charcoal",
-      "qty": 2
+      "qty": 1
      }
     ]
    }
@@ -10159,8 +10679,8 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Charcoal x2, Copper Bars",
-      "qty": 2
+      "name": "Copper Bars x2, Charcoal",
+      "qty": 1
      }
     ]
    }
@@ -10232,7 +10752,7 @@
     "ingredients": [
      {
       "name": "Copper Bars x2, Charcoal",
-      "qty": 2
+      "qty": 1
      }
     ]
    }
@@ -10285,7 +10805,7 @@
     "ingredients": [
      {
       "name": "Copper Bars x2, Charcoal",
-      "qty": 2
+      "qty": 1
      }
     ]
    }
@@ -10467,19 +10987,6 @@
       "qty": 1
      }
     ]
-   },
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Farmer + Hand Spindle",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "String x5, Flint",
-      "qty": 1
-     }
-    ]
    }
   ]
  },
@@ -10624,6 +11131,19 @@
    {
     "qty": 1,
     "crafter": "Manual Crafting",
+    "station": "Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Wood Logs",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
     "station": "Workbench",
     "station2": "",
     "time": "Instant",
@@ -10848,7 +11368,152 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Leather",
+      "qty": 1
+     },
+     {
+      "name": "Indigo Plant",
+      "qty": 2
+     },
+     {
+      "name": "Paper",
+      "qty": 10
+     },
+     {
+      "name": "Shroud Wood",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
       "name": "Leather x1, Indigo Plant x2, Paper x10, Shroud Wood",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Brazier",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Metal Scraps",
+      "qty": 10
+     },
+     {
+      "name": "Charcoal",
+      "qty": 5
+     },
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 2
+     },
+     {
+      "name": "Bones",
+      "qty": 6
+     },
+     {
+      "name": "Resin",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Candle",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Bones",
+      "qty": 2
+     },
+     {
+      "name": "Candle",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Chair",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Shroud Wood",
+      "qty": 4
+     },
+     {
+      "name": "Nails",
+      "qty": 4
+     },
+     {
+      "name": "Bones",
+      "qty": 2
+     },
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Chandelier",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Charcoal",
+      "qty": 3
+     },
+     {
+      "name": "Resin",
+      "qty": 6
+     },
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 2
+     },
+     {
+      "name": "Bones",
+      "qty": 6
+     },
+     {
+      "name": "Metal Scraps",
       "qty": 5
      }
     ]
@@ -10878,7 +11543,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench + Smelter",
+    "station": "Decoration Workbench + Smelter + Forge",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -10926,12 +11591,179 @@
   ]
  },
  {
+  "name": "Crypt Skull Torch",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Charcoal",
+      "qty": 1
+     },
+     {
+      "name": "Resin",
+      "qty": 3
+     },
+     {
+      "name": "Metal Scraps",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Standing Skull Torch",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Bones",
+      "qty": 1
+     },
+     {
+      "name": "Charcoal",
+      "qty": 3
+     },
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 1
+     },
+     {
+      "name": "Metal Scraps",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Standing Torch",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 1
+     },
+     {
+      "name": "Metal Scraps",
+      "qty": 5
+     },
+     {
+      "name": "Resin",
+      "qty": 5
+     },
+     {
+      "name": "Charcoal",
+      "qty": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Throne",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Bones",
+      "qty": 30
+     },
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 2
+     },
+     {
+      "name": "Resin",
+      "qty": 20
+     },
+     {
+      "name": "Giant Bones",
+      "qty": 5
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Wall Skull Torch",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Charcoal",
+      "qty": 1
+     },
+     {
+      "name": "Ectoplasm Gem",
+      "qty": 1
+     },
+     {
+      "name": "Metal Scraps",
+      "qty": 1
+     },
+     {
+      "name": "Bones",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Crystal Ball",
   "recipes": [
    {
     "qty": 1,
     "crafter": "",
     "station": "Decoration Workbench",
+    "station2": "Forge",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Bronze Bars",
+      "qty": 2
+     },
+     {
+      "name": "Charcoal",
+      "qty": 2
+     },
+     {
+      "name": "Ectoplasm Fragment",
+      "qty": 5
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Forge",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -11010,6 +11842,24 @@
      {
       "name": "Glass x2, Charcoal",
       "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Cultivation Rack",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Cinder Rock x20, Archaic Shards",
+      "qty": 10
      }
     ]
    }
@@ -11255,7 +12105,7 @@
   ]
  },
  {
-  "name": "Daylily Plant Pot",
+  "name": "Daylily Plant",
   "recipes": [
    {
     "qty": 4,
@@ -11347,7 +12197,7 @@
   "name": "Decorative Bells I",
   "recipes": [
    {
-    "qty": 2,
+    "qty": 1,
     "crafter": "Bard",
     "station": "",
     "station2": "",
@@ -11372,7 +12222,7 @@
     ]
    },
    {
-    "qty": 2,
+    "qty": 1,
     "crafter": "Bard",
     "station": "",
     "station2": "",
@@ -11390,7 +12240,7 @@
   "name": "Decorative Bells II",
   "recipes": [
    {
-    "qty": 2,
+    "qty": 1,
     "crafter": "Bard",
     "station": "",
     "station2": "",
@@ -11415,7 +12265,7 @@
     ]
    },
    {
-    "qty": 2,
+    "qty": 1,
     "crafter": "Bard",
     "station": "",
     "station2": "",
@@ -11433,7 +12283,7 @@
   "name": "Decorative Bells III",
   "recipes": [
    {
-    "qty": 2,
+    "qty": 1,
     "crafter": "Bard",
     "station": "",
     "station2": "",
@@ -11458,7 +12308,7 @@
     ]
    },
    {
-    "qty": 2,
+    "qty": 1,
     "crafter": "Bard",
     "station": "",
     "station2": "",
@@ -11617,7 +12467,7 @@
   ]
  },
  {
-  "name": "Diamond Wall Emblem (Swords)",
+  "name": "Diamond Wall Emblem I",
   "recipes": [
    {
     "qty": 1,
@@ -11752,11 +12602,7 @@
       "qty": 10
      },
      {
-      "name": "Gold Bars",
-      "qty": 2
-     },
-     {
-      "name": "Glass",
+      "name": "Aquamarine",
       "qty": 4
      },
      {
@@ -11764,8 +12610,12 @@
       "qty": 6
      },
      {
-      "name": "Aquamarine",
+      "name": "Glass",
       "qty": 4
+     },
+     {
+      "name": "Gold Bars",
+      "qty": 2
      }
     ]
    }
@@ -12314,12 +13164,12 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Gold Coins",
-      "qty": 2
-     },
-     {
       "name": "Shockfin",
       "qty": 1
+     },
+     {
+      "name": "Gold Coins",
+      "qty": 2
      }
     ]
    }
@@ -12473,19 +13323,19 @@
     "time": "3:30",
     "ingredients": [
      {
-      "name": "Fish Teeth",
+      "name": "Frog",
       "qty": 1
-     },
-     {
-      "name": "Capybara Bristles",
-      "qty": 2
      },
      {
       "name": "Gold Coins",
       "qty": 20
      },
      {
-      "name": "Frog",
+      "name": "Capybara Bristles",
+      "qty": 2
+     },
+     {
+      "name": "Fish Teeth",
       "qty": 1
      }
     ]
@@ -12507,16 +13357,16 @@
       "qty": 1
      },
      {
-      "name": "Archaic Shards",
-      "qty": 2
+      "name": "Maggots",
+      "qty": 1
      },
      {
       "name": "Gold Coins",
       "qty": 20
      },
      {
-      "name": "Maggots",
-      "qty": 1
+      "name": "Archaic Shards",
+      "qty": 2
      }
     ]
    }
@@ -14010,6 +14860,10 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Gold Coins",
+      "qty": 1
+     },
+     {
       "name": "Tropical Wood",
       "qty": 1
      },
@@ -14023,10 +14877,6 @@
      },
      {
       "name": "Gold Dust",
-      "qty": 1
-     },
-     {
-      "name": "Gold Coins",
       "qty": 1
      }
     ]
@@ -14312,44 +15162,6 @@
   ]
  },
  {
-  "name": "Explorer Pants",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "Bard",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Metal Scraps",
-      "qty": 1
-     },
-     {
-      "name": "String",
-      "qty": 1
-     },
-     {
-      "name": "Hardwood",
-      "qty": 1
-     },
-     {
-      "name": "Linen",
-      "qty": 1
-     },
-     {
-      "name": "Animal Fur",
-      "qty": 1
-     },
-     {
-      "name": "Dried Fur",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Explosive Arrow I",
   "recipes": [
    {
@@ -14547,6 +15359,60 @@
      {
       "name": "Fresh Shroud Spore",
       "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Fern (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Fern (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Fern (Square Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Square Plant Pot x4, Flower Soil",
+      "qty": 1
      }
     ]
    }
@@ -15252,11 +16118,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Any Rare Fish",
+      "name": "Gold Coins",
       "qty": 1
      },
      {
-      "name": "Gold Coins",
+      "name": "Any Rare Fish",
       "qty": 1
      }
     ]
@@ -15414,12 +16280,12 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Gold Coins",
-      "qty": 2
-     },
-     {
       "name": "Yellowfin",
       "qty": 1
+     },
+     {
+      "name": "Gold Coins",
+      "qty": 2
      }
     ]
    }
@@ -15436,11 +16302,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Nails",
+      "name": "Gold Coins",
       "qty": 2
      },
      {
-      "name": "Gold Coins",
+      "name": "Nails",
       "qty": 2
      },
      {
@@ -15683,7 +16549,7 @@
   ]
  },
  {
-  "name": "Flax Plant Pot",
+  "name": "Flax Plant",
   "recipes": [
    {
     "qty": 4,
@@ -15797,7 +16663,7 @@
     "crafter": "Farmer",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Straw x1, Indigo Plant x1, Aureolin Flower x1, Chamomile",
@@ -16045,7 +16911,7 @@
   ]
  },
  {
-  "name": "Gentian Plant Pot",
+  "name": "Gentian Plant",
   "recipes": [
    {
     "qty": 4,
@@ -16245,6 +17111,24 @@
   ]
  },
  {
+  "name": "Giant Telescope",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x10, Celestium Bars",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Gilded Axe",
   "recipes": [
    {
@@ -16317,7 +17201,7 @@
   ]
  },
  {
-  "name": "Ginger Plant Pot",
+  "name": "Ginger Plant",
   "recipes": [
    {
     "qty": 4,
@@ -16458,7 +17342,7 @@
   ]
  },
  {
-  "name": "Gleam Root Plant Pot",
+  "name": "Gleam Root Plant",
   "recipes": [
    {
     "qty": 4,
@@ -16494,7 +17378,7 @@
   ]
  },
  {
-  "name": "Glimmer Gentian Plant Pot",
+  "name": "Glimmer Gentian Plant",
   "recipes": [
    {
     "qty": 4,
@@ -16547,7 +17431,25 @@
   ]
  },
  {
-  "name": "Gloomberry Flower Pot",
+  "name": "Globe",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Gloomberry Flower",
   "recipes": [
    {
     "qty": 4,
@@ -16698,6 +17600,78 @@
   ]
  },
  {
+  "name": "Golden Curved Palisade",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Golden Dome",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Golden Fence",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Golden Room Divider",
+  "recipes": [
+   {
+    "qty": 2,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Golden Steel Arrow",
   "recipes": [
    {
@@ -16709,6 +17683,60 @@
     "ingredients": [
      {
       "name": "Twigs x10, Steel Bars x2, Feather x5, Gold Dust",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Golden Vase Of The Ancients I",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Golden Vase Of The Ancients II",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Golden Vase Of The Ancients III",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
       "qty": 2
      }
     ]
@@ -16835,7 +17863,7 @@
   ]
  },
  {
-  "name": "Grapple Plant Flower Pot",
+  "name": "Grapple Plant Flower",
   "recipes": [
    {
     "qty": 4,
@@ -16933,6 +17961,60 @@
   ]
  },
  {
+  "name": "Grass (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Grass (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Grass (Square Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Square Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Graveyard Fence",
   "recipes": [
    {
@@ -16956,7 +18038,7 @@
    {
     "qty": 2,
     "crafter": "",
-    "station": "Collector + Decoration Workbench + Masonry Tools",
+    "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -18287,6 +19369,24 @@
   ]
  },
  {
+  "name": "Heather Flower",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Low Large Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Hemotoxin Antidote",
   "recipes": [
    {
@@ -19160,6 +20260,24 @@
   ]
  },
  {
+  "name": "Indigo Plant (Large Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Large Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Indigo Seedling",
   "recipes": [
    {
@@ -19398,12 +20516,12 @@
     "time": "5:00",
     "ingredients": [
      {
-      "name": "Iron Ore",
-      "qty": 10
-     },
-     {
       "name": "Charcoal",
       "qty": 20
+     },
+     {
+      "name": "Iron Ore",
+      "qty": 10
      }
     ]
    },
@@ -19432,7 +20550,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench",
+    "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -19509,11 +20627,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Iron Bars",
+      "name": "Charcoal",
       "qty": 3
      },
      {
-      "name": "Charcoal",
+      "name": "Iron Bars",
       "qty": 3
      }
     ]
@@ -19947,16 +21065,16 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Lump of Clay",
+      "qty": 2
+     },
+     {
       "name": "Sand",
       "qty": 1
      },
      {
       "name": "Wood Logs",
       "qty": 1
-     },
-     {
-      "name": "Lump of Clay",
-      "qty": 2
      }
     ]
    }
@@ -19981,6 +21099,24 @@
   ]
  },
  {
+  "name": "Large Ancient Arc",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Large Ancient Cupboard",
   "recipes": [
    {
@@ -19999,6 +21135,24 @@
   ]
  },
  {
+  "name": "Large Ancient Prayer Beacon",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt x4, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Large Ancient Sideboard",
   "recipes": [
    {
@@ -20010,6 +21164,24 @@
     "ingredients": [
      {
       "name": "Basalt x10, Gold Bars x2, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Large Ancient Temple Shelf",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt x8, Celestium Bars x1, Gold Bars",
       "qty": 1
      }
     ]
@@ -20197,24 +21369,6 @@
      {
       "name": "Conifer Logs x16, Nails x10, Lapislazuli x8, Amber",
       "qty": 16
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Large Cactus Plant Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Large Plant Pot x4, Flower Soil",
-      "qty": 1
      }
     ]
    }
@@ -20454,6 +21608,24 @@
   ]
  },
  {
+  "name": "Large Golden Room Divider",
+  "recipes": [
+   {
+    "qty": 2,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x4, Celestium Bars",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Large Golden Window Frame",
   "recipes": [
    {
@@ -20572,7 +21744,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Any Wood",
@@ -20589,7 +21761,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -20630,6 +21802,24 @@
      {
       "name": "Hardwood x16, Nails x10, Resin",
       "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Large Red Marble Arc",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Red Marble Fragment",
+      "qty": 10
      }
     ]
    }
@@ -20812,7 +22002,7 @@
     "ingredients": [
      {
       "name": "Stone",
-      "qty": 20
+      "qty": 10
      }
     ]
    }
@@ -20957,7 +22147,7 @@
   ]
  },
  {
-  "name": "Licuala Plant Pot",
+  "name": "Licuala Plant",
   "recipes": [
    {
     "qty": 4,
@@ -21153,42 +22343,6 @@
   ]
  },
  {
-  "name": "Long Pink Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long Pink Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Long Plant Pot",
   "recipes": [
    {
@@ -21196,14 +22350,14 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
-      "name": "Any Wood",
+      "name": "Lump of Clay",
       "qty": 1
      },
      {
-      "name": "Lump of Clay",
+      "name": "Any Wood",
       "qty": 1
      }
     ]
@@ -21213,46 +22367,10 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long Red Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long Red Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
       "qty": 1
      }
     ]
@@ -21271,78 +22389,6 @@
     "ingredients": [
      {
       "name": "Charcoal x2, Iron Bars x2, Blue Fabric x2, Indigo Plant",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long White Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long White Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long Yellow Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Long Yellow Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
       "qty": 1
      }
     ]
@@ -21393,14 +22439,14 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
-      "name": "Any Wood",
+      "name": "Lump of Clay",
       "qty": 1
      },
      {
-      "name": "Lump of Clay",
+      "name": "Any Wood",
       "qty": 1
      }
     ]
@@ -21410,7 +22456,7 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -21467,16 +22513,12 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Steel Bars",
-      "qty": 1
-     },
-     {
-      "name": "Gold Coins",
-      "qty": 5
-     },
-     {
       "name": "Bamboo Logs",
       "qty": 2
+     },
+     {
+      "name": "Steel Bars",
+      "qty": 1
      },
      {
       "name": "String",
@@ -21485,6 +22527,10 @@
      {
       "name": "Gold Dust",
       "qty": 1
+     },
+     {
+      "name": "Gold Coins",
+      "qty": 5
      }
     ]
    }
@@ -21882,7 +22928,7 @@
   ]
  },
  {
-  "name": "Mannequin Back Off",
+  "name": "Mannequin \"Back Off\"",
   "recipes": [
    {
     "qty": 1,
@@ -21900,7 +22946,7 @@
   ]
  },
  {
-  "name": "Mannequin Here I Come",
+  "name": "Mannequin \"Here I Come\"",
   "recipes": [
    {
     "qty": 1,
@@ -21918,7 +22964,7 @@
   ]
  },
  {
-  "name": "Mannequin Let Me Serve You",
+  "name": "Mannequin \"Let Me Serve You\"",
   "recipes": [
    {
     "qty": 1,
@@ -21936,7 +22982,7 @@
   ]
  },
  {
-  "name": "Mannequin Look At Me",
+  "name": "Mannequin \"Look At Me\"",
   "recipes": [
    {
     "qty": 1,
@@ -21954,7 +23000,7 @@
   ]
  },
  {
-  "name": "Mannequin Strike A Pose",
+  "name": "Mannequin \"Strike A Pose\"",
   "recipes": [
    {
     "qty": 1,
@@ -21972,7 +23018,7 @@
   ]
  },
  {
-  "name": "Mannequin Victory",
+  "name": "Mannequin \"Victory\"",
   "recipes": [
    {
     "qty": 1,
@@ -21994,27 +23040,6 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Blacksmith",
-    "station": "Forge",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Charcoal",
-      "qty": 6
-     },
-     {
-      "name": "Iron Bars",
-      "qty": 6
-     },
-     {
-      "name": "Wood Planks",
-      "qty": 2
-     }
-    ]
-   },
-   {
-    "qty": 1,
     "crafter": "",
     "station": "Blacksmith + Forge",
     "station2": "",
@@ -22022,6 +23047,42 @@
     "ingredients": [
      {
       "name": "Charcoal x6, Iron Bars x6, Wood Planks",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Measuring Device I",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Measuring Device II",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
       "qty": 2
      }
     ]
@@ -22158,6 +23219,42 @@
   ]
  },
  {
+  "name": "Medium Ancient Prayer Beacon",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt x3, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Medium Ancient Temple Shelf",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt x6, Celestium Bars x1, Gold Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Medium Backpack",
   "recipes": [
    {
@@ -22194,24 +23291,6 @@
   ]
  },
  {
-  "name": "Medium Cactus Plant Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Medium Crypt Cabinet",
   "recipes": [
    {
@@ -22230,24 +23309,6 @@
   ]
  },
  {
-  "name": "Medium Fern Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Medium Flask",
   "recipes": [
    {
@@ -22259,24 +23320,6 @@
     "ingredients": [
      {
       "name": "Charcoal x1, Glass",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Medium Grass Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -22356,42 +23399,6 @@
   ]
  },
  {
-  "name": "Medium Monstera Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Medium Pink Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Medium Plant Pot",
   "recipes": [
    {
@@ -22399,14 +23406,14 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
-      "name": "Any Wood",
+      "name": "Lump of Clay",
       "qty": 1
      },
      {
-      "name": "Lump of Clay",
+      "name": "Any Wood",
       "qty": 1
      }
     ]
@@ -22416,64 +23423,10 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Medium Red Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Medium White Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Medium Yellow Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Medium Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -22535,28 +23488,6 @@
   ]
  },
  {
-  "name": "Metal Sheets",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Forge",
-    "station2": "",
-    "time": "1:30",
-    "ingredients": [
-     {
-      "name": "Charcoal",
-      "qty": 2
-     },
-     {
-      "name": "Metal Scraps",
-      "qty": 2
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Meteorite Showcase (1 Large Slot)",
   "recipes": [
    {
@@ -22611,7 +23542,7 @@
   ]
  },
  {
-  "name": "Midnight Lily Plant Pot",
+  "name": "Midnight Lily Plant",
   "recipes": [
    {
     "qty": 4,
@@ -22659,6 +23590,42 @@
      {
       "name": "Steel Bars x3, Palm Wood Logs x2, Wax x1, Any Fiber",
       "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Monstera Plant (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Monstera Plant (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
      }
     ]
    }
@@ -22893,7 +23860,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench",
+    "station": "Workbench",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -23388,7 +24355,7 @@
   ]
  },
  {
-  "name": "Passionflower Plant Pot",
+  "name": "Passionflower Plant",
   "recipes": [
    {
     "qty": 4,
@@ -23568,6 +24535,24 @@
   ]
  },
  {
+  "name": "Pinewood Fence II",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Table Saw",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Conifer Logs",
+      "qty": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Pinewood Fence Pole",
   "recipes": [
    {
@@ -23652,6 +24637,132 @@
      {
       "name": "Conifer Logs",
       "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Flower (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Flower (Square Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Square Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Flower (Tiny Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Tiny Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Wall Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Pink Wall Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
+      "qty": 1
      }
     ]
    }
@@ -24135,23 +25246,6 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Forge",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Charcoal",
-      "qty": 5
-     },
-     {
-      "name": "Iron Bars",
-      "qty": 5
-     }
-    ]
-   },
-   {
-    "qty": 1,
-    "crafter": "",
     "station": "Decoration Workbench + Forge",
     "station2": "",
     "time": "Instant",
@@ -24177,6 +25271,42 @@
      {
       "name": "Charcoal x1, Iron Bars",
       "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Prison Room Divider I",
+  "recipes": [
+   {
+    "qty": 2,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Iron Bars x2, Metal Scraps",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Prison Room Divider II",
+  "recipes": [
+   {
+    "qty": 2,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Iron Bars x2, Metal Scraps",
+      "qty": 4
      }
     ]
    }
@@ -24349,10 +25479,6 @@
     "time": "3:30",
     "ingredients": [
      {
-      "name": "Capybara Bristles",
-      "qty": 2
-     },
-     {
       "name": "Scarab",
       "qty": 1
      },
@@ -24363,6 +25489,10 @@
      {
       "name": "Fish Teeth",
       "qty": 1
+     },
+     {
+      "name": "Capybara Bristles",
+      "qty": 2
      },
      {
       "name": "Gold Coins",
@@ -24401,8 +25531,8 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "String x6, Red Fabric",
-      "qty": 4
+      "name": "String x8, Red Fabric",
+      "qty": 6
      }
     ]
    }
@@ -24485,6 +25615,150 @@
   ]
  },
  {
+  "name": "Red Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Flower (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Flower (Square Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Square Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Flower (Tiny Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Tiny Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Marble Column",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Red Marble Fragment",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Marble Column Base I",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Red Marble Fragment",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Marble Column Base II",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Red Marble Fragment",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Red Wall Banner",
   "recipes": [
    {
@@ -24496,6 +25770,42 @@
     "ingredients": [
      {
       "name": "Wool x2, Red Fabric x2, Steel Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Wall Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Red Wall Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
       "qty": 1
      }
     ]
@@ -25145,7 +26455,7 @@
   ]
  },
  {
-  "name": "Saffron Plant Pot",
+  "name": "Saffron Plant",
   "recipes": [
    {
     "qty": 4,
@@ -25181,7 +26491,7 @@
   ]
  },
  {
-  "name": "Sage Plant Pot",
+  "name": "Sage Plant",
   "recipes": [
    {
     "qty": 4,
@@ -25253,7 +26563,7 @@
   ]
  },
  {
-  "name": "Sandstone Fence Corner",
+  "name": "Sandstone Fence Pole",
   "recipes": [
    {
     "qty": 1,
@@ -25276,7 +26586,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Workbench + Workbench",
+    "station": "Workbench",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -25294,7 +26604,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Workbench + Workbench",
+    "station": "Workbench",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -25518,23 +26828,6 @@
     "qty": 3,
     "crafter": "",
     "station": "Decoration Workbench",
-    "station2": "Kiln",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Charcoal",
-      "qty": 1
-     },
-     {
-      "name": "Metal Scraps",
-      "qty": 2
-     }
-    ]
-   },
-   {
-    "qty": 3,
-    "crafter": "",
-    "station": "Decoration Workbench + Kiln",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -25552,7 +26845,7 @@
    {
     "qty": 3,
     "crafter": "",
-    "station": "Decoration Workbench + Kiln",
+    "station": "Decoration Workbench",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -26141,7 +27434,7 @@
   ]
  },
  {
-  "name": "Shadowbloom Plant Pot",
+  "name": "Shadowbloom Plant",
   "recipes": [
    {
     "qty": 4,
@@ -26244,8 +27537,8 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Wood Logs x2, Nails",
-      "qty": 2
+      "name": "Wood Logs x1, Nails",
+      "qty": 1
      }
     ]
    }
@@ -26902,6 +28195,24 @@
   ]
  },
  {
+  "name": "Small Ancient Arc",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt",
+      "qty": 10
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Small Ancient Cupboard",
   "recipes": [
    {
@@ -26920,6 +28231,24 @@
   ]
  },
  {
+  "name": "Small Ancient Prayer Beacon",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt x2, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Small Ancient Sideboard",
   "recipes": [
    {
@@ -26931,6 +28260,24 @@
     "ingredients": [
      {
       "name": "Basalt x10, Gold Bars x1, Celestium Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Small Ancient Temple Shelf",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Basalt x4, Celestium Bars x1, Gold Bars",
       "qty": 1
      }
     ]
@@ -26982,7 +28329,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Workbench + Workbench",
+    "station": "Workbench",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -27139,18 +28486,18 @@
   ]
  },
  {
-  "name": "Small Fern Pot",
+  "name": "Small Decorated Tree",
   "recipes": [
    {
-    "qty": 4,
-    "crafter": "Farmer",
+    "qty": 1,
+    "crafter": "Bard",
     "station": "",
     "station2": "",
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Small Plant Pot x4, Flower Soil",
-      "qty": 1
+      "name": "Evergreen Tree Seedling x1, Candle x3, Flintstone",
+      "qty": 3
      }
     ]
    }
@@ -27168,24 +28515,6 @@
     "ingredients": [
      {
       "name": "Charcoal x1, Glass",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Small Grass Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -27247,24 +28576,6 @@
   ]
  },
  {
-  "name": "Small Monstera Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Small Mortar",
   "recipes": [
    {
@@ -27319,42 +28630,6 @@
   ]
  },
  {
-  "name": "Small Pink Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, [[File::Flower Soil.png|link=:Flower Soil|20x20px]] Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Small Pink Wall Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Small Plant Pot",
   "recipes": [
    {
@@ -27362,7 +28637,24 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
+    "ingredients": [
+     {
+      "name": "Lump of Clay",
+      "qty": 1
+     },
+     {
+      "name": "Any Wood",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 4,
+    "crafter": "",
+    "station": "Kiln",
+    "station2": "",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
@@ -27448,36 +28740,18 @@
   ]
  },
  {
-  "name": "Small Red Flower Pot",
+  "name": "Small Red Marble Arc",
   "recipes": [
    {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
     "station2": "",
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Small Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Small Red Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
-      "qty": 1
+      "name": "Red Marble Fragment",
+      "qty": 10
      }
     ]
    }
@@ -27538,6 +28812,24 @@
   ]
  },
  {
+  "name": "Small Telescope",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench + Masonry Tools",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x2, Celestium Bars",
+      "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Small Water Wheel",
   "recipes": [
    {
@@ -27556,42 +28848,6 @@
   ]
  },
  {
-  "name": "Small White Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Small White Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Small Windmill Sails",
   "recipes": [
    {
@@ -27604,42 +28860,6 @@
      {
       "name": "Wood Planks x8, Tropical Wood x16, Iron Bars x2, Fabric",
       "qty": 8
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Small Yellow Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Small Yellow Wall Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
-      "qty": 1
      }
     ]
    }
@@ -27856,7 +29076,7 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Nails x2, Metal Sheets x4, File:Any Archaic Essence.png Any Archaic Essence x2, Copper Bars",
+      "name": "Nails x2, Metal Sheets x4, Any Archaic Essence x2, Copper Bars",
       "qty": 2
      }
     ]
@@ -27907,7 +29127,7 @@
     "crafter": "Hunter",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Raw Wool",
@@ -27925,7 +29145,7 @@
     "crafter": "Hunter",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Raw Wool",
@@ -27943,7 +29163,7 @@
     "crafter": "Hunter",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Raw Wool",
@@ -27961,7 +29181,7 @@
     "crafter": "Hunter",
     "station": "",
     "station2": "",
-    "time": "1:00",
+    "time": "Instant",
     "ingredients": [
      {
       "name": "Raw Wool",
@@ -28070,60 +29290,6 @@
   ]
  },
  {
-  "name": "Square Fern Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Square Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Square Grass Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Square Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Square Pink Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Square Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Square Plant Pot",
   "recipes": [
    {
@@ -28131,64 +29297,10 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x2, Any Wood",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Square Red Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Square Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Square White Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Square Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Square Yellow Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Square Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -28322,7 +29434,7 @@
   ]
  },
  {
-  "name": "Stapelia Starflower Plant Pot",
+  "name": "Stapelia Starflower Plant",
   "recipes": [
    {
     "qty": 4,
@@ -29106,6 +30218,24 @@
   ]
  },
  {
+  "name": "Support Strut",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Wood Logs x6, Metal Scraps x1, Torn Cloth",
+      "qty": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Sushi",
   "recipes": [
    {
@@ -29248,7 +30378,7 @@
    {
     "qty": 1,
     "crafter": "",
-    "station": "Decoration Workbench + Smelter",
+    "station": "Decoration Workbench + Smelter + Forge",
     "station2": "",
     "time": "Instant",
     "ingredients": [
@@ -29301,7 +30431,7 @@
   ]
  },
  {
-  "name": "Taro Plant Pot",
+  "name": "Taro Plant",
   "recipes": [
    {
     "qty": 4,
@@ -29423,12 +30553,12 @@
       "qty": 10
      },
      {
-      "name": "Charcoal",
-      "qty": 10
-     },
-     {
       "name": "Wood Acid",
       "qty": 2
+     },
+     {
+      "name": "Charcoal",
+      "qty": 10
      }
     ]
    },
@@ -29474,24 +30604,6 @@
   ]
  },
  {
-  "name": "Tiny Pink Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Tiny Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "Tiny Plant Pot",
   "recipes": [
    {
@@ -29499,64 +30611,10 @@
     "crafter": "",
     "station": "Kiln",
     "station2": "",
-    "time": "0:30",
+    "time": "30s",
     "ingredients": [
      {
       "name": "Lump of Clay x1, Any Wood",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Tiny Red Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Tiny Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Tiny White Flower Pot",
-  "recipes": [
-   {
-    "qty": 5,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Tiny Plant Pot x4, Flower Soil",
-      "qty": 1
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "Tiny Yellow Flower Pot",
-  "recipes": [
-   {
-    "qty": 4,
-    "crafter": "Farmer",
-    "station": "",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Tiny Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -29600,7 +30658,7 @@
   ]
  },
  {
-  "name": "Tombstone Always Loved",
+  "name": "Tombstone \"Always Loved\"",
   "recipes": [
    {
     "qty": 1,
@@ -29618,7 +30676,7 @@
   ]
  },
  {
-  "name": "Tombstone Forever In Our Hearts",
+  "name": "Tombstone \"Forever In Our Hearts\"",
   "recipes": [
    {
     "qty": 1,
@@ -29636,7 +30694,7 @@
   ]
  },
  {
-  "name": "Tombstone In Loving Memory",
+  "name": "Tombstone \"In Loving Memory\"",
   "recipes": [
    {
     "qty": 1,
@@ -29654,7 +30712,7 @@
   ]
  },
  {
-  "name": "Tombstone Together Again",
+  "name": "Tombstone \"Together Again\"",
   "recipes": [
    {
     "qty": 1,
@@ -29672,7 +30730,7 @@
   ]
  },
  {
-  "name": "Tombstone Until We Meet Again",
+  "name": "Tombstone \"Until We Meet Again\"",
   "recipes": [
    {
     "qty": 1,
@@ -30024,20 +31082,20 @@
     "time": "3:30",
     "ingredients": [
      {
-      "name": "Gold Coins",
-      "qty": 12
-     },
-     {
-      "name": "Capybara Bristles",
-      "qty": 2
+      "name": "Grasshopper",
+      "qty": 1
      },
      {
       "name": "Fish Bones",
       "qty": 1
      },
      {
-      "name": "Grasshopper",
-      "qty": 1
+      "name": "Capybara Bristles",
+      "qty": 2
+     },
+     {
+      "name": "Gold Coins",
+      "qty": 12
      },
      {
       "name": "Moth",
@@ -30102,6 +31160,114 @@
   ]
  },
  {
+  "name": "Vase Of The Ancients I",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vase Of The Ancients II",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vase Of The Ancients III",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vase Of The Ancients IV",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vase Of The Ancients V",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vase Of The Ancients VI",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Vat I",
   "recipes": [
    {
@@ -30150,6 +31316,78 @@
      {
       "name": "Wood Planks x5, Metal Sheets x2, Charcoal",
       "qty": 2
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vat Of The Ancients I",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vat Of The Ancients II",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vat Of The Ancients III",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Vat Of The Ancients IV",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "",
+    "station": "Decoration Workbench",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Gold Bars x1, Moonstone",
+      "qty": 4
      }
     ]
    }
@@ -31008,6 +32246,132 @@
   ]
  },
  {
+  "name": "White Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "White Flower (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "White Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "White Flower (Square Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Square Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "White Flower (Tiny Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Tiny Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "White Wall Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "White Wall Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
   "name": "Wide Carved Wooden Window Frame",
   "recipes": [
    {
@@ -31062,7 +32426,7 @@
   ]
  },
  {
-  "name": "Wolfsbane Plant Pot",
+  "name": "Wolfsbane Plant",
   "recipes": [
    {
     "qty": 4,
@@ -31671,7 +33035,7 @@
     "ingredients": [
      {
       "name": "Torn Cloth x2, Twigs x2, Saffron",
-      "qty": 2
+      "qty": 1
      }
     ]
    }
@@ -31693,6 +33057,96 @@
      },
      {
       "name": "Saffron",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Flower (Medium Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Medium Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Flower (Square Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Square Plant Pot x4, Flower Soil",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Flower (Tiny Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Tiny Plant Pot x4, Flower Soil",
       "qty": 1
      }
     ]
@@ -31729,6 +33183,42 @@
     "ingredients": [
      {
       "name": "Wool x2, Yellow Fabric x2, Steel Bars",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Wall Flower (Long Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Long Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Yellow Wall Flower (Small Plant Pot)",
+  "recipes": [
+   {
+    "qty": 4,
+    "crafter": "Farmer",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Small Plant Pot x4, Flower Soil x1, Metal Scraps x1, Charcoal",
       "qty": 1
      }
     ]
