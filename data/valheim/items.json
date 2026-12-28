@@ -790,6 +790,16 @@
   "yield": 20
  },
  {
+  "name": "Bronze Protection Idol",
+  "page": "Bronze Protection Idol",
+  "type": "material",
+  "source": "Chests",
+  "usage": "Upgrading",
+  "weight": 0.5,
+  "stack": 20,
+  "teleport": true
+ },
+ {
   "name": "Bukeperries",
   "page": "Bukeperries",
   "type": "food",

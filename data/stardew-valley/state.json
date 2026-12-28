@@ -13,9 +13,9 @@
  ],
  "revisions": {
   "Getting Started": {
-   "revid": 195315,
-   "timestamp": "2026-10-09T17:06:55Z",
-   "comment": "Text replacement - \"{{main article\" to \"{{Main article\"",
+   "revid": 195724,
+   "timestamp": "2026-12-08T16:58:21Z",
+   "comment": "/* Preparing Your First Harvest */",
    "user": "Margotbean"
   },
   "Energy": {
@@ -43,16 +43,16 @@
    "user": "Margotbean"
   },
   "Bundles": {
-   "revid": 195448,
-   "timestamp": "2026-10-27T00:13:06Z",
-   "comment": "",
+   "revid": 195783,
+   "timestamp": "2026-12-21T17:14:35Z",
+   "comment": "Undo revision [[Special:Diff/195782|195782]] by [[Special:Contributions/Fastpast93|Fastpast93]] ([[User talk:Fastpast93|talk]]) two bundles is correct",
    "user": "Margotbean"
   },
   "The Mines": {
-   "revid": 195228,
-   "timestamp": "2026-10-01T10:17:48Z",
-   "comment": "/* The Bottom of the Mines */  Deleted inaccurate information.  Gem nodes can drop any gem and any time, and the threshold for unlocking gems in garbage and the billboard is 41 (Aquamarine/Jade/Diamond/Frozen Tear) and 81 (Ruby/Emerald/Fire Quartz)",
-   "user": "BlaDe"
+   "revid": 195766,
+   "timestamp": "2026-12-17T17:58:54Z",
+   "comment": "Undo revision [[Special:Diff/195765|195765]] by [[Special:Contributions/Rodicool|Rodicool]] ([[User talk:Rodicool|talk]]) removing info w/no comment",
+   "user": "Margotbean"
   },
   "Mining": {
    "revid": 192860,
@@ -139,15 +139,15 @@
    "user": "Margotbean"
   },
   "Crops": {
-   "revid": 193979,
-   "timestamp": "2026-08-13T15:27:11Z",
-   "comment": "Undo revision 193978 by [[Special:Contributions/Gingerbread|Gingerbread]] ([[User talk:Gingerbread|talk]]) Unmilled Rice doesn't make vinegar",
-   "user": "Margotbean"
+   "revid": 195796,
+   "timestamp": "2026-12-22T23:20:33Z",
+   "comment": "",
+   "user": "Anuhbanana"
   },
   "Strawberry": {
-   "revid": 192732,
-   "timestamp": "2026-04-28T19:54:25Z",
-   "comment": "Text replacement - \"{{name|\" to \"{{Name|\"",
+   "revid": 195808,
+   "timestamp": "2026-12-26T05:27:35Z",
+   "comment": "Reverted edits by [[Special:Contributions/Fastpast93|Fastpast93]] ([[User talk:Fastpast93|talk]]) to last revision by [[User:Margotbean|Margotbean]]",
    "user": "Margotbean"
   },
   "Blueberry": {
@@ -199,10 +199,10 @@
    "user": "Margotbean"
   },
   "Greenhouse": {
-   "revid": 194164,
-   "timestamp": "2026-09-02T15:08:49Z",
-   "comment": "rm underscore",
-   "user": "Margotbean"
+   "revid": 195735,
+   "timestamp": "2026-12-10T04:09:11Z",
+   "comment": "/* Gallery */",
+   "user": "Simdaplayer"
   },
   "Ginger Island": {
    "revid": 195344,
@@ -271,5 +271,5 @@
    "user": "FireflySentinel"
   }
  },
- "lastRun": "2026-12-21T14:35:30.296Z"
+ "lastRun": "2026-12-28T15:55:10.140Z"
 }

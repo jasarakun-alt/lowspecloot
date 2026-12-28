@@ -7892,7 +7892,7 @@
   "passives": [
    "Stealthy Critical"
   ],
-  "description": "Shade-Slayer Cloak is a very rare Cloak that reduces the number you need to roll a Critical Hit while hiding."
+  "description": "Shade-Slayer Cloak is a very rare cloak that reduces the number you need to roll a critical hit while hiding."
  },
  {
   "name": "Shadeclinger Armour",
@@ -9216,7 +9216,7 @@
   "enchantment": "",
   "where": [
    {
-    "text": "Campsite (Act One): given to The Dark Urge Origin by Sceleritas Fel",
+    "text": "Campsite (Act One): Given to The Dark Urge Origin by Sceleritas Fel",
     "location": ""
    }
   ],

@@ -1,21 +1,21 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-28",
  "games": {
   "baldurs-gate-3": {
-   "dataChanges": 0,
-   "news": 1,
+   "dataChanges": 1,
+   "news": 0,
    "wikiChanges": 0,
    "errors": []
   },
   "enshrouded": {
-   "dataChanges": 4,
-   "news": 3,
-   "wikiChanges": 1,
+   "dataChanges": 2,
+   "news": 0,
+   "wikiChanges": 0,
    "errors": []
   },
   "fields-of-mistria": {
-   "dataChanges": 3,
-   "news": 1,
+   "dataChanges": 1,
+   "news": 0,
    "wikiChanges": 0,
    "errors": []
   },
@@ -27,8 +27,8 @@
   },
   "palworld": {
    "dataChanges": 0,
-   "news": 4,
-   "wikiChanges": 1,
+   "news": 0,
+   "wikiChanges": 0,
    "errors": []
   },
   "rimworld": {
@@ -42,103 +42,113 @@
   "stardew-valley": {
    "dataChanges": 0,
    "news": 0,
-   "wikiChanges": 0,
-   "errors": [
-    "wiki: HTTP 403 https://stardewvalleywiki.com/mediawiki/api.php?action=query&prop=revisions&titles=Getting+Started%7CEnergy%7CGold%7CQuests%7CCommunity+Center%7CBundles%7CThe+Mines%7CMining%7CTraining+Rod%7CBamboo+Pole%7CParsnip+Seeds%7CParsnip%7CSpring%7CEgg+Festival%7CTools%7CWatering+Cans%7CWild+Horseradish%7CLeek%7CDaffodil%7CDandelion%7CThe+Farm%7CCrops%7CStrawberry%7CBlueberry%7CCranberries%7CHops%7CAncient+Fruit%7CAncient+Seeds%7CStarfruit%7CPineapple%7CSweet+Gem+Berry%7CGreenhouse%7CGinger+Island%7COasis%7CKeg%7CPreserves+Jar%7CFarming%7CWine%7CCask%7CFruit+Trees&rvprop=ids%7Ctimestamp%7Ccomment%7Cuser&format=json&formatversion=2&redirects=1"
-   ]
+   "wikiChanges": 6,
+   "errors": []
   },
   "subnautica-2": {
    "dataChanges": 0,
-   "news": 1,
+   "news": 0,
    "wikiChanges": 0,
    "errors": []
   },
   "valheim": {
-   "dataChanges": 0,
-   "news": 1,
-   "wikiChanges": 0,
+   "dataChanges": 2,
+   "news": 0,
+   "wikiChanges": 3,
    "errors": []
   }
  },
  "guidesToReview": [
   {
+   "game": "baldurs-gate-3",
+   "file": "baldurs-gate-3-ability-score-items.md",
+   "why": [
+    "podatki armour.json so se spremenili"
+   ]
+  },
+  {
+   "game": "baldurs-gate-3",
+   "file": "baldurs-gate-3-early-game-gear.md",
+   "why": [
+    "podatki armour.json so se spremenili"
+   ]
+  },
+  {
+   "game": "baldurs-gate-3",
+   "file": "baldurs-gate-3-legendary-items.md",
+   "why": [
+    "podatki armour.json so se spremenili"
+   ]
+  },
+  {
    "game": "enshrouded",
    "file": "enshrouded-crafting-stations-explained.md",
    "why": [
-    "podatki recipes.json so se spremenili",
-    "nova posodobitev igre",
-    "wiki stran „Crafting\" spremenjena"
+    "podatki recipes.json so se spremenili"
    ]
   },
   {
    "game": "enshrouded",
    "file": "enshrouded-flame-altar-base-guide.md",
    "why": [
-    "podatki recipes.json so se spremenili",
-    "nova posodobitev igre"
-   ]
-  },
-  {
-   "game": "enshrouded",
-   "file": "enshrouded-skill-points-and-attributes.md",
-   "why": [
-    "podatki weapons.json so se spremenili",
-    "podatki perks.json so se spremenili",
-    "nova posodobitev igre"
+    "podatki recipes.json so se spremenili"
    ]
   },
   {
    "game": "fields-of-mistria",
    "file": "fields-of-mistria-gift-guide.md",
    "why": [
-    "podatki villagers.json so se spremenili",
-    "nova posodobitev igre"
+    "podatki villagers.json so se spremenili"
    ]
   },
   {
-   "game": "fields-of-mistria",
-   "file": "fields-of-mistria-best-crops-by-season.md",
+   "game": "stardew-valley",
+   "file": "beginners-guide-first-week.md",
    "why": [
-    "podatki crops.json so se spremenili",
-    "nova posodobitev igre"
+    "wiki stran „Getting Started\" spremenjena",
+    "wiki stran „Bundles\" spremenjena",
+    "wiki stran „The Mines\" spremenjena"
    ]
   },
   {
-   "game": "fields-of-mistria",
-   "file": "fields-of-mistria-fishing-guide.md",
+   "game": "stardew-valley",
+   "file": "best-crops-every-season.md",
    "why": [
-    "podatki fish.json so se spremenili",
-    "nova posodobitev igre"
+    "wiki stran „Crops\" spremenjena",
+    "wiki stran „Strawberry\" spremenjena",
+    "wiki stran „Greenhouse\" spremenjena"
    ]
   },
   {
-   "game": "palworld",
-   "file": "best-pals-to-breed-early.md",
+   "game": "stardew-valley",
+   "file": "how-to-make-money-fast.md",
    "why": [
-    "nova posodobitev igre"
+    "wiki stran „Crops\" spremenjena",
+    "wiki stran „Greenhouse\" spremenjena"
    ]
   },
   {
-   "game": "palworld",
-   "file": "breed-perfect-pals-passive-skills.md",
+   "game": "valheim",
+   "file": "valheim-best-food-by-biome.md",
    "why": [
-    "nova posodobitev igre",
-    "wiki stran „Pal Surgery Table\" spremenjena"
+    "podatki items.json so se spremenili"
    ]
   },
   {
-   "game": "palworld",
-   "file": "how-breeding-works.md",
+   "game": "valheim",
+   "file": "valheim-crafting-progression.md",
    "why": [
-    "nova posodobitev igre",
-    "wiki stran „Pal Surgery Table\" spremenjena"
+    "podatki items.json so se spremenili",
+    "podatki gear.json so se spremenili"
    ]
   },
   {
-   "game": "palworld",
-   "file": "side-by-side-update.md",
+   "game": "valheim",
+   "file": "valheim-boss-order-and-weaknesses.md",
    "why": [
-    "nova posodobitev igre"
+    "wiki stran „Yagluth\" spremenjena",
+    "wiki stran „Fader\" spremenjena",
+    "wiki stran „Boss\" spremenjena"
    ]
   }
  ],

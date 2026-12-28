@@ -1,95 +1,5 @@
 [
  {
-  "name": "'Afro' Wig Head",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Table Saw",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Any Wood",
-      "qty": 5
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "'Braid' Wig Head",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Table Saw",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Any Wood",
-      "qty": 5
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "'Cowlick' Wig Head",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Table Saw",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Any Wood",
-      "qty": 5
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "'Hanfu Ponytail' Wig Head",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Table Saw",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Any Wood",
-      "qty": 5
-     }
-    ]
-   }
-  ]
- },
- {
-  "name": "'Slick Fade' Wig Head",
-  "recipes": [
-   {
-    "qty": 1,
-    "crafter": "",
-    "station": "Decoration Workbench",
-    "station2": "Table Saw",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Any Wood",
-      "qty": 5
-     }
-    ]
-   }
-  ]
- },
- {
   "name": "\"Afro\" Wig Head",
   "recipes": [
    {
@@ -5250,16 +5160,16 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Pumpkin",
-      "qty": 3
+      "name": "Purified Slime",
+      "qty": 1
      },
      {
       "name": "Fire Fly",
       "qty": 1
      },
      {
-      "name": "Purified Slime",
-      "qty": 1
+      "name": "Pumpkin",
+      "qty": 3
      }
     ]
    },
@@ -7760,12 +7670,12 @@
       "qty": 3
      },
      {
-      "name": "Charcoal",
-      "qty": 10
-     },
-     {
       "name": "Copper Bars",
       "qty": 7
+     },
+     {
+      "name": "Charcoal",
+      "qty": 10
      }
     ]
    },
@@ -8821,23 +8731,6 @@
   "recipes": [
    {
     "qty": 3,
-    "crafter": "Collector",
-    "station": "Decoration Workbench",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Celestium Bars",
-      "qty": 1
-     },
-     {
-      "name": "Charcoal",
-      "qty": 1
-     }
-    ]
-   },
-   {
-    "qty": 3,
     "crafter": "",
     "station": "Decoration Workbench",
     "station2": "",
@@ -8856,23 +8749,6 @@
   "recipes": [
    {
     "qty": 5,
-    "crafter": "Collector",
-    "station": "Decoration Workbench",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Celestium Bars",
-      "qty": 1
-     },
-     {
-      "name": "Charcoal",
-      "qty": 1
-     }
-    ]
-   },
-   {
-    "qty": 5,
     "crafter": "",
     "station": "Decoration Workbench",
     "station2": "",
@@ -8889,23 +8765,6 @@
  {
   "name": "Celestium Jug",
   "recipes": [
-   {
-    "qty": 2,
-    "crafter": "Collector",
-    "station": "Decoration Workbench",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Celestium Bars",
-      "qty": 1
-     },
-     {
-      "name": "Charcoal",
-      "qty": 1
-     }
-    ]
-   },
    {
     "qty": 2,
     "crafter": "",
@@ -8942,23 +8801,6 @@
  {
   "name": "Celestium Platter",
   "recipes": [
-   {
-    "qty": 3,
-    "crafter": "Collector",
-    "station": "Decoration Workbench",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Celestium Bars",
-      "qty": 1
-     },
-     {
-      "name": "Charcoal",
-      "qty": 1
-     }
-    ]
-   },
    {
     "qty": 3,
     "crafter": "",
@@ -10600,11 +10442,11 @@
     "time": "3:30",
     "ingredients": [
      {
-      "name": "Charcoal",
+      "name": "Copper Ore",
       "qty": 10
      },
      {
-      "name": "Copper Ore",
+      "name": "Charcoal",
       "qty": 10
      }
     ]
@@ -11130,19 +10972,6 @@
   "recipes": [
    {
     "qty": 1,
-    "crafter": "Manual Crafting",
-    "station": "Workbench",
-    "station2": "",
-    "time": "Instant",
-    "ingredients": [
-     {
-      "name": "Wood Logs",
-      "qty": 4
-     }
-    ]
-   },
-   {
-    "qty": 1,
     "crafter": "",
     "station": "Workbench",
     "station2": "",
@@ -11445,12 +11274,12 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Bones",
-      "qty": 2
-     },
-     {
       "name": "Candle",
       "qty": 1
+     },
+     {
+      "name": "Bones",
+      "qty": 2
      }
     ]
    }
@@ -11497,11 +11326,15 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Metal Scraps",
+      "qty": 5
+     },
+     {
       "name": "Charcoal",
       "qty": 3
      },
      {
-      "name": "Resin",
+      "name": "Bones",
       "qty": 6
      },
      {
@@ -11509,12 +11342,8 @@
       "qty": 2
      },
      {
-      "name": "Bones",
+      "name": "Resin",
       "qty": 6
-     },
-     {
-      "name": "Metal Scraps",
-      "qty": 5
      }
     ]
    }
@@ -11601,7 +11430,7 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Charcoal",
+      "name": "Metal Scraps",
       "qty": 1
      },
      {
@@ -11609,7 +11438,7 @@
       "qty": 3
      },
      {
-      "name": "Metal Scraps",
+      "name": "Charcoal",
       "qty": 1
      }
     ]
@@ -11627,20 +11456,20 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Bones",
-      "qty": 1
-     },
-     {
-      "name": "Charcoal",
-      "qty": 3
-     },
-     {
       "name": "Ectoplasm Gem",
       "qty": 1
      },
      {
       "name": "Metal Scraps",
       "qty": 4
+     },
+     {
+      "name": "Charcoal",
+      "qty": 3
+     },
+     {
+      "name": "Bones",
+      "qty": 1
      }
     ]
    }
@@ -11717,10 +11546,6 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Charcoal",
-      "qty": 1
-     },
-     {
       "name": "Ectoplasm Gem",
       "qty": 1
      },
@@ -11729,7 +11554,37 @@
       "qty": 1
      },
      {
+      "name": "Charcoal",
+      "qty": 1
+     },
+     {
       "name": "Bones",
+      "qty": 1
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "name": "Crypt Wall Torch",
+  "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Metal Scraps",
+      "qty": 2
+     },
+     {
+      "name": "Resin",
+      "qty": 5
+     },
+     {
+      "name": "Charcoal",
       "qty": 1
      }
     ]
@@ -11911,6 +11766,35 @@
  {
   "name": "Cyclops Showcase",
   "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Metal Sheets",
+      "qty": 15
+     },
+     {
+      "name": "Charcoal",
+      "qty": 15
+     },
+     {
+      "name": "Ectoplasm Block",
+      "qty": 10
+     },
+     {
+      "name": "Bones",
+      "qty": 30
+     },
+     {
+      "name": "Any Ectoplasm",
+      "qty": 5
+     }
+    ]
+   },
    {
     "qty": 1,
     "crafter": "Collector",
@@ -12168,6 +12052,27 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Bronze Bars",
+      "qty": 1
+     },
+     {
+      "name": "Limestone",
+      "qty": 1
+     },
+     {
+      "name": "Hardwood",
+      "qty": 1
+     }
+    ]
+   },
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
       "name": "Bronze Bars x1, Limestone x1, Hardwood",
       "qty": 1
      }
@@ -12397,6 +12302,23 @@
  {
   "name": "Decorative Skull I",
   "recipes": [
+   {
+    "qty": 1,
+    "crafter": "Collector",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
+      "name": "Giant Bones",
+      "qty": 1
+     },
+     {
+      "name": "Bones",
+      "qty": 2
+     }
+    ]
+   },
    {
     "qty": 1,
     "crafter": "Collector",
@@ -15802,6 +15724,23 @@
     "time": "Instant",
     "ingredients": [
      {
+      "name": "Amethyst",
+      "qty": 4
+     },
+     {
+      "name": "Coal",
+      "qty": 4
+     }
+    ]
+   },
+   {
+    "qty": 20,
+    "crafter": "Manual Crafting",
+    "station": "",
+    "station2": "",
+    "time": "Instant",
+    "ingredients": [
+     {
       "name": "Amethyst x4, Coal",
       "qty": 4
      }
@@ -17278,12 +17217,12 @@
     "time": "5:00",
     "ingredients": [
      {
-      "name": "Charcoal",
-      "qty": 10
-     },
-     {
       "name": "Any Sand",
       "qty": 30
+     },
+     {
+      "name": "Charcoal",
+      "qty": 10
      }
     ]
    },
@@ -20627,11 +20566,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Charcoal",
+      "name": "Iron Bars",
       "qty": 3
      },
      {
-      "name": "Iron Bars",
+      "name": "Charcoal",
       "qty": 3
      }
     ]
@@ -21511,11 +21450,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Charcoal",
+      "name": "Iron Bars",
       "qty": 20
      },
      {
-      "name": "Iron Bars",
+      "name": "Charcoal",
       "qty": 20
      }
     ]
@@ -30366,11 +30305,11 @@
     "time": "Instant",
     "ingredients": [
      {
-      "name": "Iron Bars",
+      "name": "Charcoal",
       "qty": 20
      },
      {
-      "name": "Charcoal",
+      "name": "Iron Bars",
       "qty": 20
      }
     ]
@@ -30549,15 +30488,15 @@
     "time": "4:00",
     "ingredients": [
      {
-      "name": "Tin Ore",
-      "qty": 10
-     },
-     {
       "name": "Wood Acid",
       "qty": 2
      },
      {
       "name": "Charcoal",
+      "qty": 10
+     },
+     {
+      "name": "Tin Ore",
       "qty": 10
      }
     ]

@@ -2132,6 +2132,82 @@
   }
  },
  {
+  "name": "Chestpiece of the Vanguard",
+  "page": "Vanguard Set",
+  "kind": "armor",
+  "type": "Chest",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Bloodgold",
+    "qty": 12
+   },
+   {
+    "item": "Cast:Chestpiece of the Vanguard",
+    "qty": 1
+   },
+   {
+    "item": "Elaking Hair Bundle",
+    "qty": 8
+   },
+   {
+    "item": "Leather Straps",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bloodgold",
+     "qty": 6
+    },
+    {
+     "item": "Elaking Hair Bundle",
+     "qty": 4
+    },
+    {
+     "item": "Leather Straps",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bloodgold",
+     "qty": 12
+    },
+    {
+     "item": "Elaking Hair Bundle",
+     "qty": 8
+    },
+    {
+     "item": "Leather Straps",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bloodgold",
+     "qty": 18
+    },
+    {
+     "item": "Elaking Hair Bundle",
+     "qty": 12
+    },
+    {
+     "item": "Leather Straps",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 34,
+   "durability": 1000,
+   "weight": 5
+  }
+ },
+ {
   "name": "Club",
   "page": "Club",
   "kind": "weapon",
@@ -4657,6 +4733,82 @@
   "stats": {
    "armor": 1,
    "durability": 300,
+   "weight": 1
+  }
+ },
+ {
+  "name": "Hood of the Vanguard",
+  "page": "Vanguard Set",
+  "kind": "armor",
+  "type": "Head",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Seal pelt",
+    "qty": 5
+   },
+   {
+    "item": "Cast:Helmet of the Vanguard",
+    "qty": 1
+   },
+   {
+    "item": "Moose Hide",
+    "qty": 5
+   },
+   {
+    "item": "Moose Sinew",
+    "qty": 1
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Seal pelt",
+     "qty": 3
+    },
+    {
+     "item": "Moose Hide",
+     "qty": 3
+    },
+    {
+     "item": "Moose Sinew",
+     "qty": 1
+    }
+   ],
+   [
+    {
+     "item": "Seal pelt",
+     "qty": 6
+    },
+    {
+     "item": "Moose Hide",
+     "qty": 6
+    },
+    {
+     "item": "Moose Sinew",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Seal pelt",
+     "qty": 9
+    },
+    {
+     "item": "Moose Hide",
+     "qty": 9
+    },
+    {
+     "item": "Moose Sinew",
+     "qty": 3
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 34,
+   "durability": 1000,
    "weight": 1
   }
  },
@@ -9352,6 +9504,82 @@
    "durability": 1000,
    "weight": 5,
    "movement speed": "-2%"
+  }
+ },
+ {
+  "name": "Trousers of the Vanguard",
+  "page": "Vanguard Set",
+  "kind": "armor",
+  "type": "Legs",
+  "station": "Black forge",
+  "craftingLevel": 4,
+  "repairLevel": 4,
+  "recipe": [
+   {
+    "item": "Bloodgold",
+    "qty": 12
+   },
+   {
+    "item": "Cast:Trousers of the Vanguard",
+    "qty": 1
+   },
+   {
+    "item": "Elaking Hair Bundle",
+    "qty": 8
+   },
+   {
+    "item": "Seal pelt",
+    "qty": 4
+   }
+  ],
+  "upgrades": [
+   [
+    {
+     "item": "Bloodgold",
+     "qty": 6
+    },
+    {
+     "item": "Elaking Hair Bundle",
+     "qty": 4
+    },
+    {
+     "item": "Seal pelt",
+     "qty": 2
+    }
+   ],
+   [
+    {
+     "item": "Bloodgold",
+     "qty": 12
+    },
+    {
+     "item": "Elaking Hair Bundle",
+     "qty": 8
+    },
+    {
+     "item": "Seal pelt",
+     "qty": 4
+    }
+   ],
+   [
+    {
+     "item": "Bloodgold",
+     "qty": 18
+    },
+    {
+     "item": "Elaking Hair Bundle",
+     "qty": 12
+    },
+    {
+     "item": "Seal pelt",
+     "qty": 6
+    }
+   ]
+  ],
+  "stats": {
+   "armor": 34,
+   "durability": 1000,
+   "weight": 5
   }
  },
  {
